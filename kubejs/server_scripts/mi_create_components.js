@@ -52,7 +52,7 @@ ServerEvents.recipes(event => {
         item('modern_industrialization:analog_circuit'),
         'modern_industrialization:analog_circuit', [
             item('modern_industrialization:steel_machine_casing'),
-            item('modern_industrialization:tin_cable'), item('modern_industrialization:tin_cable'),
+            item('modern_industrialization:electrum_cable'), item('modern_industrialization:electrum_cable'),
             item('modern_industrialization:redstone_battery')
         ], 2, true)
 })
