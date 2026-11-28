@@ -7,6 +7,18 @@
         "conditions": []
     },
     {
+        "function": "hordes:set_spawntable",
+        "value": [
+            "hordes:anti-paul"
+        ],
+        "conditions": [
+            {
+                "name": "hordes:random",
+                "value": 0.1
+            }
+        ]
+    },
+    {
         "function": "hordes:multiple",
         "value": [
             {
