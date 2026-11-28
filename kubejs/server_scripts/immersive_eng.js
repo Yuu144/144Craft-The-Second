@@ -145,7 +145,7 @@ ServerEvents.recipes(event => {
                 item: 'minecraft:redstone_block'
             },
             {
-                item: 'createmechanisms:physics_mechanism'
+                item: 'create:precision_mechanism'
             },
             {
                 item: 'minecraft:copper_block'
@@ -225,7 +225,7 @@ ServerEvents.recipes(event => {
                 item: 'minecraft:redstone_block'
             },
             {
-                item: 'createmechanisms:physics_mechanism'
+                item: 'create:precision_mechanism'
             },
             {
                 item: 'minecraft:copper_block'
