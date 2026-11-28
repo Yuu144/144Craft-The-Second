@@ -48,6 +48,16 @@ ServerEvents.recipes(event => {
         ]
     }).id('144craft2:greg_type_recipes/osmium_recipes/create/mixing/kubejs/treated_osmium')
 
+    // Treated Osmium
+    event.custom({
+        type: 'modern_industrialization:mixer',
+        eu: 32,
+        duration: 200,
+        item_inputs: [{ tag: 'c:dusts/osmium', amount: 4 }],
+        fluid_inputs: [{ fluid: 'tfmg:kerosene', amount: 750 }],
+        item_outputs: [{ item: 'kubejs:treated_osmium', amount: 4 }]
+    }).id('144craft2:greg_type_recipes/osmium_recipes/modern_industrialization/mixer/kubejs/treated_osmium')
+
     // Step 3 (Early Oxidation): Acid-Treated Osmium + Glowstone (Oxidizer) -> Osmium Tetroxide Powder
     event.custom({
         type: 'create:mixing',
