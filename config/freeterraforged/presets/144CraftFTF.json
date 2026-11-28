@@ -40,7 +40,7 @@
       "fade": 0.975,
       "bedDepth": 4,
       "minBankHeight": 1,
-      "maxBankHeight": 4
+      "maxBankHeight": 2
     },
     "lakes": {
       "sizeMin": 175,
@@ -58,14 +58,14 @@
       "sizeMax": 225
     },
     "seedOffset": 0,
-    "riverCount": 24,
+    "riverCount": 32,
     "mainRivers": {
-      "bankWidth": 70,
-      "bedWidth": 44,
+      "bankWidth": 80,
+      "bedWidth": 54,
       "fade": 0.75,
       "bedDepth": 5,
       "minBankHeight": 2,
-      "maxBankHeight": 6
+      "maxBankHeight": 4
     }
   },
   "flow": {
@@ -135,9 +135,9 @@
       "horizontalScale": 1
     },
     "mountains": {
-      "weight": 3.5,
+      "weight": 5.5,
       "baseScale": 1.0,
-      "verticalScale": 1.6,
+      "verticalScale": 2.8,
       "horizontalScale": 1.2
     },
     "volcano": {
@@ -147,15 +147,15 @@
       "horizontalScale": 1
     },
     "plateau": {
-      "weight": 5.0,
+      "weight": 7.0,
       "baseScale": 1.0,
-      "verticalScale": 4.5,
+      "verticalScale": 6.5,
       "horizontalScale": 0.6
     },
     "badlands": {
       "weight": 2.0,
       "baseScale": 1.0,
-      "verticalScale": 2.5,
+      "verticalScale": 4.5,
       "horizontalScale": 1
     },
     "plains": {
@@ -181,8 +181,8 @@
       "fancyMountains": true,
       "legacyMountainScaling": false,
       "terrainSeedOffset": 0,
-      "terrainRegionSize": 2800,
-      "globalVerticalScale": 0.8
+      "terrainRegionSize": 2600,
+      "globalVerticalScale": 0.4
     },
     "steppe": {
       "weight": 2.0,
@@ -217,9 +217,9 @@
       "lavaLevel": -54,
       "oceanDepth": 64,
       "spawnType": "CONTINENT_CENTER",
-      "worldHeight": 512,
+      "worldHeight": 640,
       "worldDepth": 64,
-      "seaLevel": 160
+      "seaLevel": 120
     }
   },
   "surface": {
