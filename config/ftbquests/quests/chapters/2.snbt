@@ -1,0 +1,226 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "2"
+	group: ""
+	id: "1D8FCB1BCBBF2569"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["7329B2D91A628DDC"]
+			id: "62BB13BD22BF1227"
+			tasks: [{
+				id: "18AFDDBCABDAC86F"
+				item: { count: 1, id: "dndesires:hydraulic_press" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 0.0d
+		}
+		{
+			id: "77A2FE57568DFCD0"
+			tasks: [{
+				id: "42961CEF0440C032"
+				item: { count: 1, id: "mekanism:dust_coal" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["77A2FE57568DFCD0"]
+			id: "045AEC08907A8839"
+			tasks: [{
+				id: "2325599918370A0E"
+				item: { count: 1, id: "kubejs:pig_iron_ingot" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B4F69C7B7AFA9F0"]
+			id: "7329B2D91A628DDC"
+			tasks: [{
+				id: "37FA16178E46FEFF"
+				item: { count: 1, id: "kubejs:unforged_steel_ingot" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["62BB13BD22BF1227"]
+			id: "3FCD80B93D6D168D"
+			tasks: [{
+				id: "7C5121988BDF4C00"
+				item: { count: 1, id: "alltheores:steel_ingot" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4F3985EF490E46E1"]
+			id: "7B4F69C7B7AFA9F0"
+			tasks: [{
+				fluid: {
+					amount: 1000
+					id: "tfmg:molten_steel"
+				}
+				id: "4179A27AE3DF9F83"
+				type: "fluid"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["23E4023A85FA66DE"]
+			id: "6ACE403322B43B0C"
+			tasks: [{
+				id: "22DEC4F1D22606B9"
+				item: { count: 1, id: "tfmg:blast_furnace_output" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4CCF80FBF6F3DDF6"]
+			id: "0C73C6B038D068F6"
+			tasks: [{
+				id: "23E650C45DAE1B33"
+				item: { count: 1, id: "tfmg:blast_stove" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1155CE26DB3B2E70"]
+			id: "23E4023A85FA66DE"
+			tasks: [{
+				id: "2E8717D8C22871EF"
+				item: { count: 1, id: "tfmg:fireproof_bricks" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			id: "1155CE26DB3B2E70"
+			tasks: [{
+				id: "3492DC0101A3ABE6"
+				item: { count: 1, id: "tfmg:fireclay_ball" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"0C73C6B038D068F6"
+				"6ACE403322B43B0C"
+				"045AEC08907A8839"
+			]
+			id: "4F3985EF490E46E1"
+			tasks: [{
+				id: "61285116A47CE6FE"
+				item: { count: 1, id: "tfmg:casting_basin" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			id: "4CCF80FBF6F3DDF6"
+			tasks: [{
+				id: "60332623138F6139"
+				item: { count: 1, id: "tfmg:cast_iron_ingot" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			id: "23A4A29E7966D7F9"
+			tasks: [{
+				id: "1C03AD493549209E"
+				item: { count: 1, id: "modern_industrialization:manganese_dust" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["23A4A29E7966D7F9"]
+			id: "22FD25BC490F846A"
+			tasks: [{
+				id: "4DAB7FA6C12C45B8"
+				item: { count: 1, id: "modern_industrialization:manganese_tiny_dust" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"22FD25BC490F846A"
+				"0272107456BCFFB0"
+				"77F0EBF6D1FD4F0E"
+			]
+			id: "0D48771B165528D6"
+			tasks: [{
+				fluid: {
+					amount: 1000
+					id: "alltheores:molten_constantan"
+				}
+				id: "41117824B6EDAE9B"
+				type: "fluid"
+			}]
+			x: 12.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["0D48771B165528D6"]
+			id: "736F872DDD1F4230"
+			tasks: [{
+				id: "62F81EB2E6527FD1"
+				item: { count: 1, id: "alltheores:constantan_ingot" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4F3985EF490E46E1"]
+			id: "0272107456BCFFB0"
+			tasks: [{
+				fluid: {
+					amount: 1000
+					id: "alltheores:molten_copper"
+				}
+				id: "44561FBD64290097"
+				type: "fluid"
+			}]
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4F3985EF490E46E1"]
+			id: "77F0EBF6D1FD4F0E"
+			tasks: [{
+				fluid: {
+					amount: 1000
+					id: "alltheores:molten_nickel"
+				}
+				id: "010B0EA1F545D80E"
+				type: "fluid"
+			}]
+			x: 8.0d
+			y: -6.0d
+		}
+	]
+}
