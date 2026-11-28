@@ -83,7 +83,7 @@
 		{"id":"recipe-53","type":"text","text":"**Inscriber**\nMAKE WITH: Crafting Table\nNEEDS: Unfinished Insulator | Mechanical Press | Copper\nIngot | Osmium Ingot | Steel Ingot","x":6280,"y":5286,"width":530,"height":155,"color":"5"},
 		{"id":"recipe-54","type":"text","text":"**Printed Silicon**\nMAKE WITH: Inscriber\nNEEDS: Silicon (Any Compatible)\nREUSABLE: Inscriber Silicon Press","x":6930,"y":5286,"width":530,"height":155,"color":"5"},
 		{"id":"recipe-58","type":"text","text":"**Logic Processor**\nMAKE WITH: Inscriber\nNEEDS: Printed Silicon | Redstone | Printed Logic Circuit","x":7580,"y":5286,"width":530,"height":155,"color":"5"},
-		{"id":"recipe-31","type":"text","text":"**Treated Osmium**\nMAKE WITH: Mechanical Mixer + Basin + Heat\nNEEDS: Osmium Dust | Kerosene","x":685,"y":5286,"width":530,"height":155,"color":"3"},
+		{"id":"recipe-31","type":"text","text":"**Treated Osmium**\nMAKE WITH: Mechanical Mixer + Basin + Heat\nNEEDS: Osmium Dust | Kerosene\nMI Electric Mixer: 4 Osmium Dust | 750 mB Kerosene -> 4\nPOWER: 32 EU/t | 10 s","x":685,"y":5286,"width":530,"height":205,"color":"3"},
 		{"id":"recipe-32","type":"text","text":"**Osmium Tetroxide Dust**\nMAKE WITH: Mechanical Mixer + Basin + Heat\nNEEDS: Treated Osmium | Glowstone Dust","x":1335,"y":5286,"width":530,"height":155,"color":"3"},
 		{"id":"recipe-36","type":"text","text":"**Metallurgic Infuser**\nMAKE WITH: Crafting Table\nNEEDS: Steel Ingot | Carbon Dust | Osmium Ingot |\nHydraulic Engine | TFMG Steel Casing","x":3285,"y":5526,"width":530,"height":155,"color":"3"},
 		{"id":"recipe-55","type":"text","text":"**Printed Logic Circuit**\nMAKE WITH: Inscriber\nNEEDS: Gold Ingot\nREUSABLE: Inscriber Logic Press","x":6930,"y":5542,"width":530,"height":155,"color":"5"},
