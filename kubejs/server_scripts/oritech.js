@@ -192,4 +192,29 @@ ServerEvents.recipes(event => {
             C: core.center
         }).id(`144craft2:oritech/machine_core_${core.tier}`)
     })
+
+    event.remove({ output: 'oritech:energy_pipe' })
+    event.remove({ output: 'oritech:framed_energy_pipe' })
+    event.remove({ output: 'oritech:energy_pipe_duct_block' })
+    event.replaceInput(
+        { id: 'oritechthings:addon_block_capacitor_tier_2' },
+        'oritech:energy_pipe',
+        'mekanism:basic_universal_cable'
+    )
+    event.replaceInput(
+        { id: 'oritech:crafting/charger' },
+        'oritech:energy_pipe',
+        'mekanism:basic_universal_cable'
+    )
+    event.replaceInput(
+        { id: 'oritech:crafting/chargeralt' },
+        'oritech:energy_pipe',
+        'mekanism:basic_universal_cable'
+    )
+    event.replaceInput(
+        { id: 'oritech:crafting/energyport' },
+        'oritech:energy_pipe',
+        'mekanism:basic_universal_cable'
+    )
+    
 })
