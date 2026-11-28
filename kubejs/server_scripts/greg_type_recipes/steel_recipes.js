@@ -7,7 +7,7 @@ ServerEvents.recipes(event => {
     event.remove({ id: 'tfmg:industrial_blasting/steel' })
     event.remove({ id: 'tfmg:industrial_blasting/steel_from_dust' })
     event.remove({ id: 'tfmg:industrial_blasting/steel_from_raw_iron' })
-    event.remove({ id: 'tfmg:vat_machine_recipe/arc_furnace_steel' })
+    event.remove({ id: 'tfmg:vat/arc_furnace_steel' })
     event.remove({ output: 'oritech:coal_dust' })
 
     event.remove({ id: 'create:crushing/coal_coke' })
@@ -75,9 +75,9 @@ ServerEvents.recipes(event => {
 
     // Molten Steel Tier II
     event.custom({
-        type: 'tfmg:vat_machine_recipe',
+        type: 'tfmg:vat',
         allowed_vat_types: [
-            'tfmg:firebrick_lined_vat'
+            'tfmg:fireproof'
         ],
         ingredients: [
             { tag: 'c:ingots/iron' },

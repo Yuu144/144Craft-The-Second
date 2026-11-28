@@ -22,9 +22,9 @@ ServerEvents.recipes(event => {
     }).id('144craft2:greg_type_recipes/electrum_recipes/alloy_smelter/electrum_ingot')
 
     event.custom({
-        type: 'tfmg:vat_machine_recipe',
+        type: 'tfmg:vat',
         allowed_vat_types: [
-            'tfmg:firebrick_lined_vat'
+            'tfmg:fireproof'
         ],
         ingredients: [
             { tag: 'c:dusts/gold' },

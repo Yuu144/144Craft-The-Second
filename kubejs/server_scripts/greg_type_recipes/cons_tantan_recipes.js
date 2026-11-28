@@ -109,9 +109,9 @@ ServerEvents.recipes(event => {
 
     //Molten Copper T2
     event.custom({
-        type: 'tfmg:vat_machine_recipe',
+        type: 'tfmg:vat',
         allowed_vat_types: [
-            'tfmg:firebrick_lined_vat'
+            'tfmg:fireproof'
         ],
         ingredients: [
             { item: 'minecraft:copper_ingot' },
@@ -142,9 +142,9 @@ ServerEvents.recipes(event => {
 
     //Molten Nickel T2
     event.custom({
-        type: 'tfmg:vat_machine_recipe',
+        type: 'tfmg:vat',
         allowed_vat_types: [
-            'tfmg:firebrick_lined_vat'
+            'tfmg:fireproof'
         ],
         ingredients: [
             { item: 'alltheores:nickel_ingot' },

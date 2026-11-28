@@ -137,7 +137,7 @@
     "mountains": {
       "weight": 3.5,
       "baseScale": 1.0,
-      "verticalScale": 1.0,
+      "verticalScale": 1.6,
       "horizontalScale": 1.2
     },
     "volcano": {
@@ -182,7 +182,7 @@
       "legacyMountainScaling": false,
       "terrainSeedOffset": 0,
       "terrainRegionSize": 2800,
-      "globalVerticalScale": 1.0
+      "globalVerticalScale": 0.8
     },
     "steppe": {
       "weight": 2.0,
@@ -219,7 +219,7 @@
       "spawnType": "CONTINENT_CENTER",
       "worldHeight": 512,
       "worldDepth": 64,
-      "seaLevel": 120
+      "seaLevel": 160
     }
   },
   "surface": {
