@@ -1,5 +1,33 @@
 ServerEvents.recipes(hscraft => {
 
+    // Steel Mechanism
+    hscraft.remove({ id: 'tfmg:sequenced_assembly/steel_mechanism' })
+
+    const unfinishedSteelMechanism = 'tfmg:unfinished_steel_mechanism'
+    hscraft.custom({
+        type: 'create:sequenced_assembly',
+        ingredient: { item: 'tfmg:heavy_plate' },
+        transitional_item: { id: unfinishedSteelMechanism },
+        loops: 2,
+        sequence: [
+            { item: 'tfmg:steel_cogwheel' },
+            { tag: 'c:plates/nickel' },
+            { item: 'tfmg:large_steel_cogwheel' },
+            { tag: 'c:plates/lead' },
+            { item: 'tfmg:screw' },
+            { item: 'tfmg:screwdriver' }
+        ].map(ingredient => ({
+            type: 'create:deploying',
+            ingredients: [{ item: unfinishedSteelMechanism }, ingredient],
+            results: [{ id: unfinishedSteelMechanism }]
+        })),
+        results: [
+            { id: 'tfmg:steel_mechanism', chance: 0.9375 },
+            { id: 'minecraft:compass', chance: 0.03125 },
+            { id: 'tfmg:steel_ingot', chance: 0.03125 }
+        ]
+    }).id('144craft2:greg_type_recipes/create_mechanism_tiers/create/sequenced_assembly/tfmg/steel_mechanism')
+
     //Precision Mechanism
     hscraft.remove({ id: 'create:sequenced_assembly/precision_mechanism' })
     hscraft.remove({ id: 'create_sa:hydraulic_engine_recipe' })

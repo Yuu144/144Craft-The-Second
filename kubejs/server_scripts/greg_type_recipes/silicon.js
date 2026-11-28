@@ -8,10 +8,8 @@ ServerEvents.recipes(event => {
     event.remove({ id: 'tfmg:industrial_blasting/silicon' })
     event.remove({ id: 'tfmg:casting/silicon' })
     event.custom({
-        type: 'tfmg:vat_machine_recipe',
-        allowed_vat_types: [
-            'tfmg:firebrick_lined_vat'
-        ],
+        type: 'tfmg:vat',
+        heat_level: 2,
         ingredients: [
             { tag: 'c:dusts/certus_quartz' },
             { tag: 'c:dusts/certus_quartz' },
@@ -19,11 +17,9 @@ ServerEvents.recipes(event => {
             { tag: 'c:dusts/coal' }
         ],
         machines: [
-            'tfmg:graphite_electrode',
-            'tfmg:graphite_electrode',
-            'tfmg:graphite_electrode'
+            "tfmg:mixer"
         ],
-        min_size: 9,
+        min_size: 1,
         processing_time: 20,
         results: [
             {
