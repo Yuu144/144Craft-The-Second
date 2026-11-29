@@ -155,6 +155,20 @@ ServerEvents.recipes(event => {
     event.smelting('alltheores:steel_ingot', 'mekanism:dust_steel').id('144craft2:greg_type_recipes/steel_recipes/minecraft/smelting/alltheores/steel_ingot')
     event.blasting('alltheores:steel_ingot', 'mekanism:dust_steel').id('144craft2:greg_type_recipes/steel_recipes/minecraft/blasting/alltheores/steel_ingot')
 
+    // Steel Machine Casing
+    const assemblerCasingId = 'modern_industrialization:assembler_generated/steam_age/steel/machine_casing'
+    event.remove({ id: assemblerCasingId })
+    event.custom({
+        type: 'modern_industrialization:assembler',
+        eu: 8,
+        duration: 200,
+        item_inputs: [
+            { tag: 'c:plates/steel', amount: 8 },
+            { item: 'mekanism:steel_casing', amount: 1 }
+        ],
+        item_outputs: [{ item: 'modern_industrialization:steel_machine_casing', amount: 2 }]
+    }).id(assemblerCasingId)
+
     event.remove({ id: 'modern_industrialization:steam_age/steel/machine_casing_asbl' })
     event.shaped('modern_industrialization:steel_machine_casing', [
         'AAA',
