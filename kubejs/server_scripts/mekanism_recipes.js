@@ -21,7 +21,7 @@ ServerEvents.recipes(event => {
     ], {
         A: '#c:ingots/steel',
         B: 'modern_industrialization:carbon_dust',
-        C: 'alltheores:osmium_ingot',
+        C: 'mekanism:steel_casing',
         D: 'create_sa:hydraulic_engine',
         E: 'tfmg:steel_casing'
     }).id('144craft2:mekanism_recipes/minecraft/shaped/mekanism/metallurgic_infuser')
@@ -150,9 +150,9 @@ ServerEvents.recipes(event => {
         duration: 200,
         item_inputs: [
             { item: 'mekanism:alloy_reinforced', amount: 2 },
-            { tag: 'c:plates/enderium', amount: 4 },
-            { tag: 'c:plates/osmium', amount: 2 },
-            { item: 'modern_industrialization:electrum_cable', amount: 4 }
+            { tag: 'c:dusts/osmium', amount: 2 },
+            { tag: 'c:dusts/iron', amount: 2 },
+            { tag: 'c:dusts/gold', amount: 2 }
         ],
         item_outputs: [{ item: 'mekanism:electrolytic_core', amount: 2 }]
     }).id('144craft2:mekanism_recipes/modern_industrialization/assembler/mekanism/electrolytic_core')

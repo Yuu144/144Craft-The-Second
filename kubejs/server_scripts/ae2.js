@@ -78,7 +78,7 @@ ServerEvents.recipes(event => {
         I:'tfmg:unfinished_insulator',
         P:'create:mechanical_press',
         C:'#c:ingots/copper',
-        O:'#c:ingots/osmium',
+        O:'mekanism:steel_casing',
         S:'#c:ingots/steel'
     }).id('144craft2:ae2/inscriber')
 

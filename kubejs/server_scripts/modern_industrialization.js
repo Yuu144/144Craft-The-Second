@@ -1,4 +1,32 @@
 ServerEvents.recipes(event => {
+    // Capacitor
+    const capacitorRecipe = 'modern_industrialization:electric_age/component/craft/capacitor'
+    event.remove({ id: capacitorRecipe })
+    event.shaped('modern_industrialization:capacitor', [
+        ' P ',
+        'WSW',
+        ' A '
+    ], {
+        P: '#c:plates/electrum',
+        W: 'modern_industrialization:copper_wire',
+        S: 'modern_industrialization:rubber_sheet',
+        A: 'mekanism:alloy_infused'
+    }).id(capacitorRecipe)
+
+    // Resistor
+    const resistorRecipe = 'modern_industrialization:electric_age/component/craft/resistor'
+    event.remove({ id: resistorRecipe })
+    event.shaped('3x modern_industrialization:resistor', [
+        ' P ',
+        'FCF',
+        ' A '
+    ], {
+        P: 'minecraft:paper',
+        F: 'modern_industrialization:copper_fine_wire',
+        C: '#c:dusts/coal',
+        A: 'mekanism:alloy_infused'
+    }).id(resistorRecipe)
+
     // Conveyor
     event.replaceInput(
         { output: 'modern_industrialization:conveyor' },

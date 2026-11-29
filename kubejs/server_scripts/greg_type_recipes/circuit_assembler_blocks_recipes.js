@@ -14,11 +14,12 @@ ServerEvents.recipes(event => {
 
     event.shaped('kubejs:circuit_assembler_frame', [
         ' A ',
-        'B B',
+        'BCB',
         ' A '
     ], {
         A: 'modern_industrialization:steel_large_plate',
-        B: 'modern_industrialization:steel_bolt'
+        B: 'modern_industrialization:steel_bolt',
+        C: 'mekanism:alloy_infused'
     }).id('144craft2:greg_type_recipes/circuit_assembler_blocks_recipes/minecraft/shaped/kubejs/circuit_assembler_frame')
 
     event.shaped('kubejs:circuit_assembler_casing', [

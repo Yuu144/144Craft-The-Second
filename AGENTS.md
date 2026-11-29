@@ -1,6 +1,7 @@
 # Workspace instructions
 
 - Always make server and client changes separately.
+- Run Minecraft reload commands or restart a running instance only when the user explicitly asks.
 - Make server changes directly on the remote server, in the server's own files and Git checkout. Do not stage server edits in this client instance.
 - Make client changes in this local `144Craft-The-Second` instance.
 - Shared modpack recipe and progression changes must work in singleplayer too. Unless explicitly scoped to one side, apply them separately to both the remote server and this local instance, including required scripts and datapack tags. Local `kubejs/server_scripts` run in the singleplayer integrated server.
