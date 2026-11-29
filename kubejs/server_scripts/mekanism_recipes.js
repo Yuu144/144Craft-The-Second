@@ -143,6 +143,20 @@ ServerEvents.recipes(event => {
 
     }).id('144craft2:mekanism_recipes/create/sequenced_assembly/mekanism/electrolytic_core')
 
+    // Electrolytic Core
+    event.custom({
+        type: 'modern_industrialization:assembler',
+        eu: 32,
+        duration: 200,
+        item_inputs: [
+            { item: 'mekanism:alloy_reinforced', amount: 2 },
+            { tag: 'c:plates/enderium', amount: 4 },
+            { tag: 'c:plates/osmium', amount: 2 },
+            { item: 'modern_industrialization:electrum_cable', amount: 4 }
+        ],
+        item_outputs: [{ item: 'mekanism:electrolytic_core', amount: 2 }]
+    }).id('144craft2:mekanism_recipes/modern_industrialization/assembler/mekanism/electrolytic_core')
+
     event.shaped('bfr:fusion_reactor_controller', [
         'ABA',
         'CDC',
