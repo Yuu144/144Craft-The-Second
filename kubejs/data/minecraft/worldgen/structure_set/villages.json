@@ -1,9 +1,7 @@
 {
   "placement": {
-    "type": "minecraft:random_spread",
-    "salt": 10387312,
-    "separation": 24,
-    "spacing": 64
+    "type": "largestructlib:grid",
+    "salt": 10387312
   },
   "structures": [
     {
