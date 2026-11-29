@@ -1,5 +1,14 @@
 ServerEvents.recipes(event => {
 
+    // MI processors and printed circuits
+    event.remove({ id: 'modern_industrialization:compat/ae2/calculation_processor' })
+    event.remove({ id: 'modern_industrialization:compat/ae2/engineering_processor' })
+    event.remove({ id: 'modern_industrialization:compat/ae2/logic_processor' })
+    event.remove({ id: 'modern_industrialization:compat/ae2/printed_calculation_processor' })
+    event.remove({ id: 'modern_industrialization:compat/ae2/printed_engineering_processor' })
+    event.remove({ id: 'modern_industrialization:compat/ae2/printed_logic_processor' })
+    event.remove({ id: 'modern_industrialization:compat/ae2/printed_silicon_from_ingot' })
+
     event.remove({ output: 'ae2:controller' })
     event.remove({ output: 'ae2:formation_core' })
     event.remove({ output: 'ae2:annihilation_core' })
