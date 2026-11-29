@@ -22,4 +22,23 @@ ServerEvents.recipes(event => {
         D: 'modern_industrialization:annealed_copper_cable',
         E: 'mekanism:ultimate_control_circuit'
     }).id('144craft2:greg_type_recipes/mi_fusion_reactor/minecraft/shaped/modern_industrialization/highly_advanced_machine_hull')
+
+    // Highly Advanced Machine Hull
+    const hullAssembler = 'modern_industrialization:assembler_generated/electric_age/hull/highly_advanced_machine_hull'
+    event.remove({ id: hullAssembler })
+    event.custom({
+        type: 'modern_industrialization:assembler',
+        eu: 8,
+        duration: 200,
+        item_inputs: [
+            { item: 'modern_industrialization:processing_unit', amount: 1 },
+            { item: 'modern_industrialization:cadmium_battery', amount: 2 },
+            { item: 'modern_industrialization:highly_advanced_machine_casing', amount: 1 },
+            { item: 'modern_industrialization:annealed_copper_cable', amount: 2 },
+            { item: 'mekanism:ultimate_control_circuit', amount: 1 }
+        ],
+        item_outputs: [
+            { item: 'modern_industrialization:highly_advanced_machine_hull', amount: 1 }
+        ]
+    }).id(hullAssembler)
 })
