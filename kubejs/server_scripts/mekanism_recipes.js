@@ -14,6 +14,19 @@ ServerEvents.recipes(event => {
     event.remove({ output: 'mekanismgenerators:heat_generator' })
     //event.remove({ output: 'mekanism:heavy_water' })
 
+    // Advanced Solar Generator
+    event.remove({ id: 'mekanismgenerators:generator/advanced_solar' })
+    event.shaped('mekanismgenerators:advanced_solar_generator', [
+        'PAP',
+        'PAP',
+        'ICI'
+    ], {
+        A: '#mekanism:alloys/infused',
+        C: 'mekanism:basic_control_circuit',
+        I: '#c:ingots/iron',
+        P: 'mekanismgenerators:solar_generator'
+    }).id('mekanismgenerators:generator/advanced_solar')
+
     event.shaped('mekanism:metallurgic_infuser', [
         'AEA',
         'BDB',
