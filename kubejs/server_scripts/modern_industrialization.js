@@ -34,6 +34,9 @@ ServerEvents.recipes(event => {
         'modern_industrialization:electrum_cable'
     )
 
+    // Electric Mixer
+    event.remove({ id: 'modern_industrialization:electric_age/machine/mixer_asbl' })
+
     // Machines that use steam
     event.remove({ output: 'extended_industrialization:steel_alloy_smelter' })
     event.remove({ type: 'extended_industrialization:steel_alloy_smelter' })

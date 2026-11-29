@@ -7,6 +7,21 @@ ServerEvents.recipes(event => {
     event.remove({ id: 'modern_industrialization:alloy/mixer/electrum/dust' })
     event.remove({ id: 'modern_industrialization:alloy/mixer/electrum/tiny_dust' })
 
+    // Foundry Electrum
+    const foundryElectrum = 'oritech:foundry/alloy/electrum'
+    event.remove({ id: foundryElectrum })
+    event.custom({
+        type: 'oritech:foundry',
+        time: 80,
+        ingredients: [
+            { tag: 'c:ingots/gold' },
+            { item: 'alltheores:silver_ingot' }
+        ],
+        results: [
+            { id: 'alltheores:electrum_ingot', count: 1 }
+        ]
+    }).id(foundryElectrum)
+
     // Electrum
     event.custom({
         type: 'extended_industrialization:alloy_smelter',
