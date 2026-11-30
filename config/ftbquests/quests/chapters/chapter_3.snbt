@@ -7,5 +7,402 @@
 	images: [ ]
 	order_index: 2
 	quest_links: [ ]
-	quests: [ ]
+	quests: [
+		{
+			dependencies: [
+				"238BFBCA6957AE25"
+				"685D11891E53F68C"
+				"7FB2D10464E502F7"
+			]
+			id: "532FA7794ED04022"
+			tasks: [{
+				id: "01971CA742FF1DD2"
+				item: { count: 1, id: "tfmg:fireproof_chemical_vat" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2D63067EEE5AA7BA"]
+			id: "238BFBCA6957AE25"
+			tasks: [{
+				id: "0EE2A3331F8FE4FB"
+				item: { count: 1, id: "tfmg:circuit_board" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6D2E8B50EC060D5E"]
+			id: "499CF60216A3AD00"
+			tasks: [{
+				id: "6B72CCA0B4ABA48E"
+				item: { count: 1, id: "tfmg:steel_casing" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -4.0d
+		}
+		{
+			id: "6D2E8B50EC060D5E"
+			tasks: [{
+				id: "06DA0AD8093440DC"
+				item: { count: 1, id: "tfmg:hardened_planks" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dep_line_visibility: {
+				0A61444D24675230: 0b
+			}
+			dependencies: ["0A61444D24675230"]
+			id: "2846FA3AEB6B4B90"
+			tasks: [{
+				fluid: {
+					amount: 1000
+					id: "tfmg:heavy_oil"
+				}
+				id: "678A4DC0FCD0A861"
+				type: "fluid"
+			}]
+			x: -9.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["208ACF134007DA02"]
+			id: "0A61444D24675230"
+			tasks: [{
+				id: "22025AD0E0EDAAB9"
+				item: { count: 1, id: "tfmg:steel_distillation_controller" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"2846FA3AEB6B4B90"
+				"7F79F1C44F87AE27"
+			]
+			id: "685D11891E53F68C"
+			tasks: [{
+				id: "7BE269A437AFBFEF"
+				item: { count: 1, id: "tfmg:rubber_sheet" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["685D11891E53F68C"]
+			id: "4EFAB7B130572899"
+			tasks: [{
+				id: "54ED9363AAB194A7"
+				item: { count: 1, id: "tfmg:steel_chemical_vat" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: 1.5d
+		}
+		{
+			id: "7F79F1C44F87AE27"
+			tasks: [{
+				id: "51E58A4604C66CE9"
+				item: { count: 1, id: "alltheores:sulfur" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2F3D79364CBEF5B8"]
+			id: "02EE0BC7B9C5DD55"
+			tasks: [{
+				id: "5081589FE44AD644"
+				item: { count: 1, id: "tfmg:electrode_holder" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 4.5d
+		}
+		{
+			id: "2F3D79364CBEF5B8"
+			tasks: [{
+				id: "0A94EEEF8D852DFD"
+				item: { count: 1, id: "tfmg:graphite_electrode" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: 3.5d
+		}
+		{
+			dep_line_visibility: {
+				685D11891E53F68C: 0b
+			}
+			dependencies: [
+				"685D11891E53F68C"
+				"54F4B8091BCE7900"
+				"208ACF134007DA02"
+			]
+			id: "2317792326F99C17"
+			tasks: [{
+				id: "3D727479D0F24140"
+				item: { count: 1, id: "tfmg:industrial_mixer" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"47D449F9AF2F70DB"
+				"208ACF134007DA02"
+			]
+			id: "7FB2D10464E502F7"
+			tasks: [{
+				id: "09F4456F6B0ADA79"
+				item: { count: 1, id: "tfmg:generator" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["7B4F69C7B7AFA9F0"]
+			id: "208ACF134007DA02"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "74A62F4B06444FE2"
+				item: { count: 1, id: "tfmg:steel_mechanism" }
+				type: "item"
+			}]
+			x: -6.976190476190467d
+			y: -5.5d
+		}
+		{
+			dependencies: ["2442447044A16165"]
+			id: "747E082FD121902E"
+			tasks: [{
+				id: "0436384DE7CE2383"
+				item: { count: 1, id: "tfmg:capacitor" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["6AC349620623305B"]
+			id: "47D449F9AF2F70DB"
+			tasks: [{
+				id: "0EFC3FFB2B444DFC"
+				item: { count: 1, id: "tfmg:magnet" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["54F4B8091BCE7900"]
+			id: "5A41EED4E33C4629"
+			tasks: [{
+				id: "5CD91E236ECBD310"
+				item: { count: 1, id: "tfmg:magnetic_alloy_ingot" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"5A41EED4E33C4629"
+				"747E082FD121902E"
+				"4B68B5E19F43AD10"
+				"499CF60216A3AD00"
+			]
+			id: "6AC349620623305B"
+			tasks: [{
+				id: "74F7449791C9BD82"
+				item: { count: 1, id: "tfmg:polarizer" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"02EE0BC7B9C5DD55"
+				"532FA7794ED04022"
+			]
+			id: "5572ECE6B16D4A7E"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "281B686AAE653A5F"
+				item: { count: 1, id: "alltheores:electrum_ingot" }
+				type: "item"
+			}]
+			x: -6.978571428571392d
+			y: 5.472874149659766d
+		}
+		{
+			dependencies: ["4F3985EF490E46E1"]
+			id: "54F4B8091BCE7900"
+			tasks: [{
+				id: "52C4DAB9FA5CF48C"
+				item: { count: 1, id: "ae2:silicon" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -2.5d
+		}
+		{
+			dep_line_visibility: {
+				208ACF134007DA02: 1b
+			}
+			dependencies: ["208ACF134007DA02"]
+			id: "4B68B5E19F43AD10"
+			tasks: [{
+				id: "4BFF504E25B242EE"
+				item: { count: 1, id: "tfmg:resistor" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -5.5d
+		}
+		{
+			dep_line_visibility: {
+				11B1D3ECAFE4E7E7: 0b
+				3523C3A3101DB8FD: 0b
+				605E22F14E993A23: 0b
+			}
+			dependencies: [
+				"605E22F14E993A23"
+				"3523C3A3101DB8FD"
+				"11B1D3ECAFE4E7E7"
+			]
+			id: "2D63067EEE5AA7BA"
+			tasks: [{
+				id: "709F482F07FE82B9"
+				item: { count: 1, id: "tfmg:transistor" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"54F4B8091BCE7900"
+				"35A5B8443C1E4C40"
+			]
+			id: "605E22F14E993A23"
+			tasks: [{
+				id: "6DC3B0808DB95831"
+				item: { count: 1, id: "tfmg:p_semiconductor" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"54F4B8091BCE7900"
+				"7F79F1C44F87AE27"
+			]
+			id: "3523C3A3101DB8FD"
+			tasks: [{
+				id: "05E0A0DEE125F251"
+				item: { count: 1, id: "tfmg:n_semiconductor" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -0.5d
+		}
+		{
+			id: "35A5B8443C1E4C40"
+			tasks: [{
+				id: "54F729EED38A1687"
+				item: { count: 1, id: "alltheores:aluminum_ingot" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: -2.5d
+		}
+		{
+			dep_line_visibility: {
+				2317792326F99C17: 0b
+			}
+			dependencies: [
+				"6D596A5BBF558123"
+				"2317792326F99C17"
+				"4EFAB7B130572899"
+			]
+			id: "11B1D3ECAFE4E7E7"
+			tasks: [{
+				id: "09BA8FDE2FFAAFA7"
+				item: { count: 1, id: "tfmg:plastic_sheet" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"2317792326F99C17"
+				"66CA4AB874C90EF9"
+			]
+			id: "6D596A5BBF558123"
+			tasks: [{
+				fluid: {
+					amount: 1000
+					id: "tfmg:ethylene"
+				}
+				id: "6E7CC7C64E87FC47"
+				type: "fluid"
+			}]
+			x: -13.0d
+			y: -2.5d
+		}
+		{
+			dep_line_visibility: {
+				5FF3379470C7E4FB: 1b
+			}
+			dependencies: ["5FF3379470C7E4FB"]
+			id: "66CA4AB874C90EF9"
+			tasks: [{
+				fluid: {
+					amount: 1000
+					id: "tfmg:naphtha"
+				}
+				id: "79EA11C1F9BB2642"
+				type: "fluid"
+			}]
+			x: -13.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["0A61444D24675230"]
+			id: "5FF3379470C7E4FB"
+			tasks: [{
+				id: "4EEB058DCD05AB87"
+				item: { count: 1, id: "tfmg:steel_distillation_output" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: -5.5d
+		}
+		{
+			id: "706B1B60FA5A1164"
+			tasks: [{
+				id: "6B87E748BBF0E04E"
+				type: "custom"
+			}]
+			x: 1.5d
+			y: 3.0d
+		}
+	]
 }

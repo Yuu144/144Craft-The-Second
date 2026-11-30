@@ -20,13 +20,14 @@
 			y: 0.0d
 		}
 		{
+			dependencies: ["742A25491026A3F1"]
 			id: "77A2FE57568DFCD0"
 			tasks: [{
 				id: "42961CEF0440C032"
 				item: { count: 1, id: "mekanism:dust_coal" }
 				type: "item"
 			}]
-			x: -1.0d
+			x: 0.5d
 			y: 0.0d
 		}
 		{
@@ -37,7 +38,7 @@
 				item: { count: 1, id: "kubejs:pig_iron_ingot" }
 				type: "item"
 			}]
-			x: 1.5d
+			x: 3.0d
 			y: 0.0d
 		}
 		{
@@ -54,6 +55,8 @@
 		{
 			dependencies: ["62BB13BD22BF1227"]
 			id: "3FCD80B93D6D168D"
+			shape: "hexagon"
+			size: 1.5d
 			tasks: [{
 				id: "7C5121988BDF4C00"
 				item: { count: 1, id: "alltheores:steel_ingot" }
@@ -63,7 +66,10 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["4F3985EF490E46E1"]
+			dependencies: [
+				"4F3985EF490E46E1"
+				"2A68E740B2FAFFD4"
+			]
 			id: "7B4F69C7B7AFA9F0"
 			tasks: [{
 				fluid: {
@@ -84,7 +90,7 @@
 				item: { count: 1, id: "tfmg:blast_furnace_output" }
 				type: "item"
 			}]
-			x: 4.0d
+			x: 3.5d
 			y: -2.0d
 		}
 		{
@@ -95,7 +101,7 @@
 				item: { count: 1, id: "tfmg:blast_stove" }
 				type: "item"
 			}]
-			x: 4.0d
+			x: 3.5d
 			y: 2.0d
 		}
 		{
@@ -106,17 +112,18 @@
 				item: { count: 1, id: "tfmg:fireproof_bricks" }
 				type: "item"
 			}]
-			x: 1.5d
+			x: 1.0d
 			y: -2.0d
 		}
 		{
+			dependencies: ["742A25491026A3F1"]
 			id: "1155CE26DB3B2E70"
 			tasks: [{
 				id: "3492DC0101A3ABE6"
 				item: { count: 1, id: "tfmg:fireclay_ball" }
 				type: "item"
 			}]
-			x: -1.0d
+			x: -1.5d
 			y: -2.0d
 		}
 		{
@@ -135,24 +142,26 @@
 			y: 0.0d
 		}
 		{
+			dependencies: ["742A25491026A3F1"]
 			id: "4CCF80FBF6F3DDF6"
 			tasks: [{
 				id: "60332623138F6139"
 				item: { count: 1, id: "tfmg:cast_iron_ingot" }
 				type: "item"
 			}]
-			x: 1.5d
+			x: 1.0d
 			y: 2.0d
 		}
 		{
+			dependencies: ["742A25491026A3F1"]
 			id: "23A4A29E7966D7F9"
 			tasks: [{
 				id: "1C03AD493549209E"
 				item: { count: 1, id: "modern_industrialization:manganese_dust" }
 				type: "item"
 			}]
-			x: 8.0d
-			y: -2.0d
+			x: 2.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["23A4A29E7966D7F9"]
@@ -162,8 +171,8 @@
 				item: { count: 1, id: "modern_industrialization:manganese_tiny_dust" }
 				type: "item"
 			}]
-			x: 10.5d
-			y: -2.0d
+			x: 4.5d
+			y: -4.0d
 		}
 		{
 			dependencies: [
@@ -180,7 +189,7 @@
 				id: "41117824B6EDAE9B"
 				type: "fluid"
 			}]
-			x: 12.0d
+			x: 7.0d
 			y: -4.0d
 		}
 		{
@@ -191,7 +200,7 @@
 				item: { count: 1, id: "alltheores:constantan_ingot" }
 				type: "item"
 			}]
-			x: 14.5d
+			x: 9.5d
 			y: -4.0d
 		}
 		{
@@ -205,8 +214,8 @@
 				id: "44561FBD64290097"
 				type: "fluid"
 			}]
-			x: 8.0d
-			y: -4.0d
+			x: 7.5d
+			y: -2.0d
 		}
 		{
 			dependencies: ["4F3985EF490E46E1"]
@@ -219,8 +228,75 @@
 				id: "010B0EA1F545D80E"
 				type: "fluid"
 			}]
+			x: 5.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["742A25491026A3F1"]
+			id: "108407BE4FA66539"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "131B8F7DDF72E75C"
+				item: { count: 1, id: "modern_industrialization:coke_oven" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["6AC86F430A9AC8C7"]
+			id: "2A68E740B2FAFFD4"
+			tasks: [{
+				id: "6C9E42A4BA04839F"
+				item: { count: 1, id: "tfmg:coal_coke_dust" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["108407BE4FA66539"]
+			id: "6AC86F430A9AC8C7"
+			tasks: [{
+				id: "44948ED2A7B6042D"
+				item: { count: 1, id: "modern_industrialization:coke" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 2.5d
+		}
+		{
+			id: "1A54F900974F341B"
+			tasks: [{
+				id: "0CE5B38880B673B2"
+				item: { count: 1, id: "adpother:iron_filter_frame" }
+				type: "item"
+			}]
 			x: 8.0d
-			y: -6.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["1A54F900974F341B"]
+			id: "18B99FFBA4DC4455"
+			tasks: [{
+				id: "6B03B8F161BA75D9"
+				item: { count: 1, id: "adpother:gold_filter_frame" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["18B99FFBA4DC4455"]
+			id: "7204689FCFD208AF"
+			tasks: [{
+				id: "18A4F24F8C09C4A4"
+				item: { count: 1, id: "adpother:diamond_filter_frame" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 3.5d
 		}
 	]
 }

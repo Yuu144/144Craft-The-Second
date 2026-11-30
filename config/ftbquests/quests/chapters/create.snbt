@@ -5,7 +5,7 @@
 	group: ""
 	id: "1343E1B2C0206494"
 	images: [ ]
-	order_index: 4
+	order_index: 5
 	quest_links: [ ]
 	quests: [
 		{
@@ -338,7 +338,7 @@
 				item: { count: 1, id: "create:rope_pulley" }
 				type: "item"
 			}]
-			x: 5.5d
+			x: 6.0d
 			y: -1.0d
 		}
 		{
@@ -369,7 +369,7 @@
 				item: { count: 1, id: "create:depot" }
 				type: "item"
 			}]
-			x: 6.5d
+			x: 7.0d
 			y: -0.5d
 		}
 		{

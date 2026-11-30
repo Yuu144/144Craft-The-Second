@@ -4,6 +4,7 @@
 	chapter.0B826D13BAD43EEB.title: "Draconic Evolution"
 	chapter.0EBC9B8BF95312C7.title: "Mekanism"
 	chapter.1343E1B2C0206494.title: "Create"
+	chapter.1C0554B1189DA982.title: "Chapter 4"
 	chapter.1D8FCB1BCBBF2569.title: "Chapter 2"
 	chapter.52D4D69A408F6303.title: "Chapter 3"
 	chapter.5F90DDF43BAE564C.title: "Mekanism: Part 2"
@@ -20,6 +21,7 @@
 	quest.0BA3A51C1A59AFC1.title: "Mechanical Belt"
 	quest.0E1ECD1C3FD827A1.title: "Copper Casing"
 	quest.0E304A303952855C.title: "Steel Ingot"
+	quest.108407BE4FA66539.title: "Coke is good for you!"
 	quest.129E09C03E40BA57.quest_desc: [""]
 	quest.129E09C03E40BA57.title: "Reactor Fuel"
 	quest.12BDE512C734D19A.title: "Basic Draconium Core"
@@ -79,6 +81,7 @@
 	quest.41BD497108CA109F.title: "Awakened Draconium"
 	quest.421954D7D46FAAD6.quest_desc: ["These Stabilizers...uhm yeah...stabilize"]
 	quest.421954D7D46FAAD6.title: "Energy Core Stabilizers"
+	quest.43B3BBC5F5903CA6.title: "Chitin"
 	quest.43C2B07AB25C708E.quest_desc: [""]
 	quest.43C2B07AB25C708E.title: "Draconic Tools"
 	quest.45EE60207C466D6C.title: "Visit the End"
@@ -125,6 +128,7 @@
 	quest.6DBD81BA83B1D0A5.quest_desc: [""]
 	quest.6DBD81BA83B1D0A5.title: "Draconic Capacitor"
 	quest.6F68AF03BFDA3F6B.title: "Andesite Andesite and more Andesite"
+	quest.706B1B60FA5A1164.title: "Negro"
 	quest.71070E97678594DC.title: "Encased"
 	quest.713D3B3954E58C4A.quest_desc: [""]
 	quest.713D3B3954E58C4A.quest_subtitle: "Stores: 1,640,000,000 RF"
@@ -159,6 +163,7 @@
 	task.07AB9DC4F6E3EC8E.title: "Applied Energistics"
 	task.07B74AC7C0825C56.title: "Mekanism :3"
 	task.08DA73B1AC17E5F5.title: "Crafting Storage"
+	task.0A2DC15DF606B63A.title: "Chitin"
 	task.14DEFFB80CC96BC1.title: "Dense "
 	task.17D3E72034A08362.title: "Fissile Fuel"
 	task.2374926746945985.title: "Bio Fuel"

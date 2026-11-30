@@ -21,7 +21,8 @@
   "Shell settings": {},
   "comment_lists": "Id lists support: full id (modid:name), namespace.*, *, #modid:tag. Structure blacklist: never processed. Foundation blacklist: template files (.nbt) of pieces (classic and jigsaw) that never get a foundation: the terrain is still cleared around them but never raised under them. Force list: always processed, ignoring the blacklist and the automatic floating/water/underground detection.",
   "Structure blacklist": [
-    "minecraft.*"
+    "minecraft.*",
+    "ae2:meteorite"
   ],
   "Foundation blacklist": [],
   "Force list": [

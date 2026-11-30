@@ -67,3 +67,14 @@ Check this file before updating or reinstalling patched mods. Keep all retained 
 - SGI diagnostic patches are now archived only: original SGI 2.1.0 restored to mods/structure_generation_improver-2.1.0-neoforge-1.21.1.jar. Its SHA256 is 344dade71609f73dcb68ce06c535b82b54055019cfa9df877c052b276b0fab1a.
 - Restart required to stop the running diagnostics. No restart performed. Logs, configs and worlds unchanged.
 - DO NOT UPDATE WGA until checked/reapplied; recheck when updating SGI.
+
+
+## SGI village diagnostics-1 - DO NOT UPDATE
+
+- Structure Generation Improver 2.1.0 NeoForge 1.21.1; server installed JAR: mods/structure_generation_improver-2.1.0-neoforge-1.21.1.jar.
+- Purpose: focused read-only logging of village piece selection, floors, foundation decisions and terrain shaping around X 10694, Z 3522. No intentional terrain behavior change.
+- Original backup: patched-mods/structure_generation_improver/2.1.0/original.jar; versioned patched backup and inspectable patch source/build/restore scripts: patched-mods/structure_generation_improver/2.1.0/diagnostics-village-1/. See README.md and SHA256SUMS.
+- Original SHA-256: 344dade71609f73dcb68ce06c535b82b54055019cfa9df877c052b276b0fab1a.
+- Patched SHA-256: 69a376559b7439bdad4c664816475398cadb4e38fbedd617134a4be60eede5d5.
+- Logs: logs/sgi-village-diagnostics.log and rotations; restart required. Earlier SGI installation notes above are historical.
+- DO NOT UPDATE until checked or reapplied.
