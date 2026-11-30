@@ -1,0 +1,6 @@
+#Immunity on respawn: nothing can kill you for a few seconds.
+immunity_enabled = true
+#Immunity duration in seconds.
+# Default: 30.0
+# Range: 0.0 ~ 300.0
+immunity_seconds = 30.0
