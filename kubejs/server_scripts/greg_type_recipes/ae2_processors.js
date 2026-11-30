@@ -30,26 +30,26 @@ ServerEvents.recipes(event => {
     event.remove({ id: 'ae2:network/cells/item_storage_components_cell_16k_part' })
     event.shaped('ae2:cell_component_16k', [
         'BEB',
-        'LGL',
+        'LPL',
         ' L '
     ], {
         B: 'modern_industrialization:analog_circuit_board',
         E: 'ae2:engineering_processor',
         L: 'ae2:cell_component_4k',
-        G: 'ae2:quartz_glass'
+        P: 'oritech:plastic_sheet'
     }).id('144craft2:greg_type_recipes/ae2_processors/minecraft/shaped/ae2/cell_component_16k')
 
     // 64K Storage Component
     event.remove({ id: 'ae2:network/cells/item_storage_components_cell_64k_part' })
     event.shaped('ae2:cell_component_64k', [
         'BCB',
-        'LPL',
+        'LTL',
         ' L '
     ], {
         B: 'modern_industrialization:electronic_circuit_board',
         C: 'extendedae:concurrent_processor',
         L: 'ae2:cell_component_16k',
-        P: 'oritech:plastic_sheet'
+        T: 'modern_industrialization:titanium_plate'
     }).id('144craft2:greg_type_recipes/ae2_processors/minecraft/shaped/ae2/cell_component_64k')
 
     // 256K Storage Component
