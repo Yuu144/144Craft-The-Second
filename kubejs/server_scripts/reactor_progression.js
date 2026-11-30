@@ -27,4 +27,17 @@ ServerEvents.recipes(event => {
         T: 'modern_industrialization:titanium_plate',
         H: 'mekanism:hdpe_sheet'
     }).id('144craft2:bigreactors/reinforced/casing')
+    // Reinforced Reactor Fuel Rod
+    event.remove({ id: 'bigreactors:reactor/reinforced/fuelrod_ingots_uranium' })
+    event.remove({ id: 'bigreactors:reactor/reinforced/fuelrod_ingots_yellorium' })
+    event.shaped('bigreactors:reinforced_reactorfuelrod', [
+        'MGM',
+        'LSL',
+        'MGM'
+    ], {
+        M: '#c:ingots/steel',
+        G: '#c:ingots/graphite',
+        L: '#c:glass_blocks',
+        S: 'tfmg:steel_mechanism'
+    }).id('144craft2:bigreactors/reinforced/fuelrod')
 })
