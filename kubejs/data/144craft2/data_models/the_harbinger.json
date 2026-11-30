@@ -1,0 +1,30 @@
+{
+    "entity": "cataclysm:the_harbinger",
+    "variants": [],
+    "name_color": "#8248A8",
+    "display": {
+        "y_offset": 0,
+        "scale": 0.35
+    },
+    "sim_cost": 4096,
+    "input": {
+        "item": "hostilenetworks:prediction_matrix"
+    },
+    "base_drop": {
+        "id": "hostilenetworks:overworld_prediction"
+    },
+    "trivia": "entity.cataclysm.the_harbinger",
+    "fabricator_drops": [
+        {
+            "id": "cataclysm:witherite_ingot",
+            "count": 1
+        }
+    ],
+    "data_gained": {
+        "faulty": 3,
+        "basic": 3,
+        "advanced": 3,
+        "superior": 3,
+        "self_aware": 3
+    }
+}
