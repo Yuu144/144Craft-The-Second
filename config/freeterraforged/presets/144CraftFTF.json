@@ -219,7 +219,7 @@
       "spawnType": "CONTINENT_CENTER",
       "worldHeight": 640,
       "worldDepth": 64,
-      "seaLevel": 120
+      "seaLevel": 140
     }
   },
   "surface": {
