@@ -176,4 +176,16 @@ ServerEvents.recipes(event => {
     event.remove({ id: 'modern_industrialization:quantum_leggings' })
     event.remove({ id: 'modern_industrialization:quantum_boots' })
     event.remove({ id: 'modern_industrialization:quantum_sword' })
+
+    event.remove({ id: 'modern_industrialization:steam_age/fireclay/coke_oven' })
+    event.remove({ id: 'modern_industrialization:steam_age/fireclay/packer/coke_oven' })
+    event.shaped('modern_industrialization:coke_oven', [
+        'ABA',
+        'ACA',
+        'AAA'
+    ], {
+        A: 'minecraft:bricks',
+        B: 'create:precision_mechanism',
+        C: 'modern_industrialization:bronze_furnace'
+    }).id('144craft2:modern_industrialization/coke_oven')
 })
