@@ -112,9 +112,12 @@
 			dependencies: [
 				"2442447044A16165"
 				"1CC27F80B7B400C9"
-				"3EFF7A7A6D7EB709"
+				"05F3AA7BE5B37E30"
+				"1DEDE997F7FAD1F6"
 			]
 			id: "742A25491026A3F1"
+			shape: "hexagon"
+			size: 1.5d
 			tasks: [{
 				count: 5L
 				id: "2FC7CAC624352ED1"
@@ -157,6 +160,8 @@
 				"2180036C534CBFB3"
 			]
 			id: "5EA23BD8785AB214"
+			shape: "hexagon"
+			size: 1.5d
 			tasks: [{
 				id: "49DE238E8929DD09"
 				item: { count: 1, id: "create_sa:hydraulic_engine" }
@@ -234,7 +239,7 @@
 			y: -6.0d
 		}
 		{
-			dependencies: ["3CF9B11120F88DF3"]
+			dependencies: ["1B1B5C9DDECAB83D"]
 			id: "5F32BA75A9A96CC4"
 			tasks: [{
 				count: 2L
@@ -253,7 +258,7 @@
 				item: { count: 1, id: "storagedrawers:upgrade_template" }
 				type: "item"
 			}]
-			x: 12.0d
+			x: 13.0d
 			y: 1.0d
 		}
 		{
@@ -267,6 +272,16 @@
 			}]
 			x: 6.5d
 			y: -2.5d
+		}
+		{
+			id: "1DEDE997F7FAD1F6"
+			tasks: [{
+				id: "3FFCEC2A3822CB65"
+				item: { count: 1, id: "minecraft:quartz" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 2.0d
 		}
 	]
 }
