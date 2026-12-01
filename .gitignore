@@ -39,5 +39,9 @@ addons/ftf-terrain-debug/run/
 addons/144craft-foundations/.gradle/
 addons/144craft-foundations/build/
 addons/144craft-foundations/run/
+!addons/betterdarkness-sync/
+!addons/betterdarkness-sync/**
+addons/betterdarkness-sync/.gradle/
+addons/betterdarkness-sync/build/
 !disabled-mods/structure-generation-improver/
 !disabled-mods/structure-generation-improver/**
