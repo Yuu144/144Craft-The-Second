@@ -2,7 +2,7 @@
 	#Seconds the death scene lasts before respawn.
 	# Default: 6.0
 	# Range: 1.0 ~ 30.0
-	scene_duration_seconds = 6.0
+	scene_duration_seconds = 4.0
 	#Death style: default, glitch, tv, crimson, glass, void, none (none = no effect.
 	death_variant = "default"
 	#true = show the cinematic then respawn. false = keep the vanilla death screen.
@@ -14,7 +14,7 @@
 	#Show the real death cause above the text.
 	show_death_cause = false
 	#Random texts shown on death.
-	messages = ["Bro...", "O Algo, O Algo.", "Peinlich.", "Get a job.", "Bit** ass nig**"]
+	messages = ["Bro...", "O Algo, O Algo.", "Peinlich.", "Get a job.", "Bit** ass nig**", "L", "Selbst Christopher besser", "Gehirn dünnschiss?", "Bet you like dying you lil sub huh?", "N****", "Remember 2011", "*insert generic complain by player*", "If you respawn your'oue gay"]
 
 [effect]
 	#VHS scanlines/noise intensity.
