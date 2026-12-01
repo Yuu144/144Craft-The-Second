@@ -3,8 +3,8 @@
 "Lurker Anticipation Music" = true
 #if set to true then a message will be shown before the Lurker chase
 "Lurker Anticipation Quotes" = true
-"Pop Up Jumpscare" = true
-"Jumpscare Sound" = true
+"Pop Up Jumpscare" = false
+"Jumpscare Sound" = false
 #If set to false the lurker will chase you for approximately 2 minutes, if set to true the lurker will chase you for approximately 3 minutes
 "Longer Lurker Chase" = false
 "Spooky Ambience" = true
