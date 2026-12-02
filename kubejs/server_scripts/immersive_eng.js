@@ -80,7 +80,7 @@ ServerEvents.recipes(event => {
                 item: 'alltheores:constantan_plate'
             },
             {
-                tag: 'c:gears/constantan'
+                item: 'modern_industrialization:basic_upgrade'
             },
             {
                 item: 'alltheores:constantan_plate'
@@ -120,7 +120,7 @@ ServerEvents.recipes(event => {
                 item: 'mekanism:steel_casing'
             },
             {
-                tag: 'c:gears/enderium'
+                item: 'modern_industrialization:advanced_upgrade'
             },
             {
                 item: 'oritech:machine_core_4'
@@ -308,4 +308,6 @@ ServerEvents.recipes(event => {
         D: 'industrialforegoing:machine_frame_pity',
         E: 'create:mechanical_piston'
     }).id('144craft2:immersive_eng/minecraft/shaped/industrialforegoing/fluid_extractor')
+
+    event.remove({ id: 'industrialforegoing:fluid_extractor' })
 })
