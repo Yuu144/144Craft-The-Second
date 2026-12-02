@@ -416,23 +416,25 @@ ServerEvents.recipes(event => {
     }).id('144craft2:mekanism_recipes/minecraft/shaped/tfmg/lithium_ingot')
 
     event.shaped('mekanism:upgrade_speed', [
-        'CBC',
-        'BAB',
-        'CBC'
+        'CAC',
+        'BBB',
+        'CUC'
     ], {
-        B: 'alltheores:aluminum_plate',
         A: 'tfmg:lithium_charge',
-        C: 'mekanism:alloy_infused'
+        B: 'alltheores:aluminum_plate',
+        C: 'mekanism:alloy_infused',
+        U: 'modern_industrialization:steel_upgrade'
     }).id('144craft2:mekanism_recipes/minecraft/shaped/mekanism/upgrade_speed')
 
     event.shaped('mekanism:upgrade_energy', [
-        'CBC',
-        'BAB',
-        'CBC'
+        'CAC',
+        'BBB',
+        'CUC'
     ], {
         A: 'tfmg:lithium_nugget',
         B: 'alltheores:gold_plate',
-        C: 'mekanism:alloy_infused'
+        C: 'mekanism:alloy_infused',
+        U: 'modern_industrialization:steel_upgrade'
     }).id('144craft2:mekanism_recipes/minecraft/shaped/mekanism/upgrade_energy')
 
 })
