@@ -5,8 +5,8 @@ version = 0
 surfaceTimeMultiplier = 1.0
 
 [timers.spawn]
-canSpawnMin = 300
-canSpawnMax = 600
+canSpawnMin = 600
+canSpawnMax = 1000
 canSpawnCooldownChance = 0.4
 canSpawnCooldown = 1200
 
@@ -39,7 +39,7 @@ surfaceBiomes = [  ]
 [behaviour]
 spottingRange = 60
 shouldAvoidArmor = true
-canDisableShields = true
+canDisableShields = false
 canClimb = true
 canBreakDoor = true
 doorBreakTime = 3
