@@ -9,7 +9,7 @@ ServerEvents.recipes(event => {
         C: 'mekanism:basic_control_circuit',
         R: 'modern_industrialization:robot_arm',
         A: 'modern_industrialization:assembler',
-        G: 'alltheores:steel_gear'
+        G: 'alltheores:netherite_gear'
     }).id('144craft2:circuit_assembler_controller')
 
     event.shaped('kubejs:circuit_assembler_frame', [
