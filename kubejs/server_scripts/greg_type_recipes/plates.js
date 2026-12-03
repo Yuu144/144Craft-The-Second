@@ -30,6 +30,7 @@ const curvedPlateOutputs = {
 }
 
 ServerEvents.recipes(event => {
+    // Plates
     // Netherite Plate
     event.remove({ id: 'alltheores:crafting/netherite/plate' })
     standardizedPlateMaterials.forEach(material => {
