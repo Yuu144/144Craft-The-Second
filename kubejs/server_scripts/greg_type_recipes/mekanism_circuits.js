@@ -159,10 +159,6 @@ ServerEvents.recipes(event => {
                 item: "mekanism:ingot_refined_obsidian"
             },
             {
-                amount: 1,
-                item: "oritech:overcharged_crystal"
-            },
-            {
                 amount: 4,
                 item: "oritech:reinforced_carbon_sheet"
             },
