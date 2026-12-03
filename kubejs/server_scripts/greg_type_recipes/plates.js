@@ -31,9 +31,12 @@ const curvedPlateOutputs = {
 
 ServerEvents.recipes(event => {
     // Plates
+    // Netherite Plate
+    event.remove({ id: 'alltheores:crafting/netherite/plate' })
     standardizedPlateMaterials.forEach(material => {
         const plate = 'alltheores:' + material + '_plate'
-        const metal = (material === 'diamond' ? 'c:gems/' : 'c:ingots/') + material
+        const metal = material === 'netherite' ? 'c:scraps/netherite'
+            : (material === 'diamond' ? 'c:gems/' : 'c:ingots/') + material
         const path = '144craft2:plates/' + material + '/'
         const sources = [plate]
         if (nativeFlatPlateMaterials.includes(material)) {
@@ -91,6 +94,7 @@ ServerEvents.recipes(event => {
 })
 
 ServerEvents.tags('item', event => {
+    event.add('c:scraps/netherite', 'minecraft:netherite_scrap')
     standardizedPlateMaterials.forEach(material => {
         const output = curvedPlateOutputs[material]
         if (Item.exists(output)) event.add('c:curved_plates/' + material, output)

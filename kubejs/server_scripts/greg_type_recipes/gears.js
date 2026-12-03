@@ -8,6 +8,12 @@ ServerEvents.recipes(event => {
 
     gearCustomRingMaterials.forEach(material => {
         if (!Item.exists('kubejs:' + material + '_ring') || !Item.exists('kubejs:' + material + '_bolt')) return
+        // Netherite Ring
+        if (material === 'netherite') {
+            event.shaped('kubejs:netherite_ring', [' S ', 'S S', ' S '], { S: '#c:scraps/netherite' })
+                .id('144craft2:gears/ring/netherite')
+            return
+        }
         event.shaped('2x kubejs:' + material + '_ring', ['BRB', 'R R', 'BRB'], {
             B: 'kubejs:' + material + '_bolt',
             R: '#c:rods/' + material
