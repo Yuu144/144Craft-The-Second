@@ -78,15 +78,16 @@ ServerEvents.recipes(event => {
     }).id('144craft2:mekanism_recipes/minecraft/shaped/mekanismgenerators/bio_generator')
 
     event.shaped('mekanismgenerators:gas_burning_generator', [
-        'ABA',
+        'AMA',
         'CDC',
-        'EBE'
+        'EGE'
     ], {
-        A: 'alltheores:osmium_ingot',
-        B: 'mekanism:alloy_infused',
+        A: 'kubejs:osmium_curved_plate',
         C: 'mekanismgenerators:bio_generator',
         D: 'mekanism:electrolytic_core',
-        E: 'mekanism:steel_casing'
+        E: 'mekanism:steel_casing',
+        G: 'mekanism:advanced_control_circuit',
+        M: 'modern_industrialization:large_motor'
     }).id('144craft2:mekanism_recipes/minecraft/shaped/mekanismgenerators/gas_burning_generator')
 
     event.custom({
