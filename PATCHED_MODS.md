@@ -79,3 +79,11 @@ Check this file before updating or reinstalling patched mods. Keep all retained 
 - Original SHA-256: `fe2ea7737a0bcc62fff3967e96bd1186b2d3ac54f44bd3ead437a1ac6e1c580b`.
 - Addon SHA-256: `236b5c08844e134bbfbe80462a0b7bff6e35fe7dc3cbf253c263cdeff104b81c`. Built on the client with Java 21 and Gradle 9.4.1; the same JAR is on the server.
 - DO NOT UPDATE Better Darkness until checked or reapplied. Retain backups.
+
+## Iceberg patch-1 - DO NOT UPDATE
+
+- Mod: Iceberg 1.3.2 NeoForge 1.21.1 (latest at patch time). Client only.
+- Installed: mods/Iceberg-1.21.1-neoforge-1.3.2.jar
+- Purpose: remove 4 stale `azurelib.*` mixins; AzureLib 3.1.11 lacks their target classes, causing ClassNotFoundException spam per armor render.
+- Archive: patched-mods/iceberg/1.3.2/ (original.jar, patched.jar, build.py, hashes.txt, README.md).
+- Recheck when Iceberg or AzureLib updates.
