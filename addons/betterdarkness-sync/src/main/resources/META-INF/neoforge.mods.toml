@@ -4,7 +4,7 @@ license="MIT"
 
 [[mods]]
 modId="betterdarknesssync"
-version="1.0.0"
+version="1.1.0"
 displayName="Better Darkness Sync"
 description="Synchronizes the Better Darkness gamerule."
 
@@ -28,3 +28,6 @@ type="required"
 versionRange="[1.0.0,)"
 ordering="AFTER"
 side="BOTH"
+
+[[mixins]]
+config="betterdarknesssync.mixins.json"

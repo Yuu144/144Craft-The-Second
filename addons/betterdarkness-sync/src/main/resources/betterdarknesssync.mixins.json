@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.craft144.betterdarknesssync.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "BetterDarknessCavesMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

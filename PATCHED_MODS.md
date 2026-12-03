@@ -5,6 +5,7 @@ Check this file before updating or reinstalling patched mods. Keep all retained 
 | Mod | Original version | Installed filename | Location | Status |
 | --- | --- | --- | --- | --- |
 | Voxy Server Side (VSS) | 0.3.5-neoforge-1.21.1 | `mods/vss-0.3.5-neoforge-1.21.1.jar` | Remote server; removed 2026-11-21 | **DO NOT UPDATE** if reinstalling until checked or reapplied |
+| Better Darkness (with betterdarkness-sync addon) | 1.0.0 | `mods/betterdarkness-1.21.1-neoforge-1.0.0.jar`, `mods/betterdarkness-sync-1.1.0.jar` | Client and server | **DO NOT UPDATE** until checked |
 
 ## VSS patch-1
 
@@ -78,3 +79,14 @@ Check this file before updating or reinstalling patched mods. Keep all retained 
 - Patched SHA-256: 69a376559b7439bdad4c664816475398cadb4e38fbedd617134a4be60eede5d5.
 - Logs: logs/sgi-village-diagnostics.log and rotations; restart required. Earlier SGI installation notes above are historical.
 - DO NOT UPDATE until checked or reapplied.
+
+## Better Darkness + betterdarkness-sync 1.1.0 - DO NOT UPDATE
+
+- Better Darkness 1.0.0 NeoForge 1.21.1 is unmodified. The changes are in the separate addon `betterdarkness-sync` 1.1.0, which is required on client and server.
+- Installed: `mods/betterdarkness-1.21.1-neoforge-1.0.0.jar` and `mods/betterdarkness-sync-1.1.0.jar`. Restart required; no restart performed.
+- Purpose: client follows the server `darknessLevel` gamerule and cannot turn it off. A client mixin makes darkness apply to caves only (no time of day or weather, no Nether or End).
+- The mixin targets the private method `computeEffectiveLightFraction` of Better Darkness 1.0.0. Recheck it before updating Better Darkness.
+- Backup, build and restore: `patched-mods/betterdarkness/1.0.0/` (`original.jar`, `betterdarkness-sync-1.1.0.jar`, `SHA256SUMS`, `README.md`). Addon source: `addons/betterdarkness-sync/`.
+- Original SHA-256: `fe2ea7737a0bcc62fff3967e96bd1186b2d3ac54f44bd3ead437a1ac6e1c580b`.
+- Addon SHA-256: `236b5c08844e134bbfbe80462a0b7bff6e35fe7dc3cbf253c263cdeff104b81c`. Built on the client with Java 21 and Gradle 9.4.1; the same JAR is on the server.
+- DO NOT UPDATE Better Darkness until checked or reapplied. Retain backups.
