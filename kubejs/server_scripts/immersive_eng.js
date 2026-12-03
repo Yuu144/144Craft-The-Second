@@ -102,13 +102,13 @@ ServerEvents.recipes(event => {
         type: 'industrialforegoing:dissolution_chamber',
         input: [
             {
-                tag: 'c:plastics'
+                item: 'minecraft:nether_star'
             },
             {
                 tag: 'industrialforegoing:machine_frame/simple'
             },
             {
-                tag: 'c:plastics'
+                item: 'minecraft:nether_star'
             },
             {
                 item: 'oritech:reinforced_carbon_sheet'
