@@ -525,7 +525,3 @@ addons/144craft-foundations/run/
 !patched-mods/structure_generation_improver/**
 patched-mods/structure_generation_improver/**/build/
 
-!addons/betterdarkness-sync/
-!addons/betterdarkness-sync/**
-addons/betterdarkness-sync/.gradle/
-addons/betterdarkness-sync/build/

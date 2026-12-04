@@ -323,13 +323,14 @@
 			y: -0.5d
 		}
 		{
+			dependencies: ["082409ED65DA7BD4"]
 			id: "35A5B8443C1E4C40"
 			tasks: [{
 				id: "54F729EED38A1687"
 				item: { count: 1, id: "alltheores:aluminum_ingot" }
 				type: "item"
 			}]
-			x: -10.5d
+			x: -10.0d
 			y: -2.5d
 		}
 		{
@@ -396,13 +397,15 @@
 			y: -5.5d
 		}
 		{
-			id: "706B1B60FA5A1164"
+			dependencies: ["4EFAB7B130572899"]
+			id: "082409ED65DA7BD4"
 			tasks: [{
-				id: "6B87E748BBF0E04E"
-				type: "custom"
+				id: "1F7D2542BEFA151C"
+				item: { count: 1, id: "modern_industrialization:bauxite_dust" }
+				type: "item"
 			}]
-			x: 1.5d
-			y: 3.0d
+			x: -11.0d
+			y: -1.0d
 		}
 	]
 }

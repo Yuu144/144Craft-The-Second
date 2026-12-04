@@ -11,6 +11,7 @@
 		{
 			id: "0C19D4864A76AD14"
 			shape: "gear"
+			size: 1.5d
 			tasks: [
 				{
 					id: "6D97155FB5D9A9DE"
@@ -31,28 +32,18 @@
 				}
 			]
 			x: -7.5d
-			y: 0.0d
+			y: -2.5d
 		}
 		{
-			id: "59DAAE61E44BB962"
-			tasks: [{
-				id: "7581645B14C99641"
-				item: { count: 1, id: "modern_industrialization:tungsten_ingot" }
-				type: "item"
-			}]
-			x: -4.5d
-			y: -2.0d
-		}
-		{
-			dependencies: ["0C19D4864A76AD14"]
+			dependencies: ["520F3EEA32275BF8"]
 			id: "2CF241C412F98B19"
 			tasks: [{
 				id: "64BC615B1B01BD7D"
 				item: { count: 1, id: "modern_industrialization:annealed_copper_ingot" }
 				type: "item"
 			}]
-			x: -5.0d
-			y: 0.0d
+			x: -2.0d
+			y: -4.5d
 		}
 		{
 			id: "62A3D11931111881"
@@ -61,23 +52,29 @@
 				item: { count: 1, id: "mekanism:advanced_control_circuit" }
 				type: "item"
 			}]
-			x: -2.5d
-			y: 2.5d
+			x: -2.0d
+			y: -0.5d
 		}
 		{
+			dependencies: ["33D6E8CC55A12D14"]
 			id: "78CA0EAE94BB703D"
 			tasks: [{
 				id: "21AD6E63950634AB"
 				item: { count: 1, id: "modern_industrialization:large_motor" }
 				type: "item"
 			}]
-			x: -7.5d
-			y: 3.5d
+			x: -17.5d
+			y: -6.0d
 		}
 		{
+			dep_line_visibility: {
+				78CA0EAE94BB703D: 0b
+				7FD82761BE870B47: 0b
+			}
 			dependencies: [
 				"78CA0EAE94BB703D"
 				"7FD82761BE870B47"
+				"62A3D11931111881"
 			]
 			id: "256A5808FCB08939"
 			tasks: [{
@@ -85,30 +82,29 @@
 				item: { count: 1, id: "modern_industrialization:advanced_upgrade" }
 				type: "item"
 			}]
-			x: -4.5d
-			y: 2.0d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			dependencies: [
-				"59DAAE61E44BB962"
 				"2CF241C412F98B19"
 				"256A5808FCB08939"
 				"62A3D11931111881"
-				"68AC7250CAFD9B42"
+				"38A3A1471E2D72FE"
 			]
 			id: "394396EBFDA7149D"
 			shape: "hexagon"
-			size: 1.0d
+			size: 1.5d
 			tasks: [{
 				id: "2E846102DBB02940"
 				item: { count: 1, id: "mekanism:pressurized_reaction_chamber" }
 				type: "item"
 			}]
-			x: -2.5d
-			y: 0.0d
+			x: 0.0d
+			y: -2.5d
 		}
 		{
-			dependencies: ["394396EBFDA7149D"]
+			dependencies: ["39DB1097C0B9BD37"]
 			id: "39A9DFC3C1A34A75"
 			tasks: [{
 				id: "0F385368B26CB90B"
@@ -116,7 +112,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: 0.0d
+			y: -7.5d
 		}
 		{
 			dependencies: ["39A9DFC3C1A34A75"]
@@ -126,8 +122,8 @@
 				item: { count: 1, id: "mekanism:hdpe_sheet" }
 				type: "item"
 			}]
-			x: 2.5d
-			y: 0.0d
+			x: 0.0d
+			y: -10.0d
 		}
 		{
 			dependencies: ["394396EBFDA7149D"]
@@ -137,10 +133,14 @@
 				item: { count: 1, id: "mekanism:substrate" }
 				type: "item"
 			}]
-			x: -0.5d
-			y: -2.0d
+			x: 0.0d
+			y: -5.0d
 		}
 		{
+			dep_line_visibility: {
+				62A3D11931111881: 0b
+				78CA0EAE94BB703D: 0b
+			}
 			dependencies: [
 				"62A3D11931111881"
 				"78CA0EAE94BB703D"
@@ -154,8 +154,8 @@
 				item: { count: 1, id: "mekanismgenerators:gas_burning_generator" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 3.5d
+			x: 2.5d
+			y: -2.5d
 		}
 		{
 			id: "00D4547FB404EDE4"
@@ -164,27 +164,24 @@
 				item: { count: 1, id: "modern_industrialization:steel_upgrade" }
 				type: "item"
 			}]
-			x: 7.0d
-			y: 2.0d
+			x: 2.5d
+			y: -10.0d
 		}
 		{
-			dependencies: [
-				"00D4547FB404EDE4"
-				"047A29F8C0F510C6"
-			]
+			dependencies: ["00D4547FB404EDE4"]
 			id: "7B829DED60CAC37D"
 			tasks: [{
 				id: "79F8AFBE98CC701D"
 				item: { count: 1, id: "mekanism:upgrade_speed" }
 				type: "item"
 			}]
-			x: 9.5d
-			y: 0.0d
+			x: 2.5d
+			y: -7.5d
 		}
 		{
 			dependencies: [
 				"00D4547FB404EDE4"
-				"45C82BE2229EB37E"
+				"047A29F8C0F510C6"
 			]
 			id: "50A502DF4D938646"
 			tasks: [{
@@ -192,18 +189,19 @@
 				item: { count: 1, id: "mekanism:upgrade_energy" }
 				type: "item"
 			}]
-			x: 9.5d
-			y: -2.0d
+			x: 2.5d
+			y: -12.5d
 		}
 		{
+			dependencies: ["33D6E8CC55A12D14"]
 			id: "7FD82761BE870B47"
 			tasks: [{
 				id: "48408D0D021E3BA6"
 				item: { count: 1, id: "modern_industrialization:large_pump" }
 				type: "item"
 			}]
-			x: -6.0d
-			y: 5.0d
+			x: -17.5d
+			y: -8.0d
 		}
 		{
 			dependencies: ["61059B796B70BB8C"]
@@ -213,8 +211,8 @@
 				item: { count: 1, id: "mekanism:electrolytic_separator" }
 				type: "item"
 			}]
-			x: -2.5d
-			y: -2.5d
+			x: -8.0d
+			y: -12.0d
 		}
 		{
 			id: "61059B796B70BB8C"
@@ -223,8 +221,8 @@
 				item: { count: 1, id: "mekanism:electrolytic_core" }
 				type: "item"
 			}]
-			x: -2.5d
-			y: -5.0d
+			x: -8.0d
+			y: -14.5d
 		}
 		{
 			dependencies: [
@@ -237,12 +235,13 @@
 				item: { count: 1, id: "tfmg:lithium_charge" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 0.0d
+			x: 0.0d
+			y: -12.5d
 		}
 		{
 			id: "3CA8CDB9605AC91D"
 			shape: "gear"
+			size: 1.5d
 			tasks: [
 				{
 					id: "234550FBFDD26874"
@@ -260,8 +259,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: -2.0d
+			x: -2.5d
+			y: -7.5d
 		}
 		{
 			dependencies: ["3CA8CDB9605AC91D"]
@@ -271,19 +270,272 @@
 				item: { count: 1, id: "tfmg:lithium_ingot" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: -2.0d
+			x: -2.5d
+			y: -10.0d
 		}
 		{
-			dependencies: ["7399A625F0D0E82E"]
-			id: "45C82BE2229EB37E"
+			dependencies: ["263B90CD41605A4D"]
+			id: "38A3A1471E2D72FE"
 			tasks: [{
-				id: "75DD554E6EDE830D"
-				item: { count: 1, id: "tfmg:lithium_nugget" }
+				id: "69170130A6694A05"
+				item: { count: 1, id: "modern_industrialization:stainless_steel_ingot" }
 				type: "item"
 			}]
-			x: 7.0d
-			y: -2.0d
+			x: -2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"0C19D4864A76AD14"
+				"589E0EDD1CC1CC0E"
+			]
+			id: "263B90CD41605A4D"
+			tasks: [{
+				id: "5740075649FD8DF1"
+				item: { count: 1, id: "modern_industrialization:stainless_steel_hot_ingot" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"36E127727A836954"
+				"266D1E8D252D386A"
+				"41A3310965503012"
+				"429B9925C32E93C7"
+			]
+			id: "589E0EDD1CC1CC0E"
+			tasks: [{
+				id: "56741964CD8E54F2"
+				item: { count: 1, id: "modern_industrialization:stainless_steel_dust" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["5E0F35FE75191446"]
+			id: "33D6E8CC55A12D14"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "22825766C8464131"
+				item: { count: 1, id: "modern_industrialization:electronic_circuit" }
+				type: "item"
+			}]
+			x: -19.5d
+			y: -7.0d
+		}
+		{
+			id: "41A3310965503012"
+			tasks: [{
+				id: "2A0339EC2027A845"
+				item: { count: 1, id: "modern_industrialization:manganese_dust" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["2ED4D488C8F5F58C"]
+			id: "429B9925C32E93C7"
+			tasks: [{
+				id: "347E28D8DF5A96D7"
+				item: { count: 1, id: "modern_industrialization:chromium_dust" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: -5.0d
+		}
+		{
+			id: "36E127727A836954"
+			tasks: [{
+				id: "67B628BDBED16965"
+				item: { count: 1, id: "alltheores:nickel_dust" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -7.0d
+		}
+		{
+			id: "266D1E8D252D386A"
+			tasks: [{
+				id: "64487CEA08334F00"
+				item: { count: 1, id: "alltheores:iron_dust" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: -7.5d
+		}
+		{
+			dependencies: [
+				"11C864B889A16B7C"
+				"5E2707936F4C769F"
+			]
+			id: "2ED4D488C8F5F58C"
+			tasks: [{
+				fluid: {
+					amount: 1000
+					id: "modern_industrialization:chromium_hydrochloric_solution"
+				}
+				id: "17DD55CC4D83A1A1"
+				type: "fluid"
+			}]
+			x: -12.0d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"2BB8ED6AB44FD169"
+				"6F74295EA124E6A2"
+			]
+			id: "11C864B889A16B7C"
+			tasks: [{
+				fluid: {
+					amount: 1000
+					id: "modern_industrialization:hydrochloric_acid"
+				}
+				id: "500E8EC783641008"
+				type: "fluid"
+			}]
+			x: -11.0d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"44B37E516E254538"
+				"68AC7250CAFD9B42"
+			]
+			id: "2BB8ED6AB44FD169"
+			tasks: [{
+				fluid: {
+					amount: 1000
+					id: "mekanism:hydrogen"
+				}
+				id: "3130EB173D2209BC"
+				type: "fluid"
+			}]
+			x: -10.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["1C662BACE4093540"]
+			id: "6F74295EA124E6A2"
+			tasks: [{
+				fluid: {
+					amount: 1000
+					id: "modern_industrialization:chlorine"
+				}
+				id: "62B0FC7EEA0E21A5"
+				type: "fluid"
+			}]
+			x: -12.0d
+			y: -9.5d
+		}
+		{
+			id: "1C662BACE4093540"
+			tasks: [{
+				id: "0420A50455E42887"
+				item: { count: 1, id: "mekanism:salt" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: -12.0d
+		}
+		{
+			dependencies: [
+				"3FD98DF21CFA9D4E"
+				"4858B8DC24C562E4"
+			]
+			id: "5E2707936F4C769F"
+			tasks: [{
+				id: "1C265580C995343A"
+				item: { count: 1, id: "modern_industrialization:chromium_crushed_dust" }
+				type: "item"
+			}]
+			x: -13.0d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"7FD82761BE870B47"
+				"78CA0EAE94BB703D"
+			]
+			id: "3FD98DF21CFA9D4E"
+			tasks: [{
+				id: "4964AEEF23D098F8"
+				item: { count: 1, id: "modern_industrialization:centrifuge" }
+				type: "item"
+			}]
+			x: -15.5d
+			y: -7.0d
+		}
+		{
+			id: "66FF2321C9A3D934"
+			tasks: [{
+				id: "31EA0F668FEADD2D"
+				item: { count: 1, id: "alltheores:ruby" }
+				type: "item"
+			}]
+			x: -14.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["66FF2321C9A3D934"]
+			id: "4858B8DC24C562E4"
+			tasks: [{
+				id: "18003CC217597385"
+				item: { count: 1, id: "alltheores:ruby_dust" }
+				type: "item"
+			}]
+			x: -14.0d
+			y: -9.5d
+		}
+		{
+			id: "5E0F35FE75191446"
+			tasks: [{
+				id: "767A9ED1CD8BE853"
+				item: { count: 1, id: "mekanism:alloy_reinforced" }
+				type: "item"
+			}]
+			x: -22.0d
+			y: -7.0d
+		}
+		{
+			id: "44B37E516E254538"
+			tasks: [{
+				id: "3DD7130C37FE2727"
+				item: { count: 1, id: "mekanism:rotary_condensentrator" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["0C19D4864A76AD14"]
+			id: "0965A4CF7EAE3B4C"
+			tasks: [{
+				fluid: {
+					amount: 1000
+					id: "modern_industrialization:molten_redstone"
+				}
+				id: "3197395DC3D46566"
+				type: "fluid"
+			}]
+			x: -4.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["0C19D4864A76AD14"]
+			id: "520F3EEA32275BF8"
+			tasks: [{
+				id: "41136F88C65D217F"
+				item: { count: 1, id: "modern_industrialization:annealed_copper_hot_ingot" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -4.5d
 		}
 	]
 }

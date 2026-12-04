@@ -24,7 +24,7 @@
     "customBiomeFeatures": true,
     "vanillaSprings": true,
     "oreCompatibleStoneOnly": true,
-    "erosionDecorator": true,
+    "erosionDecorator": false,
     "plainStoneErosion": false,
     "smoothLayerDecorator": true,
     "strataRegionSize": 600,
@@ -137,8 +137,8 @@
     "mountains": {
       "weight": 5.5,
       "baseScale": 1.0,
-      "verticalScale": 2.8,
-      "horizontalScale": 1.2
+      "verticalScale": 1.5,
+      "horizontalScale": 1.35
     },
     "volcano": {
       "weight": 2,

@@ -1,0 +1,250 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_vi"
+	group: ""
+	id: "49F257FD66A248CC"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5B8488DAA23CCB40"
+			tasks: [{
+				id: "0A2B9AD1BA42C7C5"
+				item: { count: 1, id: "mekanism:elite_control_circuit" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5B8488DAA23CCB40"]
+			id: "008A77EC31A7B685"
+			tasks: [{
+				id: "0E9AFA1703BA56F6"
+				item: { count: 1, id: "ad_astra:nasa_workbench" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dep_line_visibility: {
+				0638A7CC4370E4A1: 0b
+				2901607EB63BF04D: 0b
+				2C5E8F2A22C2282F: 0b
+				359828E30F547A0E: 0b
+				3DF994A513336D04: 0b
+				58E45EAFCF192CA7: 0b
+				642694343116D01B: 0b
+				70397F17F2BC5337: 0b
+			}
+			dependencies: [
+				"359828E30F547A0E"
+				"0638A7CC4370E4A1"
+				"58E45EAFCF192CA7"
+				"70397F17F2BC5337"
+				"2901607EB63BF04D"
+				"2C5E8F2A22C2282F"
+				"3DF994A513336D04"
+				"642694343116D01B"
+			]
+			id: "7D36EB4E37E62B19"
+			tasks: [{
+				id: "56C3DA245FFC2213"
+				item: { components: { "ad_astra:fluids": [{ amount: 0L, id: "ad_astra:fuel" }] }, count: 1, id: "ad_astra:tier_1_rocket" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["008A77EC31A7B685"]
+			hide_dependency_lines: true
+			id: "58E45EAFCF192CA7"
+			shape: "square"
+			tasks: [{
+				id: "5C9FCAC14774B534"
+				item: { count: 1, id: "ad_astra:rocket_fin" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["008A77EC31A7B685"]
+			hide_dependency_lines: true
+			id: "0638A7CC4370E4A1"
+			shape: "square"
+			tasks: [{
+				id: "507479CF7CAD497C"
+				item: { count: 1, id: "ad_astra:rocket_fin" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["008A77EC31A7B685"]
+			hide_dependency_lines: true
+			id: "2C5E8F2A22C2282F"
+			shape: "square"
+			tasks: [{
+				id: "60C408821BF5033C"
+				item: { count: 1, id: "ad_astra:rocket_fin" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["008A77EC31A7B685"]
+			hide_dependency_lines: true
+			id: "3DF994A513336D04"
+			shape: "square"
+			tasks: [{
+				id: "58FEDEBED854F1A4"
+				item: { count: 1, id: "ad_astra:rocket_fin" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["008A77EC31A7B685"]
+			hide_dependency_lines: true
+			id: "70397F17F2BC5337"
+			shape: "square"
+			tasks: [{
+				id: "6CAFDB3E37226540"
+				item: { count: 1, id: "ad_astra:steel_tank" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["008A77EC31A7B685"]
+			hide_dependency_lines: true
+			id: "2901607EB63BF04D"
+			shape: "square"
+			tasks: [{
+				id: "45D6AAF8106FBB98"
+				item: { count: 1, id: "ad_astra:steel_tank" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["008A77EC31A7B685"]
+			hide_dependency_lines: true
+			id: "359828E30F547A0E"
+			shape: "square"
+			tasks: [{
+				id: "0902DAD5E343D2FB"
+				item: { count: 1, id: "ad_astra:steel_engine" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["008A77EC31A7B685"]
+			hide_dependency_lines: true
+			id: "642694343116D01B"
+			shape: "square"
+			tasks: [{
+				id: "069BB9D866BD38BD"
+				item: { count: 1, id: "ad_astra:rocket_nose_cone" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -3.0d
+		}
+		{
+			dep_line_visibility: {
+				008A77EC31A7B685: 0b
+			}
+			dependencies: ["008A77EC31A7B685"]
+			id: "684C0AAA5542F1AD"
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "65C54637C6111D59"
+				item: { count: 1, id: "ad_astra:launch_pad" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 3.0d
+		}
+		{
+			id: "2564F24EB5F20D3D"
+			tasks: [{
+				id: "537DC93F117304AF"
+				item: { components: { "ftbquests:missing_item": "kubejs:teflon_powder" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["082D2902D2E9426C"]
+			id: "5F61299CC69D0501"
+			tasks: [{
+				id: "6A2E9E54E27B5D1C"
+				item: { count: 1, id: "modern_industrialization:aluminum_large_plate" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			id: "082D2902D2E9426C"
+			tasks: [{
+				id: "68EC2A295FBFD21D"
+				item: { count: 1, id: "alltheores:aluminum_plate" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -3.0d
+		}
+		{
+			id: "2411326E4DBF0A9D"
+			tasks: [{
+				fluid: {
+					amount: 1000
+					id: "modern_industrialization:methane"
+				}
+				id: "358678FD86C46ED1"
+				type: "fluid"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "1BAA81563EF86BD7"
+			tasks: [{
+				fluid: {
+					amount: 1000
+					id: "tfmg:ethylene"
+				}
+				id: "109345941042BF24"
+				type: "fluid"
+			}]
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			id: "2222EA4B50FA5D90"
+			tasks: [{
+				id: "4394E2209765B60C"
+				item: { count: 1, id: "alltheores:fluorite_dust" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 3.5d
+		}
+	]
+}
