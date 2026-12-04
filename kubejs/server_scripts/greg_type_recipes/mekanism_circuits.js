@@ -22,24 +22,6 @@ ServerEvents.recipes(event => {
         per_tick_usage: false
     }).id('144craft2:greg_type_recipes/mekanism_circuits/mekanism/metallurgic_infusing/mekanism/alloy_infused')
 
-    event.remove({ output: 'mekanism:alloy_reinforced' })
-    event.custom({
-        type: "mekanism:metallurgic_infusing",
-        chemical_input: {
-            amount: 10,
-            id: "mekanism:sulfur_dioxide"
-        },
-        item_input: {
-            count: 1,
-            item: "mekanism:alloy_infused"
-        },
-        output: {
-            count: 1,
-            id: "mekanism:alloy_reinforced"
-        },
-        per_tick_usage: false
-    }).id('144craft2:greg_type_recipes/mekanism_circuits/mekanism/metallurgic_infusing/mekanism/alloy_reinforced')
-
     event.custom({
         type: "oritech:foundry",
         ingredients: [
