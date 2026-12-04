@@ -145,7 +145,7 @@ ServerEvents.recipes(event => {
             },
             {
                 amount: 2,
-                item: "oritech:reinforced_carbon_sheet"
+                item: "oritech:carbon_fibre_strands"
             }
         ],
         fluid_inputs: [
