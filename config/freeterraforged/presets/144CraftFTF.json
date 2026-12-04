@@ -2,7 +2,7 @@
   "erosionFilters": {
     "scale": 0.233,
     "strengthMultiplier": 81.0,
-    "gullySharpness": 0.1,
+    "gullySharpness": 0.2,
     "flowOctaves": 4,
     "lacunarity": 0.636,
     "gain": 0.554,
@@ -137,8 +137,8 @@
     "mountains": {
       "weight": 5.5,
       "baseScale": 1.0,
-      "verticalScale": 1.5,
-      "horizontalScale": 1.35
+      "verticalScale": 1.35,
+      "horizontalScale": 1.4
     },
     "volcano": {
       "weight": 2,
@@ -182,7 +182,7 @@
       "legacyMountainScaling": false,
       "terrainSeedOffset": 0,
       "terrainRegionSize": 2600,
-      "globalVerticalScale": 0.5
+      "globalVerticalScale": 1.0
     },
     "steppe": {
       "weight": 2.0,
@@ -199,7 +199,7 @@
       "continentJitter": 0.7,
       "continentSkipping": 0.52,
       "continentSizeVariance": 0.45,
-      "continentType": "UPLIFT",
+      "continentType": "MULTI_IMPROVED",
       "continentScale": 6000,
       "continentShape": "EUCLIDEAN",
       "continentNoiseOctaves": 2
@@ -219,7 +219,7 @@
       "spawnType": "CONTINENT_CENTER",
       "worldHeight": 640,
       "worldDepth": 64,
-      "seaLevel": 140
+      "seaLevel": 130
     }
   },
   "surface": {
