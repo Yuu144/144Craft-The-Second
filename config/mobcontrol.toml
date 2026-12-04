@@ -830,26 +830,6 @@ weight=3
 
 
 #######################################################################################################################
-# Hostile mobs spawn 40-64 blocks from player
-#######################################################################################################################
-[[mob]]
-name=["minecraft:zombie","minecraft:skeleton","minecraft:creeper","minecraft:spider","minecraft:witch","minecraft:enderman"]
-[[mob.rule]]
-type="natural"
-[[mob.rule]]
-type="control"
-dimension=["minecraft:overworld"]
-light-block="<8"
-repeat=[100,300]
-max-nearby=4
-max-nearby-range=64
-spawn.distance=[40,64]
-spawn.distance-up=[0,16]
-spawn.distance-down=[0,16]
-spawn.point="mobcontrol:ground"
-spawn.tries=20
-
-#######################################################################################################################
 # Add your custom rules above the previous line
 #######################################################################################################################
 # Allow all by default. You can change "all" to "block" to block mobs by default.
