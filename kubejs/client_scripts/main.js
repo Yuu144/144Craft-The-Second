@@ -1,3 +1,5 @@
-// Visit the wiki for more info - https://kubejs.com/
-console.info('Hello, World! (Loaded client example script)')
-
+ClientEvents.lang('en_us', event => {
+    event.renameItem('ad_astra:nasa_workbench', 'ESA Workbench')
+    event.renameItem('adastraplanets:advanced_nasa_workbench', 'Advanced ESA Workbench')
+    event.renameItem('adastraplanets:stellar_nasa_workbench', 'Stellar ESA Workbench')
+})
