@@ -272,5 +272,14 @@ ServerEvents.recipes(event => {
         D: 'alltheores:brass_gear'
     }).id('144craft2:create_and_addons/minecraft/shaped/loconautics/train_relocator')
 
-
+    event.remove({ output: 'electroenergetics:alternator_rotor' })
+    event.shaped('electroenergetics:alternator_rotor', [
+        'ABA',
+        'BCB',
+        'ABA'
+    ], {
+        A: 'electroenergetics:copper_wire_spool',
+        B: 'alltheores:electrum_plate',
+        C: 'modern_industrialization:steel_machine_casing'
+    }).id('144craft2:create_and_addons/minecraft/shaped/electroenergectics/alt_rotor')
 })
