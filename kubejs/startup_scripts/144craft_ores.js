@@ -10,6 +10,10 @@ StartupEvents.registry('item', event => {
   event.create('larp_crystal')
     .displayName('Larp Crystal')
     .maxStackSize(13)
+
+  event.create('teflon_powder')
+    .displayName('PTFE / Teflon Powder')
+    .maxStackSize(64)
 })
 
 StartupEvents.registry('block', event => {
