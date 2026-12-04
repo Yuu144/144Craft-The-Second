@@ -56,3 +56,9 @@ StartupEvents.registry('fluid', event => {
     event.create('ctl', 'thin').tint(0x000000).displayName('CTL').noBlock()
 
 })
+
+StartupEvents.registry('mob_effect', event => {
+  event.create('boiling_blood')
+    .color(0x8B0000)   // dunkelrot
+    .harmful()
+})
