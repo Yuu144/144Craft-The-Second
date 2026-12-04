@@ -2,7 +2,7 @@ ServerEvents.recipes(event => {
 
 event.custom({
         type: 'modern_industrialization:mixer',
-        eu: 48,
+        eu: 330,
         duration: 300,
         item_inputs: [{ item: 'alltheores:fluorite_dust', amount: 4 }],
         fluid_inputs: [{ fluid: 'tfmg:ethylene', amount: 500 },
@@ -12,7 +12,7 @@ event.custom({
 
 event.custom({
         type: 'modern_industrialization:mixer',
-        eu: 48,
+        eu: 330,
         duration: 300,
         item_inputs: [{ item: 'alltheores:fluorite_dust', amount: 4 }],
         fluid_inputs: [{ fluid: 'modern_industrialization:ethylene', amount: 750 },
