@@ -180,10 +180,15 @@
 			y: 3.0d
 		}
 		{
+			dependencies: [
+				"1BAA81563EF86BD7"
+				"2222EA4B50FA5D90"
+				"2411326E4DBF0A9D"
+			]
 			id: "2564F24EB5F20D3D"
 			tasks: [{
 				id: "537DC93F117304AF"
-				item: { components: { "ftbquests:missing_item": "kubejs:teflon_powder" }, count: 1, id: "ftbquests:missing_item" }
+				item: { count: 1, id: "kubejs:teflon_powder" }
 				type: "item"
 			}]
 			x: 2.5d
@@ -214,37 +219,48 @@
 			id: "2411326E4DBF0A9D"
 			tasks: [{
 				fluid: {
-					amount: 1000
+					amount: 750
 					id: "modern_industrialization:methane"
 				}
 				id: "358678FD86C46ED1"
 				type: "fluid"
 			}]
-			x: 0.0d
+			x: 0.5d
 			y: 2.0d
 		}
 		{
 			id: "1BAA81563EF86BD7"
 			tasks: [{
 				fluid: {
-					amount: 1000
+					amount: 500
 					id: "tfmg:ethylene"
 				}
 				id: "109345941042BF24"
 				type: "fluid"
 			}]
-			x: 0.0d
+			x: 2.0d
 			y: 3.5d
 		}
 		{
+			dependencies: ["18CE50D2DFB9B319"]
 			id: "2222EA4B50FA5D90"
 			tasks: [{
 				id: "4394E2209765B60C"
 				item: { count: 1, id: "alltheores:fluorite_dust" }
 				type: "item"
 			}]
-			x: 1.5d
+			x: 0.0d
 			y: 3.5d
+		}
+		{
+			id: "18CE50D2DFB9B319"
+			tasks: [{
+				id: "78DB273E5D043B01"
+				item: { count: 1, id: "alltheores:fluorite" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 4.0d
 		}
 	]
 }
