@@ -142,28 +142,28 @@ ServerEvents.recipes(event => {
         type: 'industrialforegoing:dissolution_chamber',
         input: [
             {
-                item: 'minecraft:redstone_block'
+                item: 'minecraft:diamond'
             },
             {
                 item: 'create:precision_mechanism'
             },
             {
-                item: 'minecraft:copper_block'
+                item: 'minecraft:diamond'
             },
             {
                 item: 'alltheores:constantan_gear'
             },
             {
-                item: 'alltheores:electrum_gear'
+                item: 'alltheores:constantan_gear'
             },
             {
-                item: 'modern_industrialization:steel_large_plate'
-            },
-            {
-                item: 'addictives:caffeine'
+                item: 'modern_industrialization:invar_large_plate'
             },
             {
                 item: 'modern_industrialization:steel_upgrade'
+            },
+            {
+                item: 'modern_industrialization:invar_large_plate'
             }
         ],
         inputFluid: {
@@ -182,28 +182,28 @@ ServerEvents.recipes(event => {
         type: 'industrialforegoing:dissolution_chamber',
         input: [
             {
-                item: 'minecraft:redstone_block'
+                item: 'minecraft:netherite_ingot'
             },
             {
                 item: 'industrialforegoing:speed_addon_tier_1'
             },
             {
-                item: 'minecraft:copper_block'
-            },
-            {
-                item: 'modern_industrialization:invar_large_plate'
-            },
-            {
-                item: 'modern_industrialization:invar_large_plate'
+                item: 'minecraft:netherite_ingot'
             },
             {
                 item: 'alltheores:electrum_gear'
             },
             {
+                item: 'alltheores:electrum_gear'
+            },
+            {
+                item: 'modern_industrialization:steel_large_plate'
+            },
+            {
                 item: 'addictives:caffeine'
             },
             {
-                item: 'alltheores:constantan_gear'
+                item: 'modern_industrialization:steel_large_plate'
             }
         ],
         inputFluid: {
@@ -222,16 +222,16 @@ ServerEvents.recipes(event => {
         type: 'industrialforegoing:dissolution_chamber',
         input: [
             {
-                item: 'minecraft:redstone_block'
+                item: 'minecraft:diamond'
             },
             {
                 item: 'create:precision_mechanism'
             },
             {
-                item: 'minecraft:copper_block'
+                item: 'minecraft:diamond'
             },
             {
-                item: 'alltheores:electrum_gear'
+                item: 'alltheores:constantan_gear'
             },
             {
                 item: 'alltheores:constantan_gear'
@@ -240,10 +240,10 @@ ServerEvents.recipes(event => {
                 item: 'modern_industrialization:aluminum_large_plate'
             },
             {
-                item: 'addictives:unstable_mix'
+                item: 'modern_industrialization:steel_upgrade'
             },
             {
-                item: 'modern_industrialization:steel_upgrade'
+                item: 'modern_industrialization:aluminum_large_plate'
             }
         ],
         inputFluid: {
@@ -262,28 +262,28 @@ ServerEvents.recipes(event => {
         type: 'industrialforegoing:dissolution_chamber',
         input: [
             {
-                item: 'minecraft:redstone_block'
+                item: 'minecraft:netherite_ingot'
             },
             {
                 item: 'industrialforegoing:processing_addon_tier_1'
             },
             {
-                item: 'minecraft:copper_block'
-            },
-            {
-                item: 'modern_industrialization:invar_large_plate'
-            },
-            {
-                item: 'modern_industrialization:invar_large_plate'
+                item: 'minecraft:netherite_ingot'
             },
             {
                 item: 'alltheores:electrum_gear'
             },
             {
+                item: 'alltheores:electrum_gear'
+            },
+            {
+                item: 'modern_industrialization:steel_large_plate'
+            },
+            {
                 item: 'addictives:unstable_mix'
             },
             {
-                item: 'alltheores:constantan_gear'
+                item: 'modern_industrialization:steel_large_plate'
             }
         ],
         inputFluid: {
