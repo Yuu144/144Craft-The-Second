@@ -124,227 +124,44 @@ ServerEvents.recipes(event => {
         item_outputs: [{ item: 'ad_astra:space_boots', amount: 1 }]
     }).id('144craft2:adastra/modern_industrialization/assembler/adastra/ad_astra/space_boots')
 
-    event.remove({ id: 'adastraplanets:liner_hood_1' })
-    event.custom({
-        'type': 'create:sequenced_assembly',
-        'ingredient': {
-            'item': 'toughasnails:wool_helmet'
-        },
-        'loops': 1,
-        'results': [
-            {
-                'id': 'adastraplanets:liner_hood_1'
-            }
-        ],
-        'sequence': [
-            {
-                'type': 'create:deploying',
-                'ingredients': [
-                    { 'item': 'toughasnails:wool_helmet' },
-                    { 'item': 'mekanism:hdpe_sheet' }
-                ],
-                'results': [
-                    { 'id': 'toughasnails:wool_helmet' }
-                ]
-            },
-            {
-                'type': 'create:pressing',
-                'ingredients': [
-                    {
-                        'item': 'toughasnails:wool_helmet'
-                    }
-                ],
-                'results': [
-                    {
-                        'id': 'toughasnails:wool_helmet'
-                    }
-                ]
-            },
-            {
-                'type': 'create:pressing',
-                'ingredients': [
-                    {
-                        'item': 'toughasnails:wool_helmet'
-                    }
-                ],
-                'results': [
-                    {
-                        'id': 'toughasnails:wool_helmet'
-                    }
-                ]
-            }
-        ],
-        'transitional_item': {
-            'id': 'toughasnails:wool_helmet'
-        }
+    // lining armor
+    const liners = [
+        { name: 'hood', piece: 'helmet' },
+        { name: 'vest', piece: 'chestplate' },
+        { name: 'leggings', piece: 'leggings' },
+        { name: 'boots', piece: 'boots' }
+    ]
+    for (let tier = 1; tier <= 5; tier++) {
+        liners.forEach(l => {
+            const name = l.name, piece = l.piece
+            const liner = `adastraplanets:liner_${name}_${tier}`
+            const input = tier === 1 ? `toughasnails:wool_${piece}` : `adastraplanets:liner_${name}_${tier - 1}`
 
-    }).id('144craft2:adastra/create/sequenced_assembly/adastra/liner_hood_1')
-
-    event.remove({ id: 'adastraplanets:liner_vest_1' })
-    event.custom({
-        'type': 'create:sequenced_assembly',
-        'ingredient': {
-            'item': 'toughasnails:wool_chestplate'
-        },
-        'loops': 1,
-        'results': [
-            {
-                'id': 'adastraplanets:liner_vest_1'
-            }
-        ],
-        'sequence': [
-            {
-                'type': 'create:deploying',
-                'ingredients': [
-                    { 'item': 'toughasnails:wool_chestplate' },
-                    { 'item': 'mekanism:hdpe_sheet' }
-                ],
-                'results': [
-                    { 'id': 'toughasnails:wool_chestplate' }
-                ]
-            },
-            {
-                'type': 'create:pressing',
-                'ingredients': [
+            event.remove({ id: liner })
+            event.custom({
+                'type': 'create:sequenced_assembly',
+                'ingredient': { 'item': input },
+                'loops': 1,
+                'results': [{ 'id': liner }],
+                'sequence': [
                     {
-                        'item': 'toughasnails:wool_chestplate'
+                        'type': 'create:deploying',
+                        'ingredients': [{ 'item': input }, { 'item': 'mekanism:hdpe_sheet' }],
+                        'results': [{ 'id': input }]
+                    },
+                    {
+                        'type': 'create:pressing',
+                        'ingredients': [{ 'item': input }],
+                        'results': [{ 'id': input }]
+                    },
+                    {
+                        'type': 'create:pressing',
+                        'ingredients': [{ 'item': input }],
+                        'results': [{ 'id': input }]
                     }
                 ],
-                'results': [
-                    {
-                        'id': 'toughasnails:wool_chestplate'
-                    }
-                ]
-            },
-            {
-                'type': 'create:pressing',
-                'ingredients': [
-                    {
-                        'item': 'toughasnails:wool_chestplate'
-                    }
-                ],
-                'results': [
-                    {
-                        'id': 'toughasnails:wool_chestplate'
-                    }
-                ]
-            }
-        ],
-        'transitional_item': {
-            'id': 'toughasnails:wool_chestplate'
-        }
-
-    }).id('144craft2:adastra/create/sequenced_assembly/adastra/liner_vest_1')
-
-    event.remove({ id: 'adastraplanets:liner_leggings_1' })
-    event.custom({
-        'type': 'create:sequenced_assembly',
-        'ingredient': {
-            'item': 'toughasnails:wool_leggings'
-        },
-        'loops': 1,
-        'results': [
-            {
-                'id': 'adastraplanets:liner_leggings_1'
-            }
-        ],
-        'sequence': [
-            {
-                'type': 'create:deploying',
-                'ingredients': [
-                    { 'item': 'toughasnails:wool_leggings' },
-                    { 'item': 'mekanism:hdpe_sheet' }
-                ],
-                'results': [
-                    { 'id': 'toughasnails:wool_leggings' }
-                ]
-            },
-            {
-                'type': 'create:pressing',
-                'ingredients': [
-                    {
-                        'item': 'toughasnails:wool_leggings'
-                    }
-                ],
-                'results': [
-                    {
-                        'id': 'toughasnails:wool_leggings'
-                    }
-                ]
-            },
-            {
-                'type': 'create:pressing',
-                'ingredients': [
-                    {
-                        'item': 'toughasnails:wool_leggings'
-                    }
-                ],
-                'results': [
-                    {
-                        'id': 'toughasnails:wool_leggings'
-                    }
-                ]
-            }
-        ],
-        'transitional_item': {
-            'id': 'toughasnails:wool_leggings'
-        }
-
-    }).id('144craft2:adastra/create/sequenced_assembly/adastra/liner_leggings_1')
-
-    event.remove({ id: 'adastraplanets:liner_boots_1' })
-    event.custom({
-        'type': 'create:sequenced_assembly',
-        'ingredient': {
-            'item': 'toughasnails:wool_boots'
-        },
-        'loops': 1,
-        'results': [
-            {
-                'id': 'adastraplanets:liner_boots_1'
-            }
-        ],
-        'sequence': [
-            {
-                'type': 'create:deploying',
-                'ingredients': [
-                    { 'item': 'toughasnails:wool_boots' },
-                    { 'item': 'mekanism:hdpe_sheet' }
-                ],
-                'results': [
-                    { 'id': 'toughasnails:wool_boots' }
-                ]
-            },
-            {
-                'type': 'create:pressing',
-                'ingredients': [
-                    {
-                        'item': 'toughasnails:wool_boots'
-                    }
-                ],
-                'results': [
-                    {
-                        'id': 'toughasnails:wool_boots'
-                    }
-                ]
-            },
-            {
-                'type': 'create:pressing',
-                'ingredients': [
-                    {
-                        'item': 'toughasnails:wool_boots'
-                    }
-                ],
-                'results': [
-                    {
-                        'id': 'toughasnails:wool_boots'
-                    }
-                ]
-            }
-        ],
-        'transitional_item': {
-            'id': 'toughasnails:wool_boots'
-        }
-
-    }).id('144craft2:adastra/create/sequenced_assembly/adastra/liner_boots_1')
+                'transitional_item': { 'id': input }
+            }).id(`144craft2:adastra/create/sequenced_assembly/adastra/liner_${name}_${tier}`)
+        })
+    }
 })
