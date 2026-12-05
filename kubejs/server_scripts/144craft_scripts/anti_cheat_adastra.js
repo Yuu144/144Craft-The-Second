@@ -79,12 +79,30 @@ const TARGET_DIMENSIONS = [
 
 // Benötigte Rüstung (Teile, die nicht geprüft werden sollen, einfach entfernen)
 // Benötigte Rüstung (Teile, die nicht geprüft werden sollen, einfach entfernen)
-const REQUIRED_ARMOR = {
-  head: 'ad_astra:space_helmet',
-  chest: 'ad_astra:space_suit',
-  legs: 'ad_astra:space_pants',
-  feet: 'ad_astra:space_boots'
-}
+const REQUIRED_ARMOR_SETS = [
+  {
+    // Normaler Raumanzug
+    head: 'ad_astra:space_helmet',
+    chest: 'ad_astra:space_suit',
+    legs: 'ad_astra:space_pants',
+    feet: 'ad_astra:space_boots'
+  },
+  {
+    // Netherite-Raumanzug (IDs bitte im Spiel prüfen)
+    head: 'ad_astra:netherite_space_helmet',
+    chest: 'ad_astra:netherite_space_suit',
+    legs: 'ad_astra:netherite_space_pants',
+    feet: 'ad_astra:netherite_space_boots'
+  },
+  {
+    // Jet-Anzug (IDs bitte im Spiel prüfen)
+    head: 'ad_astra:jet_suit_helmet',
+    chest: 'ad_astra:jet_suit',
+    legs: 'ad_astra:jet_suit_pants',
+    feet: 'ad_astra:jet_suit_boots'
+  }
+  // weitere Sets hier anhängen, auch von anderen Mods
+]
 
 const CHECK_INTERVAL = 200 // 10 Sekunden (20 Ticks = 1 Sekunde)
 
@@ -93,6 +111,15 @@ function getDimensionId(player) {
   const str = String(player.level.dimension)
   const match = str.match(/([a-z0-9_.-]+:[a-z0-9_./-]+)\]?$/)
   return match ? match[1] : str
+}
+
+function hasValidArmor(player) {
+  return REQUIRED_ARMOR_SETS.some(set =>
+    player.headArmorItem.id === set.head &&
+    player.chestArmorItem.id === set.chest &&
+    player.legsArmorItem.id === set.legs &&
+    player.feetArmorItem.id === set.feet
+  )
 }
 
 PlayerEvents.tick(event => {
@@ -107,14 +134,7 @@ PlayerEvents.tick(event => {
   // Nur in den Ziel-Dimensionen
   if (!TARGET_DIMENSIONS.includes(getDimensionId(player))) return
 
-  const hasArmor =
-    player.headArmorItem.id === REQUIRED_ARMOR.head &&
-    player.chestArmorItem.id === REQUIRED_ARMOR.chest &&
-    player.legsArmorItem.id === REQUIRED_ARMOR.legs &&
-    player.feetArmorItem.id === REQUIRED_ARMOR.feet
-
-  if (!hasArmor) {
-    // Boiling Blood: Dauer = Prüfintervall, damit es lückenlos läuft
+  if (!hasValidArmor(player)) {
     player.potionEffects.add('kubejs:boiling_blood', CHECK_INTERVAL, 0, false, true)
   }
 })
