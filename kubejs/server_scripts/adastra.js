@@ -69,4 +69,58 @@ ServerEvents.recipes(event => {
         B: 'oritech:reinforced_carbon_sheet',
         C: 'modern_industrialization:steel_large_plate'
     }).id('144craft2:ad_astra/minecraft/shaped/ad_astra/rocket_nose_cone')
+
+    event.custom({
+        type: 'modern_industrialization:assembler',
+        eu: 48,
+        duration: 300,
+        item_inputs: [
+            { item: 'oritech:reinforced_carbon_sheet', amount: 4 },
+            { item: 'modern_industrialization:silicon_plate', amount: 2 },
+            { item: 'alltheores:gold_dust', amount: 2 },
+            { item: 'minecraft:glass_pane', amount: 2 }
+        ],
+        item_outputs: [{ item: 'ad_astra:space_helmet', amount: 2 }]
+    }).id('144craft2:adastra/modern_industrialization/assembler/adastra/ad_astra:space_helmet')
+
+    event.custom({
+        type: 'modern_industrialization:assembler',
+        eu: 48,
+        duration: 300,
+        item_inputs: [
+            { item: 'oritech:reinforced_carbon_sheet', amount: 6 },
+            { item: 'modern_industrialization:silicon_plate', amount: 4 },
+            { item: 'alltheores:gold_dust', amount: 2 },
+            { item: 'ad_astra:gas_tank', amount: 2 },
+            { item: 'ad_astra:oxygen_gear', amount: 1 },
+            { item: 'modern_industrialization:electronic_circuit', amount: 1 }
+        ],
+        item_outputs: [{ item: 'ad_astra:space_suit', amount: 1 }]
+    }).id('144craft2:adastra/modern_industrialization/assembler/adastra/ad_astra:space_suit')
+
+    event.custom({
+        type: 'modern_industrialization:assembler',
+        eu: 48,
+        duration: 300,
+        item_inputs: [
+            { item: 'oritech:reinforced_carbon_sheet', amount: 5 },
+            { item: 'modern_industrialization:silicon_plate', amount: 3 },
+            { item: 'alltheores:gold_dust', amount: 2 },
+            { item: 'oritech:exo_leggings', amount: 1 }
+        ],
+        item_outputs: [{ item: 'ad_astra:space_pants', amount: 1 }]
+    }).id('144craft2:adastra/modern_industrialization/assembler/adastra/ad_astra:space_pants')
+
+    event.custom({
+        type: 'modern_industrialization:assembler',
+        eu: 48,
+        duration: 300,
+        item_inputs: [
+            { item: 'oritech:reinforced_carbon_sheet', amount: 4 },
+            { item: 'modern_industrialization:silicon_plate', amount: 2 },
+            { item: 'alltheores:gold_dust', amount: 2 },
+            { item: 'oritech:exo_boots', amount: 1 }
+        ],
+        item_outputs: [{ item: 'ad_astra:space_boots', amount: 1 }]
+    }).id('144craft2:adastra/modern_industrialization/assembler/adastra/ad_astra:space_boots')
 })
