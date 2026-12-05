@@ -36,7 +36,7 @@ ServerEvents.recipes(event => {
         B: 'modern_industrialization:analog_circuit_board',
         E: 'ae2:engineering_processor',
         L: 'ae2:cell_component_4k',
-        P: 'oritech:plastic_sheet'
+        P: '#c:plastics'
     }).id('144craft2:greg_type_recipes/ae2_processors/minecraft/shaped/ae2/cell_component_16k')
 
     // 64K Storage Component
@@ -71,26 +71,25 @@ ServerEvents.recipes(event => {
     event.shaped('megacells:cell_component_1m', [
         'DAD',
         'LGL',
-        ' G '
+        ' N '
     ], {
         D: 'modern_industrialization:digital_circuit',
         A: 'megacells:accumulation_processor',
         L: 'ae2:cell_component_256k',
-        G: 'ae2:quartz_vibrant_glass'
+        G: 'ae2:quartz_vibrant_glass',
+        N: 'alltheores:netherite_plate'
     }).id('144craft2:greg_type_recipes/ae2_processors/minecraft/shaped/megacells/cell_component_1m')
 
     // 4M Storage Component
     event.remove({ id: 'megacells:cells/cell_component_4m' })
     event.shaped('megacells:cell_component_4m', [
         'BAB',
-        'LTL',
-        'P P'
+        'LTL'
     ], {
         B: 'modern_industrialization:digital_circuit_board',
         A: 'megacells:accumulation_processor',
         L: 'megacells:cell_component_1m',
-        T: 'kubejs:energized_superconducting_titanium_larp_alloy',
-        P: 'oritech:plastic_sheet'
+        T: 'kubejs:energized_superconducting_titanium_larp_alloy'
     }).id('144craft2:greg_type_recipes/ae2_processors/minecraft/shaped/megacells/cell_component_4m')
 
     // 16M Storage Component
