@@ -10,6 +10,7 @@ ServerEvents.recipes(event => {
         C: 'tfmg:lithium_charge'
     }).id('144craft2:ad_astra/nasa_workbench')
 
+    event.remove({ id: 'ad_astra:oxygen_loader' })
     event.shaped('ad_astra:oxygen_loader', [
         'ABA',
         'CDC',
@@ -22,6 +23,7 @@ ServerEvents.recipes(event => {
         E: 'createmechanisms:fluid_mechanism'
     }).id('144craft2:ad_astra/minecraft/shaped/ad_astra/oxygen_loader')
 
+    event.remove({ id: 'ad_astra:steel_engine' })
     event.shaped('ad_astra:steel_engine', [
         'AEA',
         'BCB',
@@ -34,6 +36,7 @@ ServerEvents.recipes(event => {
         E: 'modern_industrialization:steel_large_plate'
     }).id('144craft2:ad_astra/minecraft/shaped/ad_astra/steel_engine')
 
+    event.remove({ id: 'ad_astra:rocket_fin' })
     event.shaped('4x ad_astra:rocket_fin', [
         'BAB',
         'AAA',
@@ -43,6 +46,7 @@ ServerEvents.recipes(event => {
         A: 'modern_industrialization:steel_large_plate'
     }).id('144craft2:ad_astra/minecraft/shaped/ad_astra/rocket_fin')
 
+    event.remove({ id: 'ad_astra:steel_tank' })
     event.shaped('ad_astra:steel_tank', [
         'ADE',
         'ABC',
@@ -55,6 +59,7 @@ ServerEvents.recipes(event => {
         A: 'modern_industrialization:steel_large_plate'
     }).id('144craft2:ad_astra/minecraft/shaped/ad_astra/steel_tank')
 
+    event.remove({ id: 'ad_astra:rocket_nose_cone' })
     event.shaped('ad_astra:rocket_nose_cone', [
         ' A ',
         'BCB',

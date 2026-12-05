@@ -370,6 +370,7 @@ ServerEvents.recipes(event => {
         U: 'modern_industrialization:steel_upgrade'
     }).id('144craft2:mekanism_recipes/minecraft/shaped/mekanism/upgrade_energy')
 
+    event.remove({ id: 'mekanism:electrolytic_separator' })
     event.shaped('mekanism:electrolytic_separator', [
         'ACA',
         'BDB',
