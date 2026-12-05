@@ -372,7 +372,10 @@
 			dep_line_visibility: {
 				5FF3379470C7E4FB: 1b
 			}
-			dependencies: ["5FF3379470C7E4FB"]
+			dependencies: [
+				"5FF3379470C7E4FB"
+				"4E3CCCB1A9903551"
+			]
 			id: "66CA4AB874C90EF9"
 			tasks: [{
 				fluid: {
@@ -406,6 +409,33 @@
 			}]
 			x: -11.0d
 			y: -1.0d
+		}
+		{
+			id: "4E3CCCB1A9903551"
+			tasks: [{
+				fluid: {
+					amount: 1000
+					id: "tfmg:crude_oil"
+				}
+				id: "036DDF6BA341D55F"
+				type: "fluid"
+			}]
+			x: -12.5d
+			y: -6.5d
+		}
+		{
+			id: "15A7EC5C5F66E980"
+			tasks: [{
+				icon: {
+					id: "tfmg:oil_deposit"
+				}
+				id: "3B9302624D5055FE"
+				interaction_type: "block"
+				to_interact: "tfmg:oil_deposit"
+				type: "interaction"
+			}]
+			x: -11.0d
+			y: -8.0d
 		}
 	]
 }

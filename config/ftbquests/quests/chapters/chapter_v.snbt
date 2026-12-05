@@ -537,5 +537,27 @@
 			x: -4.5d
 			y: -4.5d
 		}
+		{
+			dependencies: ["3FD98DF21CFA9D4E"]
+			id: "674ACA44D56F34D0"
+			tasks: [{
+				id: "3507ED6398A1720D"
+				item: { count: 1, id: "modern_industrialization:monazite_crushed_dust" }
+				type: "item"
+			}]
+			x: -14.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["674ACA44D56F34D0"]
+			id: "2F6C26B10FCB3AE5"
+			tasks: [{
+				id: "051E687E50ADB861"
+				item: { count: 1, id: "modern_industrialization:cadmium_ingot" }
+				type: "item"
+			}]
+			x: -14.5d
+			y: -2.5d
+		}
 	]
 }

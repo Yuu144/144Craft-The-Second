@@ -137,7 +137,7 @@
     "mountains": {
       "weight": 5.5,
       "baseScale": 1.0,
-      "verticalScale": 1.35,
+      "verticalScale": 1.4,
       "horizontalScale": 1.4
     },
     "volcano": {
@@ -149,8 +149,8 @@
     "plateau": {
       "weight": 7.0,
       "baseScale": 1.0,
-      "verticalScale": 6.5,
-      "horizontalScale": 0.6
+      "verticalScale": 6.0,
+      "horizontalScale": 0.8
     },
     "badlands": {
       "weight": 2.0,

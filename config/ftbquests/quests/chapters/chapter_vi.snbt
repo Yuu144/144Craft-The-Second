@@ -262,5 +262,246 @@
 			x: -1.0d
 			y: 4.0d
 		}
+		{
+			dep_line_visibility: {
+				008A77EC31A7B685: 0b
+				34B9E188CF138B26: 0b
+			}
+			dependencies: [
+				"008A77EC31A7B685"
+				"34B9E188CF138B26"
+			]
+			id: "7AE84803F8FBBB13"
+			tasks: [{
+				id: "37E79568D24364BC"
+				item: { count: 1, id: "ad_astra:space_helmet" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -3.0d
+		}
+		{
+			dep_line_visibility: {
+				008A77EC31A7B685: 0b
+				34B9E188CF138B26: 0b
+			}
+			dependencies: [
+				"008A77EC31A7B685"
+				"34B9E188CF138B26"
+			]
+			id: "5D6B4335EB89E80A"
+			tasks: [{
+				id: "73B9EB7528ACDC04"
+				item: { components: { "ad_astra:fluids": [{ amount: 1000L, id: "ad_astra:oxygen" }] }, count: 1, id: "ad_astra:space_suit" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -1.5d
+		}
+		{
+			dep_line_visibility: {
+				008A77EC31A7B685: 0b
+				34B9E188CF138B26: 0b
+			}
+			dependencies: [
+				"008A77EC31A7B685"
+				"34B9E188CF138B26"
+			]
+			id: "103F074EDADAF3D3"
+			tasks: [{
+				id: "0C2AD2A1C6131C39"
+				item: { count: 1, id: "ad_astra:space_pants" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 1.5d
+		}
+		{
+			dep_line_visibility: {
+				008A77EC31A7B685: 0b
+				34B9E188CF138B26: 0b
+			}
+			dependencies: [
+				"008A77EC31A7B685"
+				"34B9E188CF138B26"
+			]
+			id: "684A06A88B57C330"
+			tasks: [{
+				id: "4555A48985F7791B"
+				item: { count: 1, id: "ad_astra:space_boots" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 3.0d
+		}
+		{
+			dep_line_visibility: {
+				00B28B4F76F3558C: 0b
+				103F074EDADAF3D3: 0b
+				5D6B4335EB89E80A: 0b
+				61CFA63022ACE280: 0b
+				684A06A88B57C330: 0b
+				684C0AAA5542F1AD: 0b
+				7AD637EDC2207091: 0b
+				7AE84803F8FBBB13: 0b
+				7BEF316BD8EC8647: 0b
+				7D36EB4E37E62B19: 0b
+			}
+			dependencies: [
+				"7AE84803F8FBBB13"
+				"684A06A88B57C330"
+				"7D36EB4E37E62B19"
+				"103F074EDADAF3D3"
+				"684C0AAA5542F1AD"
+				"5D6B4335EB89E80A"
+				"00B28B4F76F3558C"
+				"61CFA63022ACE280"
+				"7AD637EDC2207091"
+				"7BEF316BD8EC8647"
+			]
+			id: "6BE1575914769BF2"
+			tasks: [{
+				id: "36ED4454ECA306D7"
+				type: "checkmark"
+			}]
+			x: 11.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6BE1575914769BF2"]
+			icon: {
+				id: "ad_astra:moon_globe"
+			}
+			id: "0D9283A2E4C8EC17"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				dimension: "ad_astra:moon"
+				id: "2EF9DCE6E2925622"
+				type: "dimension"
+			}]
+			x: 13.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0D9283A2E4C8EC17"]
+			id: "57DE4728CB8DAAA4"
+			tasks: [{
+				id: "75A5EB1A70F88452"
+				item: { count: 1, id: "ad_astra:raw_desh" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["0D9283A2E4C8EC17"]
+			id: "7780086A8147C542"
+			tasks: [{
+				id: "27648CB387F69E41"
+				item: { count: 1, id: "ad_astra:cheese" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 0.5d
+		}
+		{
+			id: "338D9B78A0F2DE03"
+			tasks: [{
+				fluid: {
+					amount: 1000
+					id: "tfmg:kerosene"
+				}
+				id: "5EE528A002893167"
+				type: "fluid"
+			}]
+			x: 5.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["0D9283A2E4C8EC17"]
+			id: "0910CB482E39DDDA"
+			tasks: [{
+				dimension: "ad_astra:earth_orbit"
+				id: "64EA19F6C6A67D6A"
+				type: "dimension"
+			}]
+			x: 12.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["0D9283A2E4C8EC17"]
+			id: "0159C79A95280DBF"
+			tasks: [{
+				dimension: "ad_astra:moon_orbit"
+				id: "673C18962D3668F0"
+				type: "dimension"
+			}]
+			x: 12.5d
+			y: -1.0d
+		}
+		{
+			id: "34B9E188CF138B26"
+			tasks: [{
+				fluid: {
+					amount: 1000
+					id: "ad_astra:oxygen"
+				}
+				id: "4DD701E4D837D1B8"
+				type: "fluid"
+			}]
+			x: 5.5d
+			y: -5.0d
+		}
+		{
+			id: "61CFA63022ACE280"
+			tasks: [{
+				id: "5161D217126E48CD"
+				item: { count: 1, id: "adastraplanets:liner_hood_1" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: -2.5d
+		}
+		{
+			id: "7BEF316BD8EC8647"
+			tasks: [{
+				id: "64D3BBADE9E9F518"
+				item: { count: 1, id: "adastraplanets:liner_vest_1" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: -1.0d
+		}
+		{
+			id: "7AD637EDC2207091"
+			tasks: [{
+				id: "2DAC44BF17A2BE10"
+				item: { count: 1, id: "adastraplanets:liner_leggings_1" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 1.0d
+		}
+		{
+			id: "00B28B4F76F3558C"
+			tasks: [{
+				id: "457B9773CF38BBE8"
+				item: { count: 1, id: "adastraplanets:liner_boots_1" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 2.5d
+		}
+		{
+			id: "099B52B9C27D7D96"
+			tasks: [{
+				id: "7EC4FB035EC52A48"
+				item: { count: 1, id: "ad_astra:oxygen_loader" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -6.5d
+		}
 	]
 }
