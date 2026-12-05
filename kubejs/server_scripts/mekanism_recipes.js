@@ -91,85 +91,17 @@ ServerEvents.recipes(event => {
     }).id('144craft2:mekanism_recipes/minecraft/shaped/mekanismgenerators/gas_burning_generator')
 
     event.custom({
-        "type": "create:sequenced_assembly",
-        "ingredient": {
-            "item": "mekanism:alloy_reinforced"
-        },
-        "loops": 1,
-        "results": [
-            {
-                "id": "mekanism:electrolytic_core"
-            }
-        ],
-        "sequence": [
-            {
-                "type": "create:deploying",
-                "ingredients": [
-                    {
-                        "item": "mekanism:alloy_reinforced"
-                    },
-                    {
-                        "tag": "c:dusts/osmium"
-                    }
-                ],
-                "results": [
-                    {
-                        "id": "mekanism:alloy_reinforced"
-                    }
-                ]
-            },
-            {
-                "type": "create:deploying",
-                "ingredients": [
-                    {
-                        "item": "mekanism:alloy_reinforced"
-                    },
-                    {
-                        "tag": "c:dusts/iron"
-                    }
-                ],
-                "results": [
-                    {
-                        "id": "mekanism:alloy_reinforced"
-                    }
-                ]
-            },
-            {
-                "type": "create:deploying",
-                "ingredients": [
-                    {
-                        "item": "mekanism:alloy_reinforced"
-                    },
-                    {
-                        "tag": "c:dusts/gold"
-                    }
-                ],
-                "results": [
-                    {
-                        "id": "mekanism:alloy_reinforced"
-                    }
-                ]
-            }
-        ],
-        "transitional_item": {
-            "id": "mekanism:alloy_reinforced"
-        }
-
-    }).id('144craft2:mekanism_recipes/create/sequenced_assembly/mekanism/electrolytic_core')
-
-    // Electrolytic Core
-    event.custom({
         type: 'modern_industrialization:assembler',
-        eu: 32,
-        duration: 200,
+        duration: 100,
+        eu: 48,
         item_inputs: [
-            { item: 'mekanism:alloy_reinforced', amount: 2 },
-            { tag: 'c:dusts/osmium', amount: 2 },
-            { tag: 'c:dusts/iron', amount: 2 },
-            { tag: 'c:dusts/gold', amount: 2 }
+                      { amount: 3, item: 'kubejs:purified_osmium_dust' },
+                      { amount: 3, item: 'alltheores:brass_dust' },
+                      { amount: 3, item: 'alltheores:constantan_dust' },
+                      { amount: 2, item: 'mekanism:alloy_infused' }
         ],
-        item_outputs: [{ item: 'mekanism:electrolytic_core', amount: 2 }]
-    }).id('144craft2:mekanism_recipes/modern_industrialization/assembler/mekanism/electrolytic_core')
+        item_outputs: [{ amount: 1, item: 'mekanism:electrolytic_core' }]
+    }).id('144craft2:mekanism_recipes/modern_industrialization/assembler/electrolytic_core')
 
     event.shaped('bfr:fusion_reactor_controller', [
         'ABA',
@@ -421,7 +353,7 @@ ServerEvents.recipes(event => {
         'BBB',
         'CUC'
     ], {
-        A: 'tfmg:lithium_charge',
+        A: 'addictives:heroin',
         B: 'alltheores:aluminum_plate',
         C: 'mekanism:alloy_infused',
         U: 'modern_industrialization:steel_upgrade'
@@ -432,10 +364,22 @@ ServerEvents.recipes(event => {
         'BBB',
         'CUC'
     ], {
-        A: 'tfmg:lithium_nugget',
+        A: 'tfmg:lithium_charge',
         B: 'alltheores:gold_plate',
         C: 'mekanism:alloy_infused',
         U: 'modern_industrialization:steel_upgrade'
     }).id('144craft2:mekanism_recipes/minecraft/shaped/mekanism/upgrade_energy')
+
+    event.remove({ id: 'mekanism:electrolytic_separator' })
+    event.shaped('mekanism:electrolytic_separator', [
+        'ACA',
+        'BDB',
+        'ACA'
+    ], {
+        A: 'modern_industrialization:steel_large_plate',
+        B: 'mekanism:alloy_infused',
+        C: 'alltheores:osmium_plate',
+        D: 'mekanism:electrolytic_core'
+    }).id('144craft2:mekanism_recipes/minecraft/shaped/mekanism/electrolytic_separator')
 
 })
