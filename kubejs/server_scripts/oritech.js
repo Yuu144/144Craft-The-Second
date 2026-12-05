@@ -164,7 +164,7 @@ ServerEvents.recipes(event => {
     event.remove({ output: 'oritech:machine_core_2' })
     event.shaped('oritech:machine_core_2', ['PXP', 'GCG', 'PGP'], {
         P: '#c:plates/iron',
-        G: '#c:gears/iron',
+        G: 'alltheores:enderium_gear',
         X: 'oritech:machine_core_1',
         C: 'create:precision_mechanism'
     }).id('144craft2:oritech/basic_machine_core')

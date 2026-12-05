@@ -24,4 +24,15 @@ ServerEvents.recipes(event => {
             { item: 'modern_industrialization:platinum_ore', amount: 1, probability: 0.12 }
         ]
     }).id('144craft2:quarry/stainless_steel')
+
+    // Bauxite
+    event.remove({ id: 'modern_industrialization:materials/electrolyzer/bauxite' })
+    event.custom({
+        type: 'modern_industrialization:electrolyzer',
+        eu: 32,
+        duration: 1200,
+        item_inputs: [{ tag: 'c:dusts/bauxite', amount: 10 }],
+        item_outputs: [{ item: 'alltheores:aluminum_dust', amount: 4 }],
+        fluid_outputs: [{ fluid: 'modern_industrialization:oxygen', amount: 2000, probability: 0.5 }]
+    }).id('144craft2:electrolyzer/bauxite')
 })

@@ -121,7 +121,7 @@ ServerEvents.recipes(event => {
     ], {
         A: 'mekanism:elite_control_circuit',
         B: 'kubejs:larp_crystal',
-        C: 'modern_industrialization:titanium_drill_head',
+        C: 'modern_industrialization:stainless_steel_drill_head',
         D: 'mekanism:robit',
         E: 'cataclysm:lava_power_cell',
         F: 'allthecompressed:steel_block_1x'
