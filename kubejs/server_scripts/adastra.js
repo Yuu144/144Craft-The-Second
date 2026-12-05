@@ -81,7 +81,7 @@ ServerEvents.recipes(event => {
             { item: 'minecraft:glass_pane', amount: 2 }
         ],
         item_outputs: [{ item: 'ad_astra:space_helmet', amount: 2 }]
-    }).id('144craft2:adastra/modern_industrialization/assembler/adastra/ad_astra:space_helmet')
+    }).id('144craft2:adastra/modern_industrialization/assembler/adastra/ad_astra/space_helmet')
 
     event.custom({
         type: 'modern_industrialization:assembler',
@@ -96,7 +96,7 @@ ServerEvents.recipes(event => {
             { item: 'modern_industrialization:electronic_circuit', amount: 1 }
         ],
         item_outputs: [{ item: 'ad_astra:space_suit', amount: 1 }]
-    }).id('144craft2:adastra/modern_industrialization/assembler/adastra/ad_astra:space_suit')
+    }).id('144craft2:adastra/modern_industrialization/assembler/adastra/ad_astra/space_suit')
 
     event.custom({
         type: 'modern_industrialization:assembler',
@@ -109,7 +109,7 @@ ServerEvents.recipes(event => {
             { item: 'oritech:exo_leggings', amount: 1 }
         ],
         item_outputs: [{ item: 'ad_astra:space_pants', amount: 1 }]
-    }).id('144craft2:adastra/modern_industrialization/assembler/adastra/ad_astra:space_pants')
+    }).id('144craft2:adastra/modern_industrialization/assembler/adastra/ad_astra/space_pants')
 
     event.custom({
         type: 'modern_industrialization:assembler',
@@ -122,5 +122,5 @@ ServerEvents.recipes(event => {
             { item: 'oritech:exo_boots', amount: 1 }
         ],
         item_outputs: [{ item: 'ad_astra:space_boots', amount: 1 }]
-    }).id('144craft2:adastra/modern_industrialization/assembler/adastra/ad_astra:space_boots')
+    }).id('144craft2:adastra/modern_industrialization/assembler/adastra/ad_astra/space_boots')
 })
