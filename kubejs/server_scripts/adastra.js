@@ -34,7 +34,7 @@ ServerEvents.recipes(event => {
         E: 'modern_industrialization:steel_large_plate'
     }).id('144craft2:ad_astra/minecraft/shaped/ad_astra/steel_engine')
 
-    event.shaped('x4 ad_astra:rocket_fin', [
+    event.shaped('4x ad_astra:rocket_fin', [
         'BAB',
         'AAA',
         'A A'
