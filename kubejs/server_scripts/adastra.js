@@ -125,9 +125,15 @@ ServerEvents.recipes(event => {
     }).id('144craft2:adastra/modern_industrialization/assembler/adastra/ad_astra/space_boots')
 
     // lining armor
-    const liners = [['hood', 'helmet'], ['vest', 'chestplate'], ['leggings', 'leggings'], ['boots', 'boots']]
+    const liners = [
+        { name: 'hood', piece: 'helmet' },
+        { name: 'vest', piece: 'chestplate' },
+        { name: 'leggings', piece: 'leggings' },
+        { name: 'boots', piece: 'boots' }
+    ]
     for (let tier = 1; tier <= 5; tier++) {
-        for (const [name, piece] of liners) {
+        liners.forEach(l => {
+            const name = l.name, piece = l.piece
             const liner = `adastraplanets:liner_${name}_${tier}`
             const input = tier === 1 ? `toughasnails:wool_${piece}` : `adastraplanets:liner_${name}_${tier - 1}`
 
@@ -156,6 +162,6 @@ ServerEvents.recipes(event => {
                 ],
                 'transitional_item': { 'id': input }
             }).id(`144craft2:adastra/create/sequenced_assembly/adastra/liner_${name}_${tier}`)
-        }
+        })
     }
 })
