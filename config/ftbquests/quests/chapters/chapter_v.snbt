@@ -556,7 +556,18 @@
 				item: { count: 1, id: "modern_industrialization:cadmium_ingot" }
 				type: "item"
 			}]
-			x: -14.5d
+			x: -15.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["674ACA44D56F34D0"]
+			id: "41C2E3809841D967"
+			tasks: [{
+				id: "62705C0EEED4E7F8"
+				item: { count: 1, id: "modern_industrialization:neodymium_dust" }
+				type: "item"
+			}]
+			x: -13.5d
 			y: -2.5d
 		}
 	]
