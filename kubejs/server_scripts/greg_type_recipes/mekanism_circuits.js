@@ -128,6 +128,10 @@ ServerEvents.recipes(event => {
             {
                 amount: 2,
                 item: "oritech:carbon_fibre_strands"
+            },
+            {
+                amount: 1,
+                item: "mekanism:hdpe_sheet"
             }
         ],
         fluid_inputs: [
