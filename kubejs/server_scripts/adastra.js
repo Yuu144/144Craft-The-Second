@@ -130,6 +130,63 @@ ServerEvents.recipes(event => {
         item_outputs: [{ item: 'ad_astra:space_boots', amount: 1 }]
     }).id('144craft2:adastra/modern_industrialization/assembler/adastra/ad_astra/space_boots')
 
+    // Netherite space suit
+    event.remove({ id: 'ad_astra:netherite_space_helmet' })
+    event.remove({ id: 'ad_astra:netherite_space_suit' })
+    event.remove({ id: 'ad_astra:netherite_space_pants' })
+    event.remove({ id: 'ad_astra:netherite_space_boots' })
+
+    event.custom({
+        type: 'modern_industrialization:assembler',
+        eu: 64,
+        duration: 300,
+        item_inputs: [
+            { item: 'ad_astra:space_helmet', amount: 1 },
+            { item: 'kubejs:netherite_large_plate', amount: 2 },
+            { item: 'modern_industrialization:tungsten_dust', amount: 2 },
+            { item: 'minecraft:glass_pane', amount: 2 }
+        ],
+        item_outputs: [{ item: 'ad_astra:netherite_space_helmet', amount: 1 }]
+    }).id('144craft2:adastra/modern_industrialization/assembler/adastra/ad_astra/netherite_space_helmet')
+
+    event.custom({
+        type: 'modern_industrialization:assembler',
+        eu: 64,
+        duration: 300,
+        item_inputs: [
+            { item: 'ad_astra:space_suit', amount: 1 },
+            { item: 'kubejs:netherite_large_plate', amount: 2 },
+            { item: 'modern_industrialization:tungsten_dust', amount: 2 },
+            { item: 'ad_astra:gas_tank', amount: 2 },
+            { item: 'modern_industrialization:electronic_circuit', amount: 1 }
+        ],
+        item_outputs: [{ item: 'ad_astra:netherite_space_suit', amount: 1 }]
+    }).id('144craft2:adastra/modern_industrialization/assembler/adastra/ad_astra/netherite_space_suit')
+
+    event.custom({
+        type: 'modern_industrialization:assembler',
+        eu: 64,
+        duration: 300,
+        item_inputs: [
+            { item: 'ad_astra:space_pants', amount: 1 },
+            { item: 'kubejs:netherite_large_plate', amount: 2 },
+            { item: 'modern_industrialization:tungsten_dust', amount: 2 }
+        ],
+        item_outputs: [{ item: 'ad_astra:netherite_space_pants', amount: 1 }]
+    }).id('144craft2:adastra/modern_industrialization/assembler/adastra/ad_astra/netherite_space_pants')
+
+    event.custom({
+        type: 'modern_industrialization:assembler',
+        eu: 64,
+        duration: 300,
+        item_inputs: [
+            { item: 'ad_astra:space_boots', amount: 1 },
+            { item: 'kubejs:netherite_large_plate', amount: 2 },
+            { item: 'modern_industrialization:tungsten_dust', amount: 2 }
+        ],
+        item_outputs: [{ item: 'ad_astra:netherite_space_boots', amount: 1 }]
+    }).id('144craft2:adastra/modern_industrialization/assembler/adastra/ad_astra/netherite_space_boots')
+
     // lining armor
     const liners = [
         { name: 'hood', piece: 'helmet' },
