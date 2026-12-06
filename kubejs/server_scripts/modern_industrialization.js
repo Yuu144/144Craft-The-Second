@@ -83,13 +83,6 @@ ServerEvents.recipes(event => {
     }).id('modern_industrialization:materials/coal/forge_hammer/crushed_dust_to_dust_with_tool')
 
     event.remove({ id: 'modern_industrialization:materials/coal/macerator/gem' })
-    event.custom({
-        type: 'modern_industrialization:macerator',
-        duration: 100,
-        eu: 2,
-        item_inputs: [{ amount: 1, item: 'minecraft:coal' }],
-        item_outputs: [{ amount: 4, item: 'minecraft:coal' }]
-    }).id('modern_industrialization:materials/coal/macerator/gem')
 
     event.remove({ id: 'modern_industrialization:materials/coal/macerator/crushed_dust' })
     event.custom({
@@ -97,7 +90,7 @@ ServerEvents.recipes(event => {
         duration: 50,
         eu: 2,
         item_inputs: [{ amount: 1, item: 'modern_industrialization:coal_crushed_dust' }],
-        item_outputs: [{ amount: 4, item: 'minecraft:coal' }]
+        item_outputs: [{ amount: 2, item: 'minecraft:coal' }]
     }).id('modern_industrialization:materials/coal/macerator/crushed_dust')
     event.remove({ id: 'create:kjs/mekanism_dust_coal_mekanism_dust_coal' })
 
