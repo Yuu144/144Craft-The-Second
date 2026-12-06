@@ -6,6 +6,7 @@ Check this file before updating or reinstalling patched mods. Keep all retained 
 | --- | --- | --- | --- | --- |
 | Voxy Server Side (VSS) | 0.3.5-neoforge-1.21.1 | `mods/vss-0.3.5-neoforge-1.21.1.jar` | Remote server; removed 2026-11-21 | **DO NOT UPDATE** if reinstalling until checked or reapplied |
 | Better Darkness (with betterdarkness-sync addon) | 1.0.0 | `mods/betterdarkness-1.21.1-neoforge-1.0.0.jar`, `mods/betterdarkness-sync-1.1.0.jar` | Client and server | **DO NOT UPDATE** until checked |
+| ForgeEndertech + AdChimneys + AdPother | 12.1.5.0 / 11.1.14.0 / 9.1.14.0 | `mods/ForgeEndertech-1.21.1-12.1.5.0-NeoForge-build.1295.jar`, `mods/AdChimneys-1.21.1-11.1.14.0-NeoForge-build.1236.jar`, `mods/AdPother-1.21.1-9.1.14.0-NeoForge-build.1260.jar` | Client and server | **DO NOT UPDATE** (pinned, lag fix) |
 
 ## VSS patch-1
 
@@ -90,3 +91,13 @@ Check this file before updating or reinstalling patched mods. Keep all retained 
 - Original SHA-256: `fe2ea7737a0bcc62fff3967e96bd1186b2d3ac54f44bd3ead437a1ac6e1c580b`.
 - Addon SHA-256: `236b5c08844e134bbfbe80462a0b7bff6e35fe7dc3cbf253c263cdeff104b81c`. Built on the client with Java 21 and Gradle 9.4.1; the same JAR is on the server.
 - DO NOT UPDATE Better Darkness until checked or reapplied. Retain backups.
+
+## Endertech rollback - DO NOT UPDATE
+
+- Pinned, not patched. Client and server.
+- Installed: `mods/ForgeEndertech-1.21.1-12.1.5.0-NeoForge-build.1295.jar`, `mods/AdChimneys-1.21.1-11.1.14.0-NeoForge-build.1236.jar`, `mods/AdPother-1.21.1-9.1.14.0-NeoForge-build.1260.jar`.
+- Reason: ForgeEndertech 12.1.6.0 and AdChimneys 11.1.15.0 check loaded chunks with `GameWorld.isBlockLoaded`. AdChimneys smoke ticks then load unfinished chunks on the server thread, so the server waits on worldgen and light. Only AdChimneys 11.1.14.0 with ForgeEndertech 12.1.5.0 uses vanilla `hasChunkAt`.
+- AdPother 9.1.17.0 needs ForgeEndertech 12.1.6.0 or newer, so AdPother stays on 9.1.14.0.
+- Removed newer JARs: server `/root/144craft-backups/endertech-rollback-20261206/`.
+- SHA-256: ForgeEndertech `970d6ffcbfc46368251ca0678da78f7e245d0a2b7d73f60cb6e61510a94df608`, AdChimneys `f0696e673c3629956c5b2e8a773d0f4eb9bbce0e1718b4f233d750ac3a1ca1af`, AdPother `a1440d4d2f9fc2fe71fd1076f4fd18757ef35ea41105426072776bd5537d2a43`.
+- DO NOT UPDATE until a newer AdChimneys checks chunks with vanilla `hasChunkAt` again.
