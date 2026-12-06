@@ -70,6 +70,12 @@ ServerEvents.recipes(event => {
         C: 'modern_industrialization:steel_large_plate'
     }).id('144craft2:ad_astra/minecraft/shaped/ad_astra/rocket_nose_cone')
 
+    // Space suit
+    event.remove({ id: 'ad_astra:space_helmet' })
+    event.remove({ id: 'ad_astra:space_suit' })
+    event.remove({ id: 'ad_astra:space_pants' })
+    event.remove({ id: 'ad_astra:space_boots' })
+
     event.custom({
         type: 'modern_industrialization:assembler',
         eu: 48,
