@@ -3,6 +3,7 @@ ServerEvents.recipes(hscraft => {
     //Precision Mechanism
     hscraft.remove({ id: 'create:sequenced_assembly/precision_mechanism' })
     hscraft.remove({ id: 'create_sa:hydraulic_engine_recipe' })
+    hscraft.remove({ id: 'modern_industrialization:compat/create/assembler/precision_mechanism' })
 
     hscraft.custom({
         'type': 'create:sequenced_assembly',
