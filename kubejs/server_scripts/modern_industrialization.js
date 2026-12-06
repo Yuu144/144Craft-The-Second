@@ -188,4 +188,38 @@ ServerEvents.recipes(event => {
         B: 'create:precision_mechanism',
         C: 'modern_industrialization:bronze_furnace'
     }).id('144craft2:modern_industrialization/coke_oven')
+
+    event.remove({ id: 'modern_industrialization:materials/chemical_reactor/manganese_sulfuric_solution' })
+event.remove({ id: 'modern_industrialization:materials/centrifuge/manganese_crushed_dust' })
+    event.custom({
+        type: 'modern_industrialization:centrifuge',
+        duration: 100,
+        eu: 38,
+        item_inputs: [{ amount: 1, item: 'minecraft:dripstone_block' }],
+        item_outputs: [{ amount: 3, item: 'modern_industrialization:manganese_dust' }]
+    }).id('144craft2:modern_industrialization/centrifuge/manganese_dust')
+
+    event.custom({
+        type: "modern_industrialization:chemical_reactor",
+        duration: 400,
+        eu: 48,
+        item_inputs: [
+            {
+                amount: 4,
+                item: "modern_industrialization:manganese_dust"
+            }
+        ],
+        fluid_inputs: [
+            {
+                fluid: "modern_industrialization:sulfuric_acid",
+                amount: 9000
+            }
+        ],
+        fluid_outputs: [
+            {
+                fluid: "modern_industrialization:manganese_sulfuric_solution",
+                amount: 9000
+            }
+        ]
+    }).id('144craft2:modern_industrialization/chemical_reactor/modern_industrialization/manganese_sulfuric_solution')
 })
