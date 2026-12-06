@@ -158,7 +158,7 @@ ServerEvents.recipes(event => {
             { item: 'kubejs:netherite_large_plate', amount: 2 },
             { item: 'modern_industrialization:tungsten_dust', amount: 2 },
             { item: 'ad_astra:gas_tank', amount: 2 },
-            { item: 'modern_industrialization:electronic_circuit', amount: 1 }
+            { item: 'modern_industrialization:digital_circuit', amount: 1 }
         ],
         item_outputs: [{ item: 'ad_astra:netherite_space_suit', amount: 1 }]
     }).id('144craft2:adastra/modern_industrialization/assembler/adastra/ad_astra/netherite_space_suit')
