@@ -1,6 +1,7 @@
 ServerEvents.recipes(event => {
     // Reinforced Reactor Controller
     event.remove({ id: 'bigreactors:reactor/reinforced/controller_ingots_uranium' })
+    event.remove({ id: 'bigreactors:reactor/reinforced/controller_ingots_yellorium' })
     event.shaped('bigreactors:reinforced_reactorcontroller', [
         'CTC',
         'YDY',
