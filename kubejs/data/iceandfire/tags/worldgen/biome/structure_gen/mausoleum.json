@@ -1,0 +1,7 @@
+{
+  "values": [],
+  "remove": [
+    { "id": "#minecraft:is_end", "required": false },
+    { "id": "#c:is_end", "required": false }
+  ]
+}
