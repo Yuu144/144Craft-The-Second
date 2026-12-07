@@ -1,4 +1,5 @@
 {
   "block.kubejs.144_ore": "144-Ium Ore",
-  "block.kubejs.13_ore": "13-Ium Ore"
+  "block.kubejs.13_ore": "13-Ium Ore",
+  "death.attack.boiling_blood": "%1$s has tried air frying their insides"
 }

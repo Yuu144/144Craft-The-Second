@@ -32,6 +32,6 @@ PlayerEvents.tick(event => {
 
   data.putInt('bbStep', step + 1)
 
-  // Magic-Schaden ignoriert Rüstung
-  player.server.runCommandSilent(`damage ${player.username} ${damage} minecraft:magic`)
+  // Boiling Blood Schaden, ignoriert Rüstung
+  player.server.runCommandSilent(`damage ${player.username} ${damage} kubejs:boiling_blood`)
 })
