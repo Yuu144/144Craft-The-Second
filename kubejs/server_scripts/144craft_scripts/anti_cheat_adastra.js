@@ -77,29 +77,70 @@ const TARGET_DIMENSIONS = [
   'adastraplanets:dysnomia_orbit'
 ]
 
-// Benötigte Rüstung (Teile, die nicht geprüft werden sollen, einfach entfernen)
+// Raketen-Tier pro Planet
+const PLANET_TIERS = {
+  'ad_astra:moon': 1,
+  'ad_astra:mars': 2,
+  'adastraplanets:phobos': 2,
+  'adastraplanets:deimos': 2,
+  'ad_astra:venus': 3,
+  'ad_astra:mercury': 4,
+  'ad_astra:glacio': 4,
+  'adastraplanets:jupiter': 5,
+  'adastraplanets:io': 5,
+  'adastraplanets:europa': 5,
+  'adastraplanets:ganymede': 5,
+  'adastraplanets:callisto': 5,
+  'adastraplanets:saturn': 6,
+  'adastraplanets:titan': 6,
+  'adastraplanets:enceladus': 6,
+  'adastraplanets:rhea': 6,
+  'adastraplanets:iapetus': 6,
+  'adastraplanets:uranus': 7,
+  'adastraplanets:miranda': 7,
+  'adastraplanets:titania': 7,
+  'adastraplanets:oberon': 7,
+  'adastraplanets:neptune': 8,
+  'adastraplanets:triton': 8,
+  'adastraplanets:pluto': 9,
+  'adastraplanets:charon': 9,
+  'adastraplanets:eris': 10,
+  'adastraplanets:dysnomia': 10
+}
+
 // Benötigte Rüstung (Teile, die nicht geprüft werden sollen, einfach entfernen)
 const REQUIRED_ARMOR_SETS = [
   {
-    // Normaler Raumanzug
+    // Space Suit, bis Tier 4
     head: 'ad_astra:space_helmet',
     chest: 'ad_astra:space_suit',
     legs: 'ad_astra:space_pants',
-    feet: 'ad_astra:space_boots'
+    feet: 'ad_astra:space_boots',
+    maxTier: 4
   },
   {
-    // Netherite-Raumanzug (IDs bitte im Spiel prüfen)
+    // Netherite Space Suit, bis Tier 7
     head: 'ad_astra:netherite_space_helmet',
     chest: 'ad_astra:netherite_space_suit',
     legs: 'ad_astra:netherite_space_pants',
-    feet: 'ad_astra:netherite_space_boots'
+    feet: 'ad_astra:netherite_space_boots',
+    maxTier: 7
   },
   {
-    // Jet-Anzug (IDs bitte im Spiel prüfen)
+    // Jet Suit, bis Tier 10
     head: 'ad_astra:jet_suit_helmet',
     chest: 'ad_astra:jet_suit',
     legs: 'ad_astra:jet_suit_pants',
-    feet: 'ad_astra:jet_suit_boots'
+    feet: 'ad_astra:jet_suit_boots',
+    maxTier: 10
+  },
+  {
+    // Ancient Suit, bis Tier 10
+    head: 'adastraplanets:ancient_helmet',
+    chest: 'adastraplanets:ancient_chestplate',
+    legs: 'adastraplanets:ancient_leggings',
+    feet: 'adastraplanets:ancient_boots',
+    maxTier: 10
   }
   // weitere Sets hier anhängen, auch von anderen Mods
 ]
@@ -113,8 +154,16 @@ function getDimensionId(player) {
   return match ? match[1] : str
 }
 
-function hasValidArmor(player) {
+// Orbits sind Tier 1
+function getPlanetTier(dimension) {
+  if (dimension.endsWith('_orbit')) return 1
+  return PLANET_TIERS[dimension] || 10
+}
+
+function hasValidArmor(player, dimension) {
+  const tier = getPlanetTier(dimension)
   return REQUIRED_ARMOR_SETS.some(set =>
+    tier <= set.maxTier &&
     player.headArmorItem.id === set.head &&
     player.chestArmorItem.id === set.chest &&
     player.legsArmorItem.id === set.legs &&
@@ -132,9 +181,10 @@ PlayerEvents.tick(event => {
   if (player.creative || player.spectator) return
 
   // Nur in den Ziel-Dimensionen
-  if (!TARGET_DIMENSIONS.includes(getDimensionId(player))) return
+  const dimension = getDimensionId(player)
+  if (!TARGET_DIMENSIONS.includes(dimension)) return
 
-  if (!hasValidArmor(player)) {
+  if (!hasValidArmor(player, dimension)) {
     player.potionEffects.add('kubejs:boiling_blood', CHECK_INTERVAL, 0, false, true)
   }
 })
