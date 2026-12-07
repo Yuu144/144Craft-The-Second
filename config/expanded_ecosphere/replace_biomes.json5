@@ -20,6 +20,15 @@ This config is only for replacing biomes, the main Expanded Ecosphere config is 
 	*/
 	"replace": {
 		"wythers:gravelly_river": "minecraft:river",
+		"wythers:badlands_river": "minecraft:river",
+		"wythers:black_river": "minecraft:river",
+		"wythers:deep_desert_river": "minecraft:river",
+		"wythers:desert_river": "minecraft:river",
+		"wythers:jungle_river": "minecraft:river",
+		"wythers:lantern_river": "minecraft:river",
+		"wythers:savanna_river": "minecraft:river",
+		"wythers:tropical_forest_river": "minecraft:river",
+		"wythers:icy_river": "minecraft:frozen_river",
 		"wythers:icy_ocean": "minecraft:frozen_ocean",
 		"wythers:deep_icy_ocean": "minecraft:deep_frozen_ocean"
 	}
