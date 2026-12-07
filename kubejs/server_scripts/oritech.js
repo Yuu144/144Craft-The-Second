@@ -100,7 +100,7 @@ ServerEvents.recipes(event => {
     ],{
         A: 'oritech:adamant_ingot',
         B: 'oritech:motor',
-        C: '#c:ingots/electrum',
+        C: 'modern_industrialization:electronic_circuit_board',
         D: 'modern_industrialization:analog_circuit',
         E: 'modern_industrialization:steel_machine_casing',
         F: 'mekanism:advanced_control_circuit'
