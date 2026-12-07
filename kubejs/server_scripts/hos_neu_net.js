@@ -61,4 +61,18 @@ ServerEvents.recipes(event => {
         C: 'minecraft:redstone_block'
     }).id('144craft2:hos_neu_net/minecraft/shaped/hostilenetworks/data_center_io_port')
 
+    // Model Framework
+    event.remove({ id: 'hostilenetworks:framework' })
+    event.shaped('hostilenetworks:blank_data_model', [
+        'ABA',
+        'CDC',
+        'AEA'
+    ], {
+        A: 'modern_industrialization:chromium_ingot',
+        B: 'create:precision_mechanism',
+        C: '#c:dusts/redstone',
+        D: 'minecraft:smooth_stone',
+        E: '#c:ingots/gold'
+    }).id('144craft2:hos_neu_net/minecraft/shaped/hostilenetworks/framework')
+
 })
