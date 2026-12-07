@@ -98,15 +98,15 @@
     "temperature": {
       "min": 0,
       "max": 0.98,
-      "bias": 0.02,
+      "bias": -0.18,
       "seedOffset": 0,
       "scale": 6,
       "falloff": 2
     },
     "moisture": {
       "min": 0,
-      "max": 0.8,
-      "bias": 0,
+      "max": 0.75,
+      "bias": -0.03,
       "seedOffset": 0,
       "scale": 6,
       "falloff": 1
@@ -219,7 +219,7 @@
       "spawnType": "CONTINENT_CENTER",
       "worldHeight": 640,
       "worldDepth": 64,
-      "seaLevel": 120
+      "seaLevel": 100
     }
   },
   "surface": {
