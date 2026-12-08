@@ -7,7 +7,7 @@ Check this file before updating or reinstalling patched mods. Keep all retained 
 | Voxy Server Side (VSS) | 0.3.5-neoforge-1.21.1 | `mods/vss-0.3.5-neoforge-1.21.1.jar` | Remote server; removed 2026-11-21 | **DO NOT UPDATE** if reinstalling until checked or reapplied |
 | Better Darkness (with betterdarkness-sync addon) | 1.0.0 | `mods/betterdarkness-1.21.1-neoforge-1.0.0.jar`, `mods/betterdarkness-sync-1.1.0.jar` | Client and server | **DO NOT UPDATE** until checked |
 | ForgeEndertech + AdChimneys + AdPother | 12.1.5.0 / 11.1.14.0 / 9.1.14.0 | `mods/ForgeEndertech-1.21.1-12.1.5.0-NeoForge-build.1295.jar`, `mods/AdChimneys-1.21.1-11.1.14.0-NeoForge-build.1236.jar`, `mods/AdPother-1.21.1-9.1.14.0-NeoForge-build.1260.jar` | Client and server | **DO NOT UPDATE** (pinned, lag fix) |
-| Voxy SeedGen | 0.3.0 (1.21.1 NeoForge) | `mods/Voxy SeedGen 0.3.0 1.21.1 NeoForge.jar` | Client and server | **DO NOT UPDATE** until checked or reapplied |
+| Voxy SeedGen | 0.3.0 (1.21.1 NeoForge) | `mods/Voxy SeedGen 0.3.0 1.21.1 NeoForge.jar` | Client and server; removed 2026-12-08 | **DO NOT UPDATE** if reinstalling until checked or reapplied |
 
 ## VSS patch-1
 
@@ -103,7 +103,8 @@ Check this file before updating or reinstalling patched mods. Keep all retained 
 ## Voxy SeedGen wwee-1 - DO NOT UPDATE
 
 - Mod: Voxy SeedGen 0.3.0, 1.21.1 NeoForge.
-- Installed: `mods/Voxy SeedGen 0.3.0 1.21.1 NeoForge.jar` (client and server).
+- Removed 2026-12-08 from client and server: on the server it shared only seed and noise settings, so clients drew FTF worlds as vanilla (all ocean). Patch archive kept.
+- Was installed: `mods/Voxy SeedGen 0.3.0 1.21.1 NeoForge.jar` (client and server).
 - Purpose: SeedGen stood aside in any world with `wythers` biomes, taking WWEE for WWOO. The `NOT_DRAWN` key `wythers` in `WorldgenCompat` is renamed to `!wythrs`. `SeedSharing.computePrint` skips `noise_settings` (hashes density functions instead), so the server shares its seed despite TerraBlender's injected surface rules.
 - Archive: `patched-mods/voxyseedgen/0.3.0/` (original and patched JAR, `patch.py`, `SHA256SUMS`, `README.md` with build and restore steps). Server keeps its own copy.
 - Original SHA-256: `190dc1842104aa1519f796d088fec2a000c62a5a08ebf9b9b1062a8b75d4b0f6`.
