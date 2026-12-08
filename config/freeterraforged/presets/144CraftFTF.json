@@ -38,7 +38,7 @@
       "bankWidth": 100,
       "bedWidth": 84,
       "fade": 0.975,
-      "bedDepth": 8,
+      "bedDepth": 12,
       "minBankHeight": 1,
       "maxBankHeight": 2
     },
@@ -63,7 +63,7 @@
       "bankWidth": 80,
       "bedWidth": 54,
       "fade": 0.75,
-      "bedDepth": 9,
+      "bedDepth": 16,
       "minBankHeight": 2,
       "maxBankHeight": 4
     }
