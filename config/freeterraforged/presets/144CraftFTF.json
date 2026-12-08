@@ -24,7 +24,7 @@
     "customBiomeFeatures": true,
     "vanillaSprings": true,
     "oreCompatibleStoneOnly": true,
-    "erosionDecorator": false,
+    "erosionDecorator": true,
     "plainStoneErosion": false,
     "smoothLayerDecorator": true,
     "strataRegionSize": 600,
@@ -225,9 +225,9 @@
   "surface": {
     "erosion": {
       "dirtMin": 95,
-      "rockSteepness": 0.6,
-      "dirtSteepness": 0.4,
-      "screeSteepness": 0.5,
+      "rockSteepness": 0.5,
+      "dirtSteepness": 0.33,
+      "screeSteepness": 0.42,
       "rockVariance": 30,
       "rockMin": 1024,
       "dirtVariance": 40
