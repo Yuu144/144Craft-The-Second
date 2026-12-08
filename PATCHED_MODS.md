@@ -104,7 +104,7 @@ Check this file before updating or reinstalling patched mods. Keep all retained 
 
 - Mod: Voxy SeedGen 0.3.0, 1.21.1 NeoForge.
 - Installed: `mods/Voxy SeedGen 0.3.0 1.21.1 NeoForge.jar` (client and server).
-- Purpose: SeedGen stood aside in any world with `wythers` biomes, taking WWEE for WWOO. The `NOT_DRAWN` key `wythers` in `WorldgenCompat` is renamed to `!wythrs`.
+- Purpose: SeedGen stood aside in any world with `wythers` biomes, taking WWEE for WWOO. The `NOT_DRAWN` key `wythers` in `WorldgenCompat` is renamed to `!wythrs`. `SeedSharing.computePrint` skips `noise_settings` (hashes density functions instead), so the server shares its seed despite TerraBlender's injected surface rules.
 - Archive: `patched-mods/voxyseedgen/0.3.0/` (original and patched JAR, `patch.py`, `SHA256SUMS`, `README.md` with build and restore steps). Server keeps its own copy.
 - Original SHA-256: `190dc1842104aa1519f796d088fec2a000c62a5a08ebf9b9b1062a8b75d4b0f6`.
-- Patched SHA-256: `d806c11ada94ad10dd1c84a0c611537d7254191fd53a2bc2e3aa59940b924734`.
+- Patched SHA-256: `490add9c1a55be2769fd114657802df621ac6364a39ba77b907b30106a335bda`.
