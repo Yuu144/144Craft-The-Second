@@ -149,8 +149,8 @@
     "plateau": {
       "weight": 7.0,
       "baseScale": 1.0,
-      "verticalScale": 6.5,
-      "horizontalScale": 0.6
+      "verticalScale": 6.0,
+      "horizontalScale": 0.8
     },
     "badlands": {
       "weight": 2.0,
@@ -161,7 +161,7 @@
     "plains": {
       "weight": 10.0,
       "baseScale": 1,
-      "verticalScale": 0.7,
+      "verticalScale": 0.4,
       "horizontalScale": 1.8549128
     },
     "hills": {
