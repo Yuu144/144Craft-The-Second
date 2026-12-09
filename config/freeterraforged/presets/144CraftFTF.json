@@ -98,7 +98,7 @@
     "temperature": {
       "min": 0,
       "max": 0.98,
-      "bias": -0.18,
+      "bias": -0.155,
       "seedOffset": 0,
       "scale": 6,
       "falloff": 2
