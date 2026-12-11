@@ -123,7 +123,7 @@
       "macroNoiseSize": 4,
       "biomeWarpScale": 300,
       "biomeWarpStrength": 160,
-      "biomeSize": 700,
+      "biomeSize": 600,
       "undergroundBiomeSize": 586
     }
   },
@@ -177,7 +177,7 @@
       "horizontalScale": 2
     },
     "general": {
-      "globalHorizontalScale": 3.5,
+      "globalHorizontalScale": 3.0,
       "fancyMountains": true,
       "legacyMountainScaling": false,
       "terrainSeedOffset": 0,
