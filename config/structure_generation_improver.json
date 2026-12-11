@@ -23,7 +23,8 @@
   "Structure blacklist": [
     "minecraft.*",
     "ae2:meteorite",
-    "dungeons_arise:wishing_well"
+    "dungeons_arise:wishing_well",
+    "wythers:baobab_savanna"
   ],
   "Foundation blacklist": [],
   "Force list": [
