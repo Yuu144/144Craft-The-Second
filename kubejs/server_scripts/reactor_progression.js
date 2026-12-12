@@ -12,7 +12,7 @@ ServerEvents.recipes(event => {
         Y: '#c:ingots/uranium',
         D: '#c:storage_blocks/diamond',
         H: 'mekanism:hdpe_sheet',
-        R: '#c:dusts/redstone'
+        R: 'oritech:super_ai_chip'
     }).id('144craft2:bigreactors/reinforced/controller_ingots_uranium')
 
     // Reinforced Reactor Casing
@@ -36,7 +36,7 @@ ServerEvents.recipes(event => {
         'CGC'
     ], {
         C: 'bigreactors:reinforced_reactorcasing',
-        R: '#c:dusts/redstone',
+        R: 'oritech:advanced_computing_engine',
         M: '#c:ingots/steel',
         X: 'tfmg:steel_mechanism',
         G: '#c:ingots/graphite'
