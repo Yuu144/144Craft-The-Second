@@ -5,7 +5,10 @@ ServerEvents.recipes(event => {
         type: 'modern_industrialization:blast_furnace',
         eu: 128,
         duration: 400,
-        item_inputs: [{ item: 'ad_astra:desh_ingot', amount: 3 }],
+        item_inputs: [
+            { item: 'ad_astra:desh_ingot', amount: 2 },
+            { item: 'oritech:adamant_ingot', amount: 2 }
+        ]
         fluid_inputs: [{ fluid: 'modern_industrialization:manganese_sulfuric_solution', amount: 3000 }],
         item_outputs: [{ item: 'modern_industrialization:titanium_hot_ingot', amount: 4 }],
         fluid_outputs: [{ fluid: 'modern_industrialization:manganese_sulfuric_solution', amount: 2500 }]
