@@ -159,7 +159,7 @@
       "horizontalScale": 1
     },
     "plains": {
-      "weight": 10.0,
+      "weight": 9.0,
       "baseScale": 1,
       "verticalScale": 0.4,
       "horizontalScale": 1.8549128
@@ -167,7 +167,7 @@
     "hills": {
       "weight": 5.0,
       "baseScale": 1.0,
-      "verticalScale": 1.0,
+      "verticalScale": 2.0,
       "horizontalScale": 1.5
     },
     "dales": {
