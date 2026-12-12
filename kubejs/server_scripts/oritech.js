@@ -158,6 +158,10 @@ ServerEvents.recipes(event => {
     // Processing Unit
     event.replaceInput({ id: 'oritech:assembler/processingunit' }, 'minecraft:redstone', 'modern_industrialization:diode')
     
+    // Assembler
+    event.remove({ id: 'oritech:crafting/assembler' })
+    event.replaceInput({ id: 'oritech:crafting/assembleralt' }, 'minecraft:crafter', 'mekanism:advanced_control_circuit')
+
     // Oritech Cores
     event.replaceInput({ id: 'oritech:crafting/core1' }, 'minecraft:crafting_table', 'createmechanisms:wooden_mechanism')
 
