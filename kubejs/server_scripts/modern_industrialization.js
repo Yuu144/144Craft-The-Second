@@ -218,4 +218,30 @@ event.remove({ id: 'modern_industrialization:materials/centrifuge/manganese_crus
 
     // Electric Blast Furnace
     event.replaceInput({ id: 'modern_industrialization:electric_age/machine/electric_blast_furnace_asbl' }, 'minecraft:blast_furnace', 'oritech:duratium_ingot')
+
+
+    // Electric Blast Furnace Assembler
+    event.remove({ id: 'modern_industrialization:assembler_generated/electric_age/machine/electric_blast_furnace' })
+    event.custom({
+        type: 'modern_industrialization:assembler',
+        eu: 8,
+        duration: 200,
+        item_inputs: [
+            { item: 'modern_industrialization:cupronickel_wire_magnetic', amount: 7 },
+            { item: 'modern_industrialization:basic_machine_hull', amount: 1 },
+            { item: 'oritech:duratium_ingot', amount: 1 }
+        ],
+        item_outputs: [{ item: 'modern_industrialization:electric_blast_furnace', amount: 1 }]
+    }).id('144craft2:modern_industrialization/assembler/electric_blast_furnace')
+
+    // Electronic Circuit
+    event.remove({ id: 'modern_industrialization:electric_age/circuit/craft/electronic_circuit_asbl' })
+    event.shaped('modern_industrialization:electronic_circuit', ['cec', 'tbd', 'crc'], {
+        c: 'modern_industrialization:analog_circuit',
+        e: 'oritech:advanced_computing_engine',
+        t: 'modern_industrialization:transistor',
+        b: 'modern_industrialization:electronic_circuit_board',
+        d: 'modern_industrialization:diode',
+        r: 'mekanism:alloy_reinforced'
+    }).id('144craft2:modern_industrialization/electric_age/circuit/craft/electronic_circuit_asbl')
 })

@@ -192,6 +192,28 @@ ServerEvents.recipes(event => {
         x: 'industrialforegoing:machine_frame_simple'
     }).id('144craft2:oritech/minecraft/shaped/oritech/atomic_forge_block')
 
+    // Heisenberg Compensator
+    event.remove({ id: 'oritech:atomicforge/compensator' })
+    event.custom({
+        type: 'oritech:atomic_forge',
+        ingredients: [
+            { item: 'oritech:super_ai_chip' },
+            { item: 'oritech:adamant_ingot' },
+            { item: 'bigreactors:blutonium_ingot' }
+        ],
+        results: [{ id: 'oritech:heisenberg_compensator', count: 1 }]
+    }).id('144craft2:oritech/atomicforge/heisenberg_compensator')
+    event.remove({ id: 'oritech:atomicforge/compensatoralt' })
+    event.custom({
+        type: 'oritech:atomic_forge',
+        ingredients: [
+            { item: 'oritech:unholy_intelligence' },
+            { item: 'oritech:adamant_ingot' },
+            { item: 'bigreactors:blutonium_ingot' }
+        ],
+        results: [{ id: 'oritech:heisenberg_compensator', count: 1 }]
+    }).id('144craft2:oritech/atomicforge/heisenberg_compensator_alt')
+
     // Oritech Cores
     event.replaceInput({ id: 'oritech:crafting/core1' }, 'minecraft:crafting_table', 'createmechanisms:wooden_mechanism')
 

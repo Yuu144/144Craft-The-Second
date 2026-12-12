@@ -382,4 +382,7 @@ ServerEvents.recipes(event => {
         D: 'mekanism:electrolytic_core'
     }).id('144craft2:mekanism_recipes/minecraft/shaped/mekanism/electrolytic_separator')
 
+
+    // Thermal Evaporation Controller
+    event.replaceInput({ id: 'mekanism:thermal_evaporation/controller' }, 'minecraft:bucket', 'oritech:processing_unit')
 })
