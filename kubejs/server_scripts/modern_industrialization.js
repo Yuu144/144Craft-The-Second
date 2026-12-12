@@ -215,4 +215,7 @@ event.remove({ id: 'modern_industrialization:materials/centrifuge/manganese_crus
             }
         ]
     }).id('144craft2:modern_industrialization/chemical_reactor/modern_industrialization/manganese_sulfuric_solution')
+
+    // Electric Blast Furnace
+    event.replaceInput({ id: 'modern_industrialization:electric_age/machine/electric_blast_furnace_asbl' }, 'minecraft:blast_furnace', 'oritech:duratium_ingot')
 })

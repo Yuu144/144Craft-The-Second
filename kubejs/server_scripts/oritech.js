@@ -101,9 +101,9 @@ ServerEvents.recipes(event => {
         A: 'oritech:adamant_ingot',
         B: 'oritech:motor',
         C: 'modern_industrialization:electronic_circuit_board',
-        D: 'modern_industrialization:analog_circuit',
-        E: 'modern_industrialization:steel_machine_casing',
-        F: 'mekanism:advanced_control_circuit'
+        D: 'oritech:processing_unit',
+        E: 'mekanism:advanced_control_circuit',
+        F: 'industrialforegoing:machine_frame_simple'
     }).id('144craft2:oritech/minecraft/shaped/oritech/foundry_block')
 
     event.remove({ output: 'oritech:lava_generator_block' })
@@ -161,6 +161,36 @@ ServerEvents.recipes(event => {
     // Assembler
     event.remove({ id: 'oritech:crafting/assembler' })
     event.replaceInput({ id: 'oritech:crafting/assembleralt' }, 'minecraft:crafter', 'mekanism:advanced_control_circuit')
+
+    // Adamant
+    event.remove({ id: 'oritech:crafting/alloy/adamant' })
+    event.shaped('oritech:adamant_ingot', ['aa ', 'bb '], {
+        a: 'alltheores:enderium_ingot',
+        b: '#c:gems/diamond'
+    }).id('144craft2:oritech/minecraft/shaped/oritech/adamant_ingot')
+
+    // Enderium
+    event.custom({
+        type: 'oritech:atomic_forge',
+        ingredients: [
+            { tag: 'c:ingots/lead' },
+            { tag: 'c:ingots/platinum' },
+            { item: 'minecraft:ender_pearl' }
+        ],
+        results: [{ id: 'alltheores:enderium_ingot', count: 2 }],
+        time: 200
+    }).id('144craft2:oritech/atomicforge/enderium_ingot')
+
+    // Atomic Forge
+    event.remove({ id: 'oritech:crafting/atomicforge' })
+    event.shaped('oritech:atomic_forge_block', ['fsf', 'mcm', 'bxb'], {
+        b: '#oritech:plating',
+        c: 'oritech:enderic_compound',
+        f: 'oritech:flux_gate',
+        m: '#c:plates/plastic',
+        s: 'oritech:duratium_ingot',
+        x: 'industrialforegoing:machine_frame_simple'
+    }).id('144craft2:oritech/minecraft/shaped/oritech/atomic_forge_block')
 
     // Oritech Cores
     event.replaceInput({ id: 'oritech:crafting/core1' }, 'minecraft:crafting_table', 'createmechanisms:wooden_mechanism')
