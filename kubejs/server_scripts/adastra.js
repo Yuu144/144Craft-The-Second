@@ -4,7 +4,7 @@ ServerEvents.recipes(event => {
     event.shaped('ad_astra:nasa_workbench', ['|E|', 'ACA', '#B#'], {
         '|': 'modern_industrialization:conveyor',
         '#': '#ad_astra:steel_plates',
-        E: 'mekanism:elite_control_circuit',
+        E: 'mekanism:advanced_control_circuit',
         B: '#ad_astra:steel_blocks',
         A: 'modern_industrialization:robot_arm',
         C: 'tfmg:lithium_charge'
@@ -30,7 +30,7 @@ ServerEvents.recipes(event => {
         'EDE'
     ], {
         A: 'kubejs:teflon_powder',
-        B: 'modern_industrialization:stainless_steel_large_plate',
+        B: 'oritech:reinforced_carbon_sheet',
         C: 'ad_astra:engine_frame',
         D: 'ad_astra:fan',
         E: 'modern_industrialization:steel_large_plate'
@@ -55,7 +55,7 @@ ServerEvents.recipes(event => {
         E: 'kubejs:teflon_powder',
         B: 'ad_astra:gas_tank',
         C: 'modern_industrialization:cadmium_rod',
-        D: 'modern_industrialization:stainless_steel_large_plate',
+        D: 'oritech:reinforced_carbon_sheet',
         A: 'modern_industrialization:steel_large_plate'
     }).id('144craft2:ad_astra/minecraft/shaped/ad_astra/steel_tank')
 
