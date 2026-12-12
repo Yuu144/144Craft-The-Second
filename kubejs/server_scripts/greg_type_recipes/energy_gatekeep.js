@@ -1,7 +1,6 @@
 const industrialForegoingGeneratorOutputs = [
     'industrialforegoing:pitiful_generator',
     'industrialforegoing:biofuel_generator',
-    'industrialforegoing:bioreactor',
     'industrialforegoing:mycelial_reactor',
     'industrialforegoing:mycelial_furnace',
     'industrialforegoing:mycelial_potion',
