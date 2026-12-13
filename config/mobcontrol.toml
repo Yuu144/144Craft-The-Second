@@ -837,3 +837,4 @@ weight=3
 name="*"
 [[mob.rule]]
 type="all"
+spawn.finalize="no"
