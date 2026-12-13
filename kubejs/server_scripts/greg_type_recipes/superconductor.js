@@ -26,6 +26,12 @@ ServerEvents.recipes(event => {
                 "tag": "c:dusts/neodymium"
             }
         ],
+        "fluid_inputs": [
+            {
+                "amount": 500,
+                "fluid": "kubejs:liquid_plutonium"
+            }
+        ],
         "item_outputs": [
             {
                 "amount": 9,
@@ -63,4 +69,17 @@ ServerEvents.recipes(event => {
             }
         ]
     }).id('144craft2:greg_type_recipes/superconductor/modern_industrialization/mixer/modern_industrialization/superconductor_tiny_dust')
+
+    // liquid plutonium
+    event.custom({
+        "type": "mekanism:rotary",
+        "chemical_input": {
+            "amount": 1,
+            "chemical": "mekanism:plutonium"
+        },
+        "fluid_output": {
+            "amount": 1,
+            "id": "kubejs:liquid_plutonium"
+        }
+    }).id('144craft2:greg_type_recipes/superconductor/mekanism/rotary/kubejs/liquid_plutonium')
 })

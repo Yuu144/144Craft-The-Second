@@ -55,6 +55,9 @@ StartupEvents.registry('fluid', event => {
 
     event.create('ctl', 'thin').tint(0x000000).displayName('CTL').noBlock()
 
+    // liquid plutonium
+    event.create('liquid_plutonium', 'thin').tint(0x1F8A70).displayName('Liquid Plutonium').noBlock()
+
 })
 
 StartupEvents.registry('mob_effect', event => {
