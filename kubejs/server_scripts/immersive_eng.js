@@ -111,19 +111,19 @@ ServerEvents.recipes(event => {
                 item: 'minecraft:nether_star'
             },
             {
-                item: 'oritech:reinforced_carbon_sheet'
+                item: 'irons_spellbooks:ender_rune'
             },
             {
-                item: 'oritech:reinforced_carbon_sheet'
-            },
-            {
-                item: 'mekanism:steel_casing'
+                item: 'irons_spellbooks:ender_rune'
             },
             {
                 item: 'modern_industrialization:advanced_upgrade'
             },
             {
                 item: 'oritech:machine_core_4'
+            },
+            {
+                item: 'modern_industrialization:advanced_upgrade'
             }
         ],
         inputFluid: {
@@ -136,6 +136,46 @@ ServerEvents.recipes(event => {
         },
         processingTime: 300
     }).id('144craft2:immersive_eng/industrialforegoing/dissolution_chamber/industrialforegoing/machine_frame_advanced')
+
+    event.remove({ output: 'industrialforegoing:machine_frame_supreme' })
+    event.custom({
+        type: 'industrialforegoing:dissolution_chamber',
+        input: [
+            {
+                item: 'modern_industrialization:turbo_upgrade'
+            },
+            {
+                tag: 'industrialforegoing:machine_frame/advanced'
+            },
+            {
+                item: 'modern_industrialization:turbo_upgrade'
+            },
+            {
+                item: 'oritech:heisenberg_compensator'
+            },
+            {
+                item: 'oritech:heisenberg_compensator'
+            },
+            {
+                item: 'cataclysm:cursium_ingot'
+            },
+            {
+                item: 'alltheores:netherite_gear'
+            },
+            {
+                item: 'cataclysm:cursium_ingot'
+            }
+        ],
+        inputFluid: {
+            amount: 135,
+            fluid: 'industrialforegoing:ether_gas'
+        },
+        output: {
+            count: 1,
+            id: 'industrialforegoing:machine_frame_supreme'
+        },
+        processingTime: 300
+    }).id('144craft2:immersive_eng/industrialforegoing/dissolution_chamber/industrialforegoing/machine_frame_supreme')
 
     event.remove({ output: 'industrialforegoing:speed_addon_tier_1' })
     event.custom({
