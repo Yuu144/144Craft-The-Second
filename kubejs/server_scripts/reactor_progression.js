@@ -9,7 +9,7 @@ ServerEvents.recipes(event => {
     ], {
         C: 'bigreactors:reinforced_reactorcasing',
         T: 'modern_industrialization:titanium_large_plate',
-        Y: '#c:ingots/uranium',
+        Y: 'mekanism:elite_control_circuit',
         D: '#c:storage_blocks/diamond',
         H: 'mekanism:hdpe_sheet',
         R: 'oritech:super_ai_chip'
