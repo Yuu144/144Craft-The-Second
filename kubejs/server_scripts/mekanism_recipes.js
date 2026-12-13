@@ -179,11 +179,12 @@ ServerEvents.recipes(event => {
     }).id('144craft2:mekanism_recipes/modern_industrialization/assembler/mekanism/steel_casing')
 
     event.shaped('mekanismgenerators:fission_fuel_assembly', [
-        'LPL',
-        'GCG',
-        'LPL'
+        'LEL',
+        'GPG',
+        'LCL'
     ], {
         L: 'alltheores:lead_plate',
+        E: 'mekanism:elite_control_circuit',
         P: 'modern_industrialization:steel_large_plate',
         G: 'alltheores:steel_gear',
         C: 'modern_industrialization:steel_machine_casing_pipe'
