@@ -160,7 +160,7 @@ ServerEvents.recipes(event => {
                 item: 'cataclysm:cursium_ingot'
             },
             {
-                item: 'alltheores:netherite_gear'
+                item: 'cataclysm_spellbooks:abyssal_rune'
             },
             {
                 item: 'cataclysm:cursium_ingot'

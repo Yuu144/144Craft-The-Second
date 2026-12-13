@@ -10,7 +10,7 @@ ServerEvents.recipes(event => {
             { item: 'modern_industrialization:advanced_pump', amount: 2 },
             { item: 'modern_industrialization:advanced_upgrade', amount: 4 },
             { item: 'modern_industrialization:digital_circuit_board', amount: 1 },
-            { item: 'ad_astra:desh_plate', amount: 8 }
+            { item: 'ad_astra:ostrum_plate', amount: 4 }
         ],
         fluid_inputs: [{ fluid: 'modern_industrialization:polyvinyl_chloride', amount: 1000 }],
         item_outputs: [{ item: 'modern_industrialization:turbo_upgrade', amount: 4 }]

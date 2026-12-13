@@ -37,7 +37,7 @@ ServerEvents.recipes(event => {
     ], {
         C: 'bigreactors:reinforced_reactorcasing',
         R: 'oritech:advanced_computing_engine',
-        M: '#c:ingots/steel',
+        M: 'modern_industrialization:advanced_motor',
         X: 'tfmg:steel_mechanism',
         G: '#c:ingots/graphite'
     }).id('144craft2:bigreactors/reinforced/controlrod')
