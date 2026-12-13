@@ -235,13 +235,85 @@ event.remove({ id: 'modern_industrialization:materials/centrifuge/manganese_crus
     }).id('144craft2:modern_industrialization/assembler/electric_blast_furnace')
 
     // Electronic Circuit
-    event.remove({ id: 'modern_industrialization:electric_age/circuit/craft/electronic_circuit_asbl' })
-    event.shaped('modern_industrialization:electronic_circuit', ['cec', 'tbd', 'crc'], {
-        c: 'modern_industrialization:analog_circuit',
-        e: 'oritech:advanced_computing_engine',
-        t: 'modern_industrialization:transistor',
-        b: 'modern_industrialization:electronic_circuit_board',
-        d: 'modern_industrialization:diode',
-        r: 'mekanism:alloy_reinforced'
-    }).id('144craft2:modern_industrialization/electric_age/circuit/craft/electronic_circuit_asbl')
+    event.remove({ output: 'modern_industrialization:electronic_circuit', type: 'minecraft:crafting_shaped' })
+    event.remove({ output: 'modern_industrialization:electronic_circuit', type: 'modern_industrialization:assembler' })
+    event.custom({
+        type: 'modern_industrialization:circuit_assembler',
+        eu: 8,
+        duration: 200,
+        item_inputs: [
+            { item: 'modern_industrialization:analog_circuit', amount: 4 },
+            { item: 'oritech:advanced_computing_engine', amount: 1 },
+            { item: 'modern_industrialization:transistor', amount: 1 },
+            { item: 'modern_industrialization:electronic_circuit_board', amount: 1 },
+            { item: 'modern_industrialization:diode', amount: 1 },
+            { item: 'mekanism:alloy_reinforced', amount: 1 }
+        ],
+        item_outputs: [{ item: 'modern_industrialization:electronic_circuit', amount: 1 }]
+    }).id('144craft2:modern_industrialization/circuit_assembler/electronic_circuit')
+
+    // Digital Circuit
+    event.remove({ output: 'modern_industrialization:digital_circuit', type: 'minecraft:crafting_shaped' })
+    event.remove({ output: 'modern_industrialization:digital_circuit', type: 'modern_industrialization:assembler' })
+    event.custom({
+        type: 'modern_industrialization:circuit_assembler',
+        eu: 8,
+        duration: 200,
+        item_inputs: [
+            { item: 'modern_industrialization:electronic_circuit', amount: 4 },
+            { item: 'modern_industrialization:or_gate', amount: 1 },
+            { item: 'modern_industrialization:not_gate', amount: 2 },
+            { item: 'modern_industrialization:and_gate', amount: 1 },
+            { item: 'modern_industrialization:digital_circuit_board', amount: 1 }
+        ],
+        item_outputs: [{ item: 'modern_industrialization:digital_circuit', amount: 1 }]
+    }).id('144craft2:modern_industrialization/circuit_assembler/digital_circuit')
+
+    // Digital Circuit Board
+    event.remove({ id: 'modern_industrialization:electric_age/circuit/assembler/digital_circuit_board' })
+    event.custom({
+        type: 'modern_industrialization:circuit_assembler',
+        eu: 16,
+        duration: 500,
+        item_inputs: [
+            { item: 'modern_industrialization:aluminum_cable', amount: 6 },
+            { item: 'modern_industrialization:silicon_battery', amount: 1 },
+            { item: 'modern_industrialization:electronic_circuit_board', amount: 1 },
+            { item: 'modern_industrialization:stainless_steel_plate', amount: 4 }
+        ],
+        fluid_inputs: [{ fluid: 'modern_industrialization:polyethylene', amount: 750 }],
+        item_outputs: [{ item: 'modern_industrialization:digital_circuit_board', amount: 1 }]
+    }).id('144craft2:modern_industrialization/circuit_assembler/digital_circuit_board')
+
+    // Quantum Circuit
+    event.remove({ output: 'modern_industrialization:quantum_circuit', type: 'minecraft:crafting_shaped' })
+    event.remove({ output: 'modern_industrialization:quantum_circuit', type: 'modern_industrialization:assembler' })
+    event.custom({
+        type: 'modern_industrialization:circuit_assembler',
+        eu: 8,
+        duration: 200,
+        item_inputs: [
+            { item: 'modern_industrialization:processing_unit', amount: 4 },
+            { item: 'modern_industrialization:cooling_cell', amount: 2 },
+            { item: 'modern_industrialization:qubit', amount: 2 },
+            { item: 'modern_industrialization:quantum_circuit_board', amount: 1 }
+        ],
+        item_outputs: [{ item: 'modern_industrialization:quantum_circuit', amount: 1 }]
+    }).id('144craft2:modern_industrialization/circuit_assembler/quantum_circuit')
+
+    // Quantum Circuit Board
+    event.remove({ id: 'modern_industrialization:electric_age/circuit/assembler/quantum_circuit_board' })
+    event.custom({
+        type: 'modern_industrialization:circuit_assembler',
+        eu: 64,
+        duration: 2000,
+        item_inputs: [
+            { item: 'modern_industrialization:superconductor_cable', amount: 12 },
+            { item: 'modern_industrialization:plutonium_battery', amount: 2 },
+            { item: 'modern_industrialization:processing_unit_board', amount: 1 },
+            { tag: 'c:plates/iridium', amount: 6 }
+        ],
+        fluid_inputs: [{ fluid: 'modern_industrialization:helium_3', amount: 50 }],
+        item_outputs: [{ item: 'modern_industrialization:quantum_circuit_board', amount: 1 }]
+    }).id('144craft2:modern_industrialization/circuit_assembler/quantum_circuit_board')
 })
