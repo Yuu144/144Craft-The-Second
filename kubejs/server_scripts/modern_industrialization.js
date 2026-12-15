@@ -217,7 +217,17 @@ event.remove({ id: 'modern_industrialization:materials/centrifuge/manganese_crus
     }).id('144craft2:modern_industrialization/chemical_reactor/modern_industrialization/manganese_sulfuric_solution')
 
     // Electric Blast Furnace
-    event.replaceInput({ id: 'modern_industrialization:electric_age/machine/electric_blast_furnace_asbl' }, 'minecraft:blast_furnace', 'oritech:duratium_ingot')
+    event.remove({ id: 'modern_industrialization:electric_age/machine/electric_blast_furnace_asbl' })
+    event.shaped('modern_industrialization:electric_blast_furnace', [
+        'LCL',
+        'CHC',
+        'CFC'
+    ], {
+        L: 'cataclysm:lava_power_cell',
+        C: 'modern_industrialization:cupronickel_wire_magnetic',
+        H: 'modern_industrialization:basic_machine_hull',
+        F: 'oritech:duratium_ingot'
+    }).id('144craft2:modern_industrialization/shaped/electric_blast_furnace_asbl')
 
     // Electric Blast Furnace Assembler
     event.remove({ id: 'modern_industrialization:assembler_generated/electric_age/machine/electric_blast_furnace' })
@@ -226,7 +236,8 @@ event.remove({ id: 'modern_industrialization:materials/centrifuge/manganese_crus
         eu: 8,
         duration: 200,
         item_inputs: [
-            { item: 'modern_industrialization:cupronickel_wire_magnetic', amount: 7 },
+            { item: 'modern_industrialization:cupronickel_wire_magnetic', amount: 5 },
+            { item: 'cataclysm:lava_power_cell', amount: 2 },
             { item: 'modern_industrialization:basic_machine_hull', amount: 1 },
             { item: 'oritech:duratium_ingot', amount: 1 }
         ],
