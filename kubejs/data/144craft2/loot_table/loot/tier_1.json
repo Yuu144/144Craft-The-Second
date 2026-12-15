@@ -146,7 +146,7 @@
         {
           "type": "minecraft:item",
           "name": "alltheores:brass_ingot",
-          "weight": 6,
+          "weight": 3,
           "functions": [
             {
               "function": "minecraft:set_count",

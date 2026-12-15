@@ -41,7 +41,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:diamond",
-          "weight": 5
+          "weight": 12
         },
         {
           "type": "minecraft:item",
@@ -146,7 +146,7 @@
         {
           "type": "minecraft:item",
           "name": "alltheores:brass_ingot",
-          "weight": 8,
+          "weight": 4,
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -200,7 +200,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "modern_industrialization:silicon_ingot",
+          "name": "ae2:silicon",
           "weight": 8,
           "functions": [
             {
@@ -512,7 +512,7 @@
       "conditions": [
         {
           "condition": "minecraft:random_chance",
-          "chance": 0.1
+          "chance": 0.16
         }
       ],
       "entries": [
@@ -598,7 +598,7 @@
       "conditions": [
         {
           "condition": "minecraft:random_chance",
-          "chance": 0.1
+          "chance": 0.16
         }
       ],
       "entries": [
@@ -684,7 +684,7 @@
       "conditions": [
         {
           "condition": "minecraft:random_chance",
-          "chance": 0.12
+          "chance": 0.2
         }
       ],
       "entries": [
@@ -715,7 +715,7 @@
       "conditions": [
         {
           "condition": "minecraft:random_chance",
-          "chance": 0.12
+          "chance": 0.2
         }
       ],
       "entries": [
@@ -742,60 +742,6 @@
       ]
     },
     {
-      "rolls": {
-        "type": "minecraft:uniform",
-        "min": 1,
-        "max": 2
-      },
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "alltheores:bronze_plate",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 2,
-                "max": 6
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "alltheores:brass_plate",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 2,
-                "max": 6
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "alltheores:invar_plate",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 2,
-                "max": 6
-              }
-            }
-          ]
-        }
-      ]
-    },
-    {
       "rolls": 1,
       "conditions": [
         {
@@ -812,6 +758,37 @@
         {
           "type": "minecraft:item",
           "name": "sophisticatedbackpacks:gold_backpack",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.03
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_helmet",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_chestplate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_leggings",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_boots",
           "weight": 1
         }
       ]
