@@ -4999,7 +4999,7 @@
             ],
             "continentalness": [
               -0.19,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -5059,7 +5059,7 @@
             ],
             "continentalness": [
               -0.19,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -5089,7 +5089,7 @@
             ],
             "continentalness": [
               -0.19,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -5119,7 +5119,7 @@
             ],
             "continentalness": [
               -0.19,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -5149,7 +5149,7 @@
             ],
             "continentalness": [
               -0.19,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -5209,7 +5209,7 @@
             ],
             "continentalness": [
               -0.19,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -5239,7 +5239,7 @@
             ],
             "continentalness": [
               -0.19,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -5299,7 +5299,7 @@
             ],
             "continentalness": [
               -0.19,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -5449,7 +5449,7 @@
             ],
             "continentalness": [
               -0.19,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -9679,7 +9679,7 @@
             ],
             "continentalness": [
               -0.11,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -9799,7 +9799,7 @@
             ],
             "continentalness": [
               -0.11,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -45739,7 +45739,7 @@
             ],
             "continentalness": [
               0.03,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -45799,7 +45799,7 @@
             ],
             "continentalness": [
               0.03,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -45829,7 +45829,7 @@
             ],
             "continentalness": [
               0.03,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -45859,7 +45859,7 @@
             ],
             "continentalness": [
               0.03,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -45889,7 +45889,7 @@
             ],
             "continentalness": [
               0.03,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -45979,7 +45979,7 @@
             ],
             "continentalness": [
               0.03,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -46009,7 +46009,7 @@
             ],
             "continentalness": [
               0.03,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -46069,7 +46069,7 @@
             ],
             "continentalness": [
               0.03,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -46099,7 +46099,7 @@
             ],
             "continentalness": [
               0.03,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -46219,7 +46219,7 @@
             ],
             "continentalness": [
               0.03,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -46249,7 +46249,7 @@
             ],
             "continentalness": [
               0.03,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -46399,7 +46399,7 @@
             ],
             "continentalness": [
               0.03,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -50137,36 +50137,6 @@
           }
         },
         {
-          "biome": "wythers:old_growth_taiga_swamp",
-          "parameters": {
-            "temperature": [
-              -0.3,
-              -0.15
-            ],
-            "humidity": [
-              0.3,
-              1
-            ],
-            "continentalness": [
-              0.3,
-              1
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              -0.4,
-              -0.05
-            ],
-            "depth": [
-              -0.2,
-              0
-            ],
-            "offset": 0
-          }
-        },
-        {
           "biome": "wythers:fen",
           "parameters": {
             "temperature": [
@@ -50176,126 +50146,6 @@
             "humidity": [
               -0.1,
               0.1
-            ],
-            "continentalness": [
-              0.3,
-              1
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              -0.4,
-              -0.05
-            ],
-            "depth": [
-              -0.2,
-              0
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:birch_swamp",
-          "parameters": {
-            "temperature": [
-              -0.15,
-              0.2
-            ],
-            "humidity": [
-              0.1,
-              0.3
-            ],
-            "continentalness": [
-              0.3,
-              1
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              -0.4,
-              -0.05
-            ],
-            "depth": [
-              -0.2,
-              0
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:ancient_oak_swamp",
-          "parameters": {
-            "temperature": [
-              -0.15,
-              0.1
-            ],
-            "humidity": [
-              0.3,
-              0.55
-            ],
-            "continentalness": [
-              0.3,
-              1
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              -0.4,
-              -0.05
-            ],
-            "depth": [
-              -0.2,
-              0
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:phantasmal_swamp",
-          "parameters": {
-            "temperature": [
-              -0.15,
-              -0.06
-            ],
-            "humidity": [
-              0.55,
-              1
-            ],
-            "continentalness": [
-              0.3,
-              1
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              -0.4,
-              -0.05
-            ],
-            "depth": [
-              -0.2,
-              0
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "minecraft:swamp",
-          "parameters": {
-            "temperature": [
-              -0.13,
-              0.15
-            ],
-            "humidity": [
-              -1,
-              -0.35
             ],
             "continentalness": [
               0.3,
@@ -50347,66 +50197,6 @@
           }
         },
         {
-          "biome": "minecraft:swamp",
-          "parameters": {
-            "temperature": [
-              -0.06,
-              0.1
-            ],
-            "humidity": [
-              -0.1,
-              0.1
-            ],
-            "continentalness": [
-              0.3,
-              1
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              -0.4,
-              -0.05
-            ],
-            "depth": [
-              -0.2,
-              0
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:ancient_oak_swamp",
-          "parameters": {
-            "temperature": [
-              -0.06,
-              0.1
-            ],
-            "humidity": [
-              0.55,
-              1
-            ],
-            "continentalness": [
-              0.3,
-              1
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              -0.4,
-              -0.05
-            ],
-            "depth": [
-              -0.2,
-              0
-            ],
-            "offset": 0
-          }
-        },
-        {
           "biome": "wythers:bayou",
           "parameters": {
             "temperature": [
@@ -50416,36 +50206,6 @@
             "humidity": [
               -0.35,
               0.1
-            ],
-            "continentalness": [
-              0.3,
-              1
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              -0.4,
-              -0.05
-            ],
-            "depth": [
-              -0.2,
-              0
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:ancient_mossy_swamp",
-          "parameters": {
-            "temperature": [
-              0.1,
-              0.2
-            ],
-            "humidity": [
-              0.3,
-              1
             ],
             "continentalness": [
               0.3,
@@ -50536,66 +50296,6 @@
             "humidity": [
               -1,
               -0.1
-            ],
-            "continentalness": [
-              0.3,
-              1
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              -0.4,
-              -0.05
-            ],
-            "depth": [
-              -0.2,
-              0
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:dripleaf_swamp",
-          "parameters": {
-            "temperature": [
-              0.2,
-              0.51
-            ],
-            "humidity": [
-              -0.1,
-              0.1
-            ],
-            "continentalness": [
-              0.3,
-              1
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              -0.4,
-              -0.05
-            ],
-            "depth": [
-              -0.2,
-              0
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:bamboo_jungle_swamp",
-          "parameters": {
-            "temperature": [
-              0.2,
-              0.275
-            ],
-            "humidity": [
-              0.1,
-              1
             ],
             "continentalness": [
               0.3,
@@ -50716,36 +50416,6 @@
             "humidity": [
               -0.075,
               0.075
-            ],
-            "continentalness": [
-              0.3,
-              1
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              -0.4,
-              -0.05
-            ],
-            "depth": [
-              -0.2,
-              0
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:dripleaf_swamp",
-          "parameters": {
-            "temperature": [
-              0.51,
-              0.55
-            ],
-            "humidity": [
-              0.075,
-              0.1
             ],
             "continentalness": [
               0.3,
@@ -57349,7 +57019,7 @@
             ],
             "continentalness": [
               0.03,
-              1
+              0.3
             ],
             "erosion": [
               0.55,
@@ -57409,7 +57079,7 @@
             ],
             "continentalness": [
               0.03,
-              1
+              0.3
             ],
             "erosion": [
               0.55,
@@ -57439,7 +57109,7 @@
             ],
             "continentalness": [
               0.03,
-              1
+              0.3
             ],
             "erosion": [
               0.55,
@@ -57469,7 +57139,7 @@
             ],
             "continentalness": [
               0.03,
-              1
+              0.3
             ],
             "erosion": [
               0.55,
@@ -57499,7 +57169,7 @@
             ],
             "continentalness": [
               0.03,
-              1
+              0.3
             ],
             "erosion": [
               0.55,
@@ -57559,7 +57229,7 @@
             ],
             "continentalness": [
               0.03,
-              1
+              0.3
             ],
             "erosion": [
               0.55,
@@ -57589,7 +57259,7 @@
             ],
             "continentalness": [
               0.03,
-              1
+              0.3
             ],
             "erosion": [
               0.55,
@@ -57649,7 +57319,7 @@
             ],
             "continentalness": [
               0.03,
-              1
+              0.3
             ],
             "erosion": [
               0.55,
@@ -57769,7 +57439,7 @@
             ],
             "continentalness": [
               0.03,
-              1
+              0.3
             ],
             "erosion": [
               0.55,
@@ -57799,7 +57469,7 @@
             ],
             "continentalness": [
               0.03,
-              1
+              0.3
             ],
             "erosion": [
               0.55,
@@ -57949,7 +57619,7 @@
             ],
             "continentalness": [
               0.03,
-              1
+              0.3
             ],
             "erosion": [
               0.55,
@@ -60739,7 +60409,7 @@
             ],
             "continentalness": [
               -0.19,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -60799,7 +60469,7 @@
             ],
             "continentalness": [
               -0.19,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -60829,7 +60499,7 @@
             ],
             "continentalness": [
               -0.19,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -60859,7 +60529,7 @@
             ],
             "continentalness": [
               -0.19,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -60889,7 +60559,7 @@
             ],
             "continentalness": [
               -0.19,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -60919,7 +60589,7 @@
             ],
             "continentalness": [
               -0.19,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -60949,7 +60619,7 @@
             ],
             "continentalness": [
               -0.19,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -61039,7 +60709,7 @@
             ],
             "continentalness": [
               -0.19,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -61069,7 +60739,7 @@
             ],
             "continentalness": [
               -0.19,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -61189,7 +60859,7 @@
             ],
             "continentalness": [
               -0.19,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -61249,7 +60919,7 @@
             ],
             "continentalness": [
               -0.19,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -61279,7 +60949,7 @@
             ],
             "continentalness": [
               -0.19,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -62539,7 +62209,7 @@
             ],
             "continentalness": [
               -0.11,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -76189,7 +75859,7 @@
             ],
             "continentalness": [
               0.03,
-              1
+              0.3
             ],
             "erosion": [
               0.55,
@@ -76249,7 +75919,7 @@
             ],
             "continentalness": [
               0.03,
-              1
+              0.3
             ],
             "erosion": [
               0.55,
@@ -76279,7 +75949,7 @@
             ],
             "continentalness": [
               0.03,
-              1
+              0.3
             ],
             "erosion": [
               0.55,
@@ -76309,7 +75979,7 @@
             ],
             "continentalness": [
               0.03,
-              1
+              0.3
             ],
             "erosion": [
               0.55,
@@ -76339,7 +76009,7 @@
             ],
             "continentalness": [
               0.03,
-              1
+              0.3
             ],
             "erosion": [
               0.55,
@@ -76369,7 +76039,7 @@
             ],
             "continentalness": [
               0.03,
-              1
+              0.3
             ],
             "erosion": [
               0.55,
@@ -76399,7 +76069,7 @@
             ],
             "continentalness": [
               0.03,
-              1
+              0.3
             ],
             "erosion": [
               0.55,
@@ -76489,7 +76159,7 @@
             ],
             "continentalness": [
               0.03,
-              1
+              0.3
             ],
             "erosion": [
               0.55,
@@ -76519,7 +76189,7 @@
             ],
             "continentalness": [
               0.03,
-              1
+              0.3
             ],
             "erosion": [
               0.55,
@@ -76609,7 +76279,7 @@
             ],
             "continentalness": [
               0.03,
-              1
+              0.3
             ],
             "erosion": [
               0.55,
@@ -76639,7 +76309,7 @@
             ],
             "continentalness": [
               0.03,
-              1
+              0.3
             ],
             "erosion": [
               0.55,
@@ -76669,7 +76339,7 @@
             ],
             "continentalness": [
               0.03,
-              1
+              0.3
             ],
             "erosion": [
               0.55,
@@ -76699,7 +76369,7 @@
             ],
             "continentalness": [
               0.03,
-              1
+              0.3
             ],
             "erosion": [
               0.55,
@@ -91057,36 +90727,6 @@
           }
         },
         {
-          "biome": "wythers:old_growth_taiga_swamp",
-          "parameters": {
-            "temperature": [
-              -0.3,
-              -0.15
-            ],
-            "humidity": [
-              0.3,
-              1
-            ],
-            "continentalness": [
-              0.3,
-              1
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              0.26666668,
-              0.4
-            ],
-            "depth": [
-              -0.2,
-              0
-            ],
-            "offset": 0
-          }
-        },
-        {
           "biome": "wythers:fen",
           "parameters": {
             "temperature": [
@@ -91096,186 +90736,6 @@
             "humidity": [
               -0.1,
               0.1
-            ],
-            "continentalness": [
-              0.3,
-              1
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              0.26666668,
-              0.4
-            ],
-            "depth": [
-              -0.2,
-              0
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:birch_swamp",
-          "parameters": {
-            "temperature": [
-              -0.15,
-              0.1
-            ],
-            "humidity": [
-              0.1,
-              0.3
-            ],
-            "continentalness": [
-              0.3,
-              1
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              0.26666668,
-              0.4
-            ],
-            "depth": [
-              -0.2,
-              0
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:ancient_oak_swamp",
-          "parameters": {
-            "temperature": [
-              -0.15,
-              0.1
-            ],
-            "humidity": [
-              0.3,
-              0.55
-            ],
-            "continentalness": [
-              0.3,
-              1
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              0.26666668,
-              0.4
-            ],
-            "depth": [
-              -0.2,
-              0
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:phantasmal_swamp",
-          "parameters": {
-            "temperature": [
-              -0.15,
-              -0.06
-            ],
-            "humidity": [
-              0.55,
-              1
-            ],
-            "continentalness": [
-              0.3,
-              1
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              0.26666668,
-              0.4
-            ],
-            "depth": [
-              -0.2,
-              0
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:autumnal_swamp",
-          "parameters": {
-            "temperature": [
-              -0.13,
-              -0.06
-            ],
-            "humidity": [
-              -0.1,
-              0.1
-            ],
-            "continentalness": [
-              0.3,
-              1
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              0.26666668,
-              0.4
-            ],
-            "depth": [
-              -0.2,
-              0
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "minecraft:swamp",
-          "parameters": {
-            "temperature": [
-              -0.06,
-              0.1
-            ],
-            "humidity": [
-              -0.1,
-              0.1
-            ],
-            "continentalness": [
-              0.3,
-              1
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              0.26666668,
-              0.4
-            ],
-            "depth": [
-              -0.2,
-              0
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:ancient_oak_swamp",
-          "parameters": {
-            "temperature": [
-              -0.06,
-              0.1
-            ],
-            "humidity": [
-              0.55,
-              1
             ],
             "continentalness": [
               0.3,
@@ -91357,66 +90817,6 @@
           }
         },
         {
-          "biome": "wythers:waterlily_swamp",
-          "parameters": {
-            "temperature": [
-              0.1,
-              0.2
-            ],
-            "humidity": [
-              0.1,
-              0.3
-            ],
-            "continentalness": [
-              0.3,
-              1
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              0.26666668,
-              0.4
-            ],
-            "depth": [
-              -0.2,
-              0
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:ancient_mossy_swamp",
-          "parameters": {
-            "temperature": [
-              0.1,
-              0.2
-            ],
-            "humidity": [
-              0.3,
-              1
-            ],
-            "continentalness": [
-              0.3,
-              1
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              0.26666668,
-              0.4
-            ],
-            "depth": [
-              -0.2,
-              0
-            ],
-            "offset": 0
-          }
-        },
-        {
           "biome": "wythers:flowering_pantanal",
           "parameters": {
             "temperature": [
@@ -91456,126 +90856,6 @@
             "humidity": [
               -1,
               -0.1
-            ],
-            "continentalness": [
-              0.3,
-              1
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              0.26666668,
-              0.4
-            ],
-            "depth": [
-              -0.2,
-              0
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "minecraft:mangrove_swamp",
-          "parameters": {
-            "temperature": [
-              0.2,
-              0.51
-            ],
-            "humidity": [
-              -0.1,
-              0.075
-            ],
-            "continentalness": [
-              0.3,
-              1
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              0.26666668,
-              0.4
-            ],
-            "depth": [
-              -0.2,
-              0
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:dripleaf_swamp",
-          "parameters": {
-            "temperature": [
-              0.2,
-              0.55
-            ],
-            "humidity": [
-              0.075,
-              0.1
-            ],
-            "continentalness": [
-              0.3,
-              1
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              0.26666668,
-              0.4
-            ],
-            "depth": [
-              -0.2,
-              0
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:bamboo_swamp",
-          "parameters": {
-            "temperature": [
-              0.2,
-              0.275
-            ],
-            "humidity": [
-              0.1,
-              0.3
-            ],
-            "continentalness": [
-              0.3,
-              1
-            ],
-            "erosion": [
-              0.55,
-              1
-            ],
-            "weirdness": [
-              0.26666668,
-              0.4
-            ],
-            "depth": [
-              -0.2,
-              0
-            ],
-            "offset": 0
-          }
-        },
-        {
-          "biome": "wythers:bamboo_jungle_swamp",
-          "parameters": {
-            "temperature": [
-              0.2,
-              0.275
-            ],
-            "humidity": [
-              0.3,
-              1
             ],
             "continentalness": [
               0.3,
@@ -114829,7 +114109,7 @@
             ],
             "continentalness": [
               -0.19,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -114889,7 +114169,7 @@
             ],
             "continentalness": [
               -0.19,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -114919,7 +114199,7 @@
             ],
             "continentalness": [
               -0.19,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -114949,7 +114229,7 @@
             ],
             "continentalness": [
               -0.19,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -114979,7 +114259,7 @@
             ],
             "continentalness": [
               -0.19,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -115009,7 +114289,7 @@
             ],
             "continentalness": [
               -0.19,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -115039,7 +114319,7 @@
             ],
             "continentalness": [
               -0.19,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -115129,7 +114409,7 @@
             ],
             "continentalness": [
               -0.19,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -115159,7 +114439,7 @@
             ],
             "continentalness": [
               -0.19,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -115279,7 +114559,7 @@
             ],
             "continentalness": [
               -0.19,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -115339,7 +114619,7 @@
             ],
             "continentalness": [
               -0.19,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -115369,7 +114649,7 @@
             ],
             "continentalness": [
               -0.19,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
@@ -117079,7 +116359,7 @@
             ],
             "continentalness": [
               -0.11,
-              1
+              0.3
             ],
             "erosion": [
               0.5700000000000001,
