@@ -1,6 +1,13 @@
 {
   "replace": false,
   "entries": [
-    "144craft2:dragon_roost"
+    "144craft2:dragon_roost",
+    "144craft2:village_smiths",
+    "144craft2:library_books",
+    "144craft2:dungeon_poop1",
+    "144craft2:dungeon_poop2",
+    "144craft2:simple_dungeon",
+    "144craft2:abandoned_mineshaft",
+    "144craft2:stronghold_corridor"
   ]
 }

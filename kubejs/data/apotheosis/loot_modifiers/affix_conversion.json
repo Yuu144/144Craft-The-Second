@@ -5,6 +5,28 @@
     {
       "chance": 0.3,
       "pattern": {
+        "domain": "epic",
+        "path_regex": "chests/treasure"
+      },
+      "rarities": [
+        "apotheosis:uncommon",
+        "apotheosis:rare"
+      ]
+    },
+    {
+      "chance": 0.3,
+      "pattern": {
+        "domain": "minecraft",
+        "path_regex": "chests/village/village_(desert|plains|savanna|snowy|taiga)_house"
+      },
+      "rarities": [
+        "apotheosis:common",
+        "apotheosis:uncommon"
+      ]
+    },
+    {
+      "chance": 0.3,
+      "pattern": {
         "domain": "144craft2",
         "path_regex": "loot/tier_1"
       },
