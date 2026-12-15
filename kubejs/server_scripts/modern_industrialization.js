@@ -245,6 +245,24 @@ event.remove({ id: 'modern_industrialization:materials/centrifuge/manganese_crus
         item_outputs: [{ item: 'modern_industrialization:electric_blast_furnace', amount: 1 }]
     }).id('144craft2:modern_industrialization/assembler/electric_blast_furnace')
 
+    // Analog Circuit
+    event.remove({ id: 'modern_industrialization:electric_age/circuit/craft/lv_circuit_asbl' })
+    event.remove({ id: 'modern_industrialization:assembler_generated/electric_age/circuit/craft/lv_circuit' })
+    event.custom({
+        type: 'modern_industrialization:assembler',
+        eu: 8,
+        duration: 200,
+        item_inputs: [
+            { item: 'modern_industrialization:inductor', amount: 1 },
+            { item: 'modern_industrialization:copper_wire', amount: 2 },
+            { item: 'cataclysm:black_steel_ingot', amount: 1 },
+            { item: 'modern_industrialization:resistor', amount: 2 },
+            { item: 'modern_industrialization:capacitor', amount: 2 },
+            { item: 'modern_industrialization:analog_circuit_board', amount: 1 }
+        ],
+        item_outputs: [{ item: 'modern_industrialization:analog_circuit', amount: 1 }]
+    }).id('144craft2:modern_industrialization/assembler/analog_circuit')
+
     // Electronic Circuit
     event.remove({ output: 'modern_industrialization:electronic_circuit', type: 'minecraft:crafting_shaped' })
     event.remove({ output: 'modern_industrialization:electronic_circuit', type: 'modern_industrialization:assembler' })

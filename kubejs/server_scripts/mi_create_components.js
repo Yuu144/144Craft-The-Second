@@ -55,4 +55,15 @@ ServerEvents.recipes(event => {
             item('modern_industrialization:electrum_cable'), item('modern_industrialization:electrum_cable'),
             item('modern_industrialization:redstone_battery')
         ], 2, true)
+
+    // Analog Circuit
+    add('electric_age/circuit/craft/lv_circuit_asbl', 'analog_circuit',
+        item('modern_industrialization:analog_circuit_board'),
+        'modern_industrialization:analog_circuit_board', [
+            item('modern_industrialization:inductor'),
+            item('modern_industrialization:resistor'), item('modern_industrialization:resistor'),
+            item('modern_industrialization:capacitor'), item('modern_industrialization:capacitor'),
+            item('modern_industrialization:copper_wire'), item('modern_industrialization:copper_wire'),
+            item('cataclysm:black_steel_ingot')
+        ], 1, false)
 })
