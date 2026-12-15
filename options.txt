@@ -16,7 +16,7 @@ fullscreen:false
 gamma:1.0
 graphicsMode:1
 guiScale:3
-maxFps:120
+maxFps:80
 mipmapLevels:4
 narrator:0
 particles:0
@@ -48,7 +48,7 @@ mouseSensitivity:0.2975352112676056
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["vanilla","fabric","mod_resources","mod/create_train_physics:resourcepacks/cee_sound_overrides","moonlight:merged_pack","file/LowOnFire 1.21.3.zip","file/RPG_Series_Icons-1.4.0+1.21.1.zip","file/[1.6] Enhanced Boss Bars.zip","C:\\Users\\Yuu14\\curseforge\\minecraft\\Instances\\144Craft-The-Second\\config\\hordes","file/Unique Dark - Mekanism 1.20.2-1.21 v2.1.zip","file/JollyTooltips-2.0.0.zip","file/AE2Blackout-V1.2.9.zip","file/slightly-improved-font-1.1.6.zip","file/Unique-Dark-Lite-1.20.2-26.x.zip","loconautics_color_variants_assets","file/ER2BR.zip","file/SimplySwordsWhimscape_v1.1.zip","file/Simply Swords Reforged v2.1.zip","file/Better-Leaves-9.6.zip"]
+resourcePacks:["vanilla","fabric","mod_resources","mod/create_train_physics:resourcepacks/cee_sound_overrides","moonlight:merged_pack","file/LowOnFire 1.21.3.zip","file/RPG_Series_Icons-1.4.0+1.21.1.zip","file/[1.6] Enhanced Boss Bars.zip","C:\\Users\\Yuu14\\curseforge\\minecraft\\Instances\\144Craft-The-Second\\config\\hordes","file/Unique Dark - Mekanism 1.20.2-1.21 v2.1.zip","file/JollyTooltips-2.0.0.zip","file/AE2Blackout-V1.2.9.zip","file/slightly-improved-font-1.1.6.zip","file/Unique-Dark-Lite-1.20.2-26.x.zip","loconautics_color_variants_assets","file/ER2BR.zip","file/SimplySwordsWhimscape_v1.1.zip","file/Simply Swords Reforged v2.1.zip","file/Better-Leaves-9.6.zip","file/AllTheOres-Colorized-1.21.1.zip"]
 incompatibleResourcePacks:["C:\\Users\\Yuu14\\curseforge\\minecraft\\Instances\\144Craft-The-Second\\config\\hordes","file/JollyTooltips-2.0.0.zip","file/Simply Swords Reforged v2.1.zip"]
 lastServer:
 lang:en_us
@@ -101,7 +101,7 @@ key_key.inventory:key.keyboard.e
 key_key.chat:key.keyboard.t
 key_key.playerlist:key.keyboard.tab
 key_key.pickItem:key.mouse.middle
-key_key.command:key.keyboard.slash
+key_key.command:key.keyboard.unknown
 key_key.socialInteractions:key.keyboard.p
 key_key.screenshot:key.keyboard.f2
 key_key.togglePerspective:key.keyboard.f5
@@ -123,7 +123,7 @@ key_key.hotbar.8:key.keyboard.8
 key_key.hotbar.9:key.keyboard.9
 key_simplemagnets.keys.toggle:key.keyboard.h
 key_key.modernfix.config:key.keyboard.unknown
-key_iris.keybind.reload:key.keyboard.r
+key_iris.keybind.reload:key.keyboard.slash
 key_iris.keybind.toggleShaders:key.keyboard.k
 key_iris.keybind.shaderPackSelection:key.keyboard.o
 key_iris.keybind.wireframe:key.keyboard.unknown
@@ -179,11 +179,11 @@ key_placebo.toggleWings:key.keyboard.keypad.8
 key_key.sophisticatedbackpacks.open_backpack:key.keyboard.b
 key_key.sophisticatedbackpacks.inventory_interaction:key.keyboard.unknown
 key_key.sophisticatedbackpacks.tool_swap:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_1:key.keyboard.z:ALT
 key_key.sophisticatedbackpacks.toggle_upgrade_2:key.keyboard.x:ALT
 key_key.sophisticatedbackpacks.toggle_upgrade_3:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_4:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_5:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_1:key.keyboard.z:ALT
 key_key.tempad.shortcut:key.keyboard.unknown
 key_key.tempad.macro:key.keyboard.unknown
 key_key.tempad.new_location:key.keyboard.unknown
@@ -193,6 +193,7 @@ key_key.cataclysm.ability:key.keyboard.v
 key_key.cataclysm.helmet_ability:key.keyboard.unknown
 key_key.cataclysm.chestplate_ability:key.keyboard.y
 key_key.cataclysm.boots_ability:key.keyboard.v
+key_key.skarrier_mobs.semi_living_boots_dash_keybind:key.keyboard.w
 key_key.hypertube.tube_escape:key.keyboard.left.shift
 key_key.moreoverlays.lightoverlay.desc:key.keyboard.f7
 key_key.moreoverlays.chunkbounds.desc:key.keyboard.f9
@@ -309,8 +310,8 @@ key_keybinds.bettercombat.toggle_mine_with_weapons:key.keyboard.unknown
 key_lzm_bettercombat.key.ultimate_skill:key.keyboard.unknown
 key_keybinds.combat_roll.roll:key.mouse.5
 key_ec_ad.mount_primary_attack:key.mouse.left
-key_ec_ad.mount_special_attack:key.mouse.right
 key_ec_ad.armor:key.keyboard.i
+key_ec_ad.mount_special_attack:key.mouse.right
 key_key.integrateddynamics.logic_programmer_focus_search:key.keyboard.f:ALT
 key_key.integrateddynamics.logic_programmer_open_rename:key.keyboard.r:ALT
 key_gnetum.config.keyMapping:key.keyboard.end
@@ -321,6 +322,9 @@ key_key.constructionstick.toggle_random:key.keyboard.unknown
 key_key.constructionstick.open_gui:key.keyboard.unknown
 key_key.constructionstick.undo:key.keyboard.unknown
 key_key.constructionstick.show_previous:key.keyboard.unknown
+key_key.irons_artifice.open_modifier_menu:key.keyboard.g
+key_key.irons_artifice.reload:key.keyboard.r
+key_key.ads_irons.aim_down_sights:key.mouse.right
 key_key.dankstorage.construction:key.keyboard.i
 key_key.dankstorage.lock_slot:key.keyboard.left.control
 key_key.dankstorage.pickup_mode:key.keyboard.o
@@ -329,9 +333,9 @@ key_simulated.keyinfo.scroll_up:key.keyboard.unknown
 key_simulated.keyinfo.scroll_down:key.keyboard.unknown
 key_railways.keyinfo.bogey_menu:key.keyboard.left.alt
 key_railways.keyinfo.cycle_menu:key.keyboard.left.alt
+key_key.twilightforest.zoom:key.keyboard.z
 key_key.twilightforest.red_thread_vision:key.keyboard.unknown
 key_key.twilightforest.item_display_map_cycle:key.keyboard.unknown
-key_key.twilightforest.zoom:key.keyboard.z
 key_key.twilightforest.swap_hotbar:key.keyboard.v
 key_key.ok_zoomer.zoom:key.keyboard.c
 key_key.ok_zoomer.decrease_zoom:key.keyboard.unknown
@@ -407,10 +411,10 @@ key_key.extendedae.set_amount:key.mouse.middle
 key_key.modern_industrialization.toggle_flight:key.keyboard.v
 key_key.modern_industrialization.toggle_3x3:key.keyboard.y
 key_key.yet_another_industrialization.toggle_industrialists_goggles:key.keyboard.keypad.3
-key_key.extended_industrialization.toggle_leggings_ability:key.keyboard.unknown
 key_key.extended_industrialization.toggle_boots_ability:key.keyboard.unknown
-key_key.extended_industrialization.toggle_main_hand_ability:key.keyboard.unknown
 key_key.extended_industrialization.toggle_helmet_ability:key.keyboard.unknown
+key_key.extended_industrialization.toggle_leggings_ability:key.keyboard.unknown
+key_key.extended_industrialization.toggle_main_hand_ability:key.keyboard.unknown
 key_key.extended_industrialization.toggle_chestplate_ability:key.keyboard.unknown
 key_key.industrialization_overdrive.terminal_mode_switch:key.keyboard.v
 key_quark.keybind.autorun:key.keyboard.unknown
