@@ -24,7 +24,8 @@
     "minecraft.*",
     "ae2:meteorite",
     "dungeons_arise:wishing_well",
-    "wythers:baobab_savanna"
+    "wythers:baobab_savanna",
+    "ec_ad:big_crater"
   ],
   "Foundation blacklist": [],
   "Force list": [
