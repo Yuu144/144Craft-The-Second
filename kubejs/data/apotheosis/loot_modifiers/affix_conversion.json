@@ -5,6 +5,59 @@
     {
       "chance": 0.3,
       "pattern": {
+        "domain": "dungeoncrawl",
+        "path_regex": "chests/stage_1"
+      },
+      "rarities": [
+        "apotheosis:common"
+      ]
+    },
+    {
+      "chance": 0.3,
+      "pattern": {
+        "domain": "dungeoncrawl",
+        "path_regex": "chests/stage_2"
+      },
+      "rarities": [
+        "apotheosis:common"
+      ]
+    },
+    {
+      "chance": 0.3,
+      "pattern": {
+        "domain": "dungeoncrawl",
+        "path_regex": "chests/stage_3"
+      },
+      "rarities": [
+        "apotheosis:common",
+        "apotheosis:uncommon"
+      ]
+    },
+    {
+      "chance": 0.3,
+      "pattern": {
+        "domain": "dungeoncrawl",
+        "path_regex": "chests/stage_4"
+      },
+      "rarities": [
+        "apotheosis:uncommon",
+        "apotheosis:rare"
+      ]
+    },
+    {
+      "chance": 0.3,
+      "pattern": {
+        "domain": "dungeoncrawl",
+        "path_regex": "chests/stage_5"
+      },
+      "rarities": [
+        "apotheosis:rare",
+        "apotheosis:epic"
+      ]
+    },
+    {
+      "chance": 0.3,
+      "pattern": {
         "domain": "minecraft",
         "path_regex": "chests/ancient_city"
       },
