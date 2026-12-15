@@ -98,7 +98,7 @@
     "temperature": {
       "min": 0,
       "max": 0.98,
-      "bias": -0.155,
+      "bias": -0.185,
       "seedOffset": 0,
       "scale": 6,
       "falloff": 2
@@ -123,7 +123,7 @@
       "macroNoiseSize": 4,
       "biomeWarpScale": 300,
       "biomeWarpStrength": 160,
-      "biomeSize": 600,
+      "biomeSize": 500,
       "undergroundBiomeSize": 586
     }
   },
@@ -181,7 +181,7 @@
       "fancyMountains": true,
       "legacyMountainScaling": false,
       "terrainSeedOffset": 0,
-      "terrainRegionSize": 2600,
+      "terrainRegionSize": 2500,
       "globalVerticalScale": 1.0
     },
     "steppe": {
