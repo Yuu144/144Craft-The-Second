@@ -1,0 +1,79 @@
+{
+  "type": "apotheosis:affix_conversion",
+  "conditions": [],
+  "entries": [
+    {
+      "chance": 0.3,
+      "pattern": {
+        "domain": "144craft2",
+        "path_regex": "loot/tier_1"
+      },
+      "rarities": [
+        "apotheosis:common"
+      ]
+    },
+    {
+      "chance": 0.3,
+      "pattern": {
+        "domain": "144craft2",
+        "path_regex": "loot/tier_2"
+      },
+      "rarities": [
+        "apotheosis:common",
+        "apotheosis:uncommon"
+      ]
+    },
+    {
+      "chance": 0.3,
+      "pattern": {
+        "domain": "144craft2",
+        "path_regex": "loot/tier_3"
+      },
+      "rarities": [
+        "apotheosis:uncommon",
+        "apotheosis:rare"
+      ]
+    },
+    {
+      "chance": 0.3,
+      "pattern": {
+        "domain": "144craft2",
+        "path_regex": "loot/tier_4"
+      },
+      "rarities": [
+        "apotheosis:rare",
+        "apotheosis:epic"
+      ]
+    },
+    {
+      "chance": 0.3,
+      "pattern": {
+        "domain": "144craft2",
+        "path_regex": "loot/tier_5"
+      },
+      "rarities": [
+        "apotheosis:epic",
+        "apotheosis:mythic"
+      ]
+    },
+    {
+      "chance": 0.0,
+      "pattern": {
+        "domain": "144craft2",
+        "path_regex": ".*"
+      }
+    },
+    {
+      "chance": 0.0,
+      "pattern": {
+        "path_regex": ".*blocks.*"
+      }
+    },
+    {
+      "chance": 0.35,
+      "pattern": {
+        "path_regex": ".*"
+      }
+    }
+  ]
+}
