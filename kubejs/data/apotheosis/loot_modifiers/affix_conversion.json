@@ -6,6 +6,17 @@
       "chance": 0.3,
       "pattern": {
         "domain": "dungeoncrawl",
+        "path_regex": "chests/treasure"
+      },
+      "rarities": [
+        "apotheosis:epic",
+        "apotheosis:mythic"
+      ]
+    },
+    {
+      "chance": 0.3,
+      "pattern": {
+        "domain": "dungeoncrawl",
         "path_regex": "chests/stage_1"
       },
       "rarities": [
