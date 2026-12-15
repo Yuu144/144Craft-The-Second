@@ -61,9 +61,9 @@ ServerEvents.recipes(event => {
         item('modern_industrialization:analog_circuit_board'),
         'modern_industrialization:analog_circuit_board', [
             item('modern_industrialization:inductor'),
-            item('modern_industrialization:resistor'), item('modern_industrialization:resistor'),
-            item('modern_industrialization:capacitor'), item('modern_industrialization:capacitor'),
-            item('modern_industrialization:copper_wire'), item('modern_industrialization:copper_wire'),
+            item('modern_industrialization:resistor'),
+            item('modern_industrialization:capacitor'),
+            item('modern_industrialization:copper_wire'),
             item('cataclysm:black_steel_ingot')
-        ], 1, false)
+        ], 2, false)
 })
