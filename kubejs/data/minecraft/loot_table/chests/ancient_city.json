@@ -2,11 +2,1150 @@
   "type": "minecraft:chest",
   "pools": [
     {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 4,
+        "max": 7
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond",
+          "weight": 32,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:emerald",
+          "weight": 15,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 6
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:golden_apple",
+          "weight": 12,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:ender_pearl",
+          "weight": 12,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:enchanted_book",
+          "weight": 12,
+          "functions": [
+            {
+              "function": "minecraft:enchant_with_levels",
+              "levels": {
+                "type": "minecraft:uniform",
+                "min": 35,
+                "max": 45
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "weight": 5,
+          "functions": [
+            {
+              "function": "minecraft:enchant_with_levels",
+              "levels": {
+                "type": "minecraft:uniform",
+                "min": 20,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_pickaxe",
+          "weight": 5,
+          "functions": [
+            {
+              "function": "minecraft:enchant_with_levels",
+              "levels": {
+                "type": "minecraft:uniform",
+                "min": 20,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:experience_bottle",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 3,
+                "max": 8
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ae2:certus_quartz_crystal",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 3,
+                "max": 7
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ae2:certus_quartz_dust",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 3,
+                "max": 7
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "modern_industrialization:stainless_steel_dust",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "alltheores:ruby",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "modern_industrialization:motor",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:item",
+          "name": "explorerscompass:explorerscompass",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mekanism:alloy_reinforced",
+          "weight": 8,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ae2:silicon",
+          "weight": 8,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 3,
+                "max": 6
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "alltheores:enderium_ingot",
+          "weight": 5,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_ingot",
+          "weight": 14,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 8,
+                "max": 20
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:gold_ingot",
+          "weight": 12,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 6,
+                "max": 16
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "modern_industrialization:piston",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "modern_industrialization:capacitor",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "modern_industrialization:transistor",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "modern_industrialization:resistor",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "modern_industrialization:inductor",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:obsidian",
+          "weight": 8,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 5
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:crying_obsidian",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 4
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.3
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "apotheosis:gem",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "apotheosis:gem": "apotheosis:core/ballast",
+                "apotheosis:purity": "normal"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "apotheosis:gem",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "apotheosis:gem": "apotheosis:core/brawlers",
+                "apotheosis:purity": "normal"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "apotheosis:gem",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "apotheosis:gem": "apotheosis:core/breach",
+                "apotheosis:purity": "normal"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "apotheosis:gem",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "apotheosis:gem": "apotheosis:core/combatant",
+                "apotheosis:purity": "normal"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "apotheosis:gem",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "apotheosis:gem": "apotheosis:core/guardian",
+                "apotheosis:purity": "normal"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "apotheosis:gem",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "apotheosis:gem": "apotheosis:core/lightning",
+                "apotheosis:purity": "normal"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "apotheosis:gem",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "apotheosis:gem": "apotheosis:core/lunar",
+                "apotheosis:purity": "normal"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "apotheosis:gem",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "apotheosis:gem": "apotheosis:core/samurai",
+                "apotheosis:purity": "normal"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "apotheosis:gem",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "apotheosis:gem": "apotheosis:core/slipstream",
+                "apotheosis:purity": "normal"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "apotheosis:gem",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "apotheosis:gem": "apotheosis:core/solar",
+                "apotheosis:purity": "normal"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "apotheosis:gem",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "apotheosis:gem": "apotheosis:core/splendor",
+                "apotheosis:purity": "normal"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "apotheosis:gem",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "apotheosis:gem": "apotheosis:core/tyrannical",
+                "apotheosis:purity": "normal"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "apotheosis:gem",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "apotheosis:gem": "apotheosis:core/warlord",
+                "apotheosis:purity": "normal"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.1
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "simplyswords:diamond_chakram",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplyswords:diamond_claymore",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplyswords:diamond_cutlass",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplyswords:diamond_glaive",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplyswords:diamond_greataxe",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplyswords:diamond_greathammer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplyswords:diamond_halberd",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplyswords:diamond_katana",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplyswords:diamond_longsword",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplyswords:diamond_rapier",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplyswords:diamond_sai",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplyswords:diamond_scythe",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplyswords:diamond_spear",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplyswords:diamond_twinblade",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplyswords:diamond_warglaive",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.08
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "simplyswords:netherite_chakram",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplyswords:netherite_claymore",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplyswords:netherite_cutlass",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplyswords:netherite_glaive",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplyswords:netherite_greataxe",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplyswords:netherite_greathammer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplyswords:netherite_halberd",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplyswords:netherite_katana",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplyswords:netherite_longsword",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplyswords:netherite_rapier",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplyswords:netherite_sai",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplyswords:netherite_scythe",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplyswords:netherite_spear",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplyswords:netherite_twinblade",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "simplyswords:netherite_warglaive",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.12
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_helmet",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_chestplate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_leggings",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_boots",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.08
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "sophisticatedbackpacks:diamond_backpack",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.08
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_pickaxe"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_axe"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_shovel"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.1
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_pickaxe"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_axe"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_shovel"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.06
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "bettercrossbows:gold_crossbow"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.08
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "bettercrossbows:diamond_crossbow"
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:echo_shard",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:sculk",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 4,
+                "max": 10
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:sculk_sensor",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:loot_table",
-          "value": "144craft2:loot/ancient_city"
+          "type": "minecraft:empty",
+          "weight": 75
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:ward_armor_trim_smithing_template",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:silence_armor_trim_smithing_template"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.08
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:ankh_charm"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:ankh_shield"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:apple"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:auto_torch"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:balloon"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:bezoar"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:black_dragon_scale"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:blaze_heart"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:book_o_enchanting"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:bottled_cloud"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:broken_heart"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:butchers_cleaver"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:cobalt_shield"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:creepo"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:cross_necklace"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:curious_amulet"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:curious_crown"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:curious_knuckles"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:curious_ring"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:dark_dagger"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:dark_egg"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:dragon_breath"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:drop_spindle"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:ember"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:fire_mind"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:gauntlets_dexterity"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:glory_shards"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:gluttony_pendant"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:golden_melon"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:golden_skull"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:horseshoe_balloon"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:ice_shard"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:infinite_totem_of_undying"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:karma"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:luck_coin"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:lucky_horseshoe"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:mad_aura"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:minds_eye"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:mixed_dragon_scale"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:mossy_belt"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:mossy_ring"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:obsidian_shield"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:obsidian_skull"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:oxalis"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:phylactery_charm"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:pride_pendant"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:ring_free_action"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:ring_overclocking"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:rock_candy"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:ruby_heart"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:serpent_tooth"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:shulker_heart"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:starfish"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:sunglasses"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:tha_spider"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:tha_wizard"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:turtle_shell"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:vampiric_glove"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:vitamins"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:warm_void"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:wither_nail"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:wrath_pendant"
         }
       ]
     }

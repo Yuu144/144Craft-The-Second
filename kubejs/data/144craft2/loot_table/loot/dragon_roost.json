@@ -185,7 +185,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "modern_industrialization:silicon_dust",
+          "name": "ae2:silicon",
           "weight": 8,
           "functions": [
             {
@@ -200,7 +200,27 @@
         },
         {
           "type": "minecraft:item",
-          "name": "ae2:silicon",
+          "name": "modern_industrialization:capacitor",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "modern_industrialization:transistor",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "modern_industrialization:resistor",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "modern_industrialization:inductor",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:obsidian",
           "weight": 8,
           "functions": [
             {
@@ -208,7 +228,7 @@
               "count": {
                 "type": "minecraft:uniform",
                 "min": 2,
-                "max": 4
+                "max": 5
               }
             }
           ]

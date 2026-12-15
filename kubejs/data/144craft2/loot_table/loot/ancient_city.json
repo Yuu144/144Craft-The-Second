@@ -11,7 +11,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:diamond",
-          "weight": 20,
+          "weight": 32,
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -215,21 +215,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "modern_industrialization:silicon_dust",
-          "weight": 8,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 3,
-                "max": 6
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
           "name": "ae2:silicon",
           "weight": 8,
           "functions": [
@@ -257,20 +242,66 @@
               }
             }
           ]
-        }
-      ]
-    },
-    {
-      "rolls": {
-        "type": "minecraft:uniform",
-        "min": 1,
-        "max": 2
-      },
-      "entries": [
+        },
         {
           "type": "minecraft:item",
-          "name": "alltheores:raw_silver",
-          "weight": 1,
+          "name": "minecraft:iron_ingot",
+          "weight": 14,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 8,
+                "max": 20
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:gold_ingot",
+          "weight": 12,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 6,
+                "max": 16
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "modern_industrialization:piston",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "modern_industrialization:capacitor",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "modern_industrialization:transistor",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "modern_industrialization:resistor",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "modern_industrialization:inductor",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:obsidian",
+          "weight": 8,
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -284,75 +315,15 @@
         },
         {
           "type": "minecraft:item",
-          "name": "alltheores:raw_aluminum",
-          "weight": 1,
+          "name": "minecraft:crying_obsidian",
+          "weight": 6,
           "functions": [
             {
               "function": "minecraft:set_count",
               "count": {
                 "type": "minecraft:uniform",
-                "min": 2,
-                "max": 5
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "alltheores:raw_platinum",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 2,
-                "max": 5
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "alltheores:raw_osmium",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 2,
-                "max": 5
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "alltheores:raw_uranium",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 2,
-                "max": 5
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "alltheores:raw_nickel",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 2,
-                "max": 5
+                "min": 1,
+                "max": 4
               }
             }
           ]
@@ -916,6 +887,265 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:silence_armor_trim_smithing_template"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.08
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:ankh_charm"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:ankh_shield"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:apple"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:auto_torch"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:balloon"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:bezoar"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:black_dragon_scale"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:blaze_heart"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:book_o_enchanting"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:bottled_cloud"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:broken_heart"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:butchers_cleaver"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:cobalt_shield"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:creepo"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:cross_necklace"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:curious_amulet"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:curious_crown"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:curious_knuckles"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:curious_ring"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:dark_dagger"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:dark_egg"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:dragon_breath"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:drop_spindle"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:ember"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:fire_mind"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:gauntlets_dexterity"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:glory_shards"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:gluttony_pendant"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:golden_melon"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:golden_skull"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:horseshoe_balloon"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:ice_shard"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:infinite_totem_of_undying"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:karma"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:luck_coin"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:lucky_horseshoe"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:mad_aura"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:minds_eye"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:mixed_dragon_scale"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:mossy_belt"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:mossy_ring"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:obsidian_shield"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:obsidian_skull"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:oxalis"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:phylactery_charm"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:pride_pendant"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:ring_free_action"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:ring_overclocking"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:rock_candy"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:ruby_heart"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:serpent_tooth"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:shulker_heart"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:starfish"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:sunglasses"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:tha_spider"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:tha_wizard"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:turtle_shell"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:vampiric_glove"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:vitamins"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:warm_void"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:wither_nail"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:wrath_pendant"
         }
       ]
     }
