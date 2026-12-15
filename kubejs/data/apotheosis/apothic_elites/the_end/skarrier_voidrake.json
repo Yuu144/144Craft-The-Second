@@ -1,0 +1,68 @@
+{
+  "type": "apotheosis:elite",
+  "affix_data": {
+    "affix_chance": 0.0
+  },
+  "basic_data": {
+    "bonus_loot": [
+      "apotheosis:entity/boss_drops"
+    ],
+    "constraints": {
+      "dimensions": [
+        "minecraft:the_end"
+      ],
+      "biomes": [
+        "minecraft:end_barrens",
+        "minecraft:end_highlands"
+      ]
+    },
+    "name": "Elite Voidrake",
+    "spawn_conditions": [
+      {
+        "type": "apotheosis:not",
+        "spawn_condition": {
+          "type": "apotheosis:spawn_type",
+          "spawn_types": [
+            "spawn_egg",
+            "spawner",
+            "mob_summoned"
+          ]
+        }
+      }
+    ],
+    "weights": {
+      "frontier": {
+        "quality": 0.1,
+        "weight": 100
+      }
+    }
+  },
+  "entities": "skarrier_mobs:voidrake",
+  "stats": {
+    "attribute_modifiers": [
+      {
+        "attribute": "minecraft:generic.max_health",
+        "operation": "add_value",
+        "value": {
+          "min": 40,
+          "max": 80
+        }
+      },
+      {
+        "attribute": "minecraft:generic.attack_damage",
+        "operation": "add_multiplied_base",
+        "value": {
+          "min": 0.3,
+          "max": 0.6
+        }
+      },
+      {
+        "attribute": "minecraft:generic.knockback_resistance",
+        "operation": "add_value",
+        "value": 0.5
+      }
+    ],
+    "enchant_chance": 0.0
+  },
+  "success_chance": 0.05
+}
