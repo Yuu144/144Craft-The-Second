@@ -36,16 +36,24 @@ function setArmorAttributes(item, slot, protection, toughness, knockbackResistan
 }
 
 ItemEvents.modification(event => {
+    event.modify('cataclysm:bone_reptile_helmet', item => {
+        setArmorAttributes(item, 'head', 6, 4, 0)
+    })
+
+    event.modify('cataclysm:bone_reptile_chestplate', item => {
+        setArmorAttributes(item, 'chest', 11, 4, 0)
+    })
+
     event.modify('cataclysm_spellbooks:ignis_helmet', item => {
-        setArmorAttributes(item, 'head', 5, 3, 0.1)
+        setArmorAttributes(item, 'head', 7, 4, 0.1)
     })
 
     event.modify('cataclysm_spellbooks:ignis_chestplate', item => {
-        setArmorAttributes(item, 'chest', 10, 3, 0.1)
+        setArmorAttributes(item, 'chest', 12, 4, 0.1)
     })
 
     event.modify('cataclysm_spellbooks:ignis_chestplate_elytra', item => {
-        setArmorAttributes(item, 'chest', 10, 3, 0.1)
+        setArmorAttributes(item, 'chest', 12, 4, 0.1)
     })
 
     event.modify('cataclysm_spellbooks:ignis_leggings', item => {
