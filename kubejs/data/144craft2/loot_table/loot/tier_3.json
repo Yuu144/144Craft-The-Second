@@ -903,6 +903,29 @@
           "name": "bettercrossbows:gold_crossbow"
         }
       ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.003
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:magic_mirror"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:wormhole_mirror"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:endless_pearl"
+        }
+      ]
     }
   ]
 }
