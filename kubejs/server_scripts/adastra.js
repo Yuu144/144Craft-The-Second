@@ -187,6 +187,14 @@ ServerEvents.recipes(event => {
         item_outputs: [{ item: 'ad_astra:netherite_space_boots', amount: 1 }]
     }).id('144craft2:adastra/modern_industrialization/assembler/adastra/ad_astra/netherite_space_boots')
 
+    // Ancient Blocks
+    event.remove({ output: 'adastraplanets:ancient_bricks' })
+    event.remove({ output: 'adastraplanets:cracked_ancient_bricks' })
+    event.remove({ output: 'adastraplanets:ancient_pillar' })
+    event.remove({ output: 'adastraplanets:ancient_brick_wall' })
+    event.remove({ output: 'adastraplanets:ancient_brick_slab' })
+    event.remove({ output: 'adastraplanets:ancient_brick_stairs' })
+
     // lining armor
     const liners = [
         { name: 'hood', piece: 'helmet' },
