@@ -32,10 +32,10 @@ StartupEvents.registry('item', event => {
     .maxStackSize(64)
 })
 
-// Random Access Memory essbar, Sättigung 4 * 32 * 2 = 256
+// Random Access Memory essbar, Sättigung 2 * 64 * 2 = 256
 ItemEvents.modification(event => {
   event.modify('modern_industrialization:random_access_memory', item => {
-    item.setFood(4, 32)
+    item.setFood(2, 64)
   })
 })
 
