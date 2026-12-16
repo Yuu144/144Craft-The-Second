@@ -98,7 +98,7 @@ ServerEvents.recipes(event => {
         item_inputs: [
             {
                 amount: 2,
-                item: "kubejs:energized_superconducting_titanium_larp_alloy"
+                item: "kubejs:larp_crystal"
             },
             {
                 amount: 32,
