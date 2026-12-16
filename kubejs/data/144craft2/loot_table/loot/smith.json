@@ -125,11 +125,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "explorerscompass:explorerscompass",
-          "weight": 3
-        },
-        {
-          "type": "minecraft:item",
           "name": "minecraft:redstone",
           "weight": 15,
           "functions": [

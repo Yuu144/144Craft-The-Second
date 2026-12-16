@@ -180,11 +180,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "explorerscompass:explorerscompass",
-          "weight": 3
-        },
-        {
-          "type": "minecraft:item",
           "name": "ae2:silicon",
           "weight": 8,
           "functions": [
