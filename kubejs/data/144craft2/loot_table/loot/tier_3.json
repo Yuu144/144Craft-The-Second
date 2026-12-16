@@ -286,7 +286,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "pamhc2foodcore:hotdogitem",
+          "name": "pamhc2foodcore:friedchickenitem",
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -300,7 +300,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "pamhc2foodcore:basichamburgeritem",
+          "name": "pamhc2foodcore:scrambledeggitem",
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -314,7 +314,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "pamhc2foodcore:basicchickensandwichitem",
+          "name": "pamhc2foodcore:potroastitem",
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -328,7 +328,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "pamhc2foodcore:basicporksandwichitem",
+          "name": "pamhc2foodcore:cookedgroundbeefitem",
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -342,7 +342,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "pamhc2foodcore:basicfishsandwichitem",
+          "name": "pamhc2foodcore:cookedgroundporkitem",
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -356,7 +356,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "pamhc2foodcore:grilledcheeseitem",
+          "name": "pamhc2foodcore:carrotbreaditem",
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -370,7 +370,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "pamhc2foodcore:grilledbeefskeweritem",
+          "name": "pamhc2foodcore:pumpkinbreaditem",
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -384,7 +384,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "pamhc2foodcore:grilledchickenskeweritem",
+          "name": "pamhc2foodcore:potatosoupitem",
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -398,7 +398,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "pamhc2foodcore:fishandchipsitem",
+          "name": "pamhc2foodcore:carrotsoupitem",
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -412,7 +412,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "pamhc2foodcore:meatloafitem",
+          "name": "pamhc2foodcore:pumpkinsoupitem",
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -426,21 +426,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "pamhc2foodcore:beefpotpieitem",
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 2,
-                "max": 4
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "pamhc2foodcore:chickenpotpieitem",
+          "name": "pamhc2foodcore:bakedvegetablemedlyitem",
           "functions": [
             {
               "function": "minecraft:set_count",
