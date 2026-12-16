@@ -5,6 +5,28 @@
     {
       "chance": 0.3,
       "pattern": {
+        "domain": "dungeons_arise",
+        "path_regex": "chests/.*"
+      },
+      "rarities": [
+        "apotheosis:uncommon",
+        "apotheosis:rare"
+      ]
+    },
+    {
+      "chance": 0.3,
+      "pattern": {
+        "domain": "dungeons_arise_seven_seas",
+        "path_regex": "chests/.*"
+      },
+      "rarities": [
+        "apotheosis:uncommon",
+        "apotheosis:rare"
+      ]
+    },
+    {
+      "chance": 0.3,
+      "pattern": {
         "domain": "dungeoncrawl",
         "path_regex": "chests/treasure"
       },
