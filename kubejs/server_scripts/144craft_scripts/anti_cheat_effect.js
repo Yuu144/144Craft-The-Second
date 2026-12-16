@@ -38,6 +38,6 @@ PlayerEvents.tick(event => {
 
 // Random Access Memory
 ItemEvents.foodEaten('modern_industrialization:random_access_memory', event => {
-  event.player.potionEffects.add('minecraft:nausea', 20)
+  event.player.potionEffects.add('minecraft:nausea', 100)
   event.player.potionEffects.add('minecraft:poison', 20, 3) // Poison IV
 })
