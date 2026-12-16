@@ -6,7 +6,7 @@
       "entries": [
         {
           "type": "minecraft:loot_table",
-          "value": "144craft2:loot/tier_3"
+          "value": "144craft2:loot/tier_3_normal"
         }
       ]
     }
