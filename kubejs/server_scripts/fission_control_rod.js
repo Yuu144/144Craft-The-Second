@@ -8,7 +8,7 @@ ServerEvents.recipes(event => {
     ], {
         L: 'alltheores:lead_plate',
         C: 'industrialforegoing:machine_frame_advanced',
-        G: 'kubejs:energized_superconducting_titanium_larp_alloy',
+        G: 'alltheores:steel_gear',
         M: 'modern_industrialization:large_advanced_motor',
         A: 'bigreactors:blutonium_block'
     }).id('144craft2:fission_control_rod')
