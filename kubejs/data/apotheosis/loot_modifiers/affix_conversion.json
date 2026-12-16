@@ -6,6 +6,28 @@
       "chance": 0.3,
       "pattern": {
         "domain": "dungeons_arise",
+        "path_regex": "chests/.*_(treasure|supply|top)(_[^/]*)?"
+      },
+      "rarities": [
+        "apotheosis:rare",
+        "apotheosis:epic"
+      ]
+    },
+    {
+      "chance": 0.3,
+      "pattern": {
+        "domain": "dungeons_arise_seven_seas",
+        "path_regex": "chests/.*_(treasure|supply|top)(_[^/]*)?"
+      },
+      "rarities": [
+        "apotheosis:rare",
+        "apotheosis:epic"
+      ]
+    },
+    {
+      "chance": 0.3,
+      "pattern": {
+        "domain": "dungeons_arise",
         "path_regex": "chests/.*"
       },
       "rarities": [
