@@ -90,4 +90,30 @@ ServerEvents.recipes(event => {
             }
         ]
     }).id('144craft2:greg_type_recipes/elon_recipes/modern_industrialization/tesla/aeinfinitybooster/dimension_card')
+
+    event.custom({
+        type: "modern_industrialization:tesla",
+        duration: 400,
+        eu: 8000,
+        item_inputs: [
+            {
+                amount: 2,
+                item: "kubejs:energized_superconducting_titanium_larp_alloy"
+            },
+            {
+                amount: 32,
+                item: "adastraplanets:helionite_ingot"
+            },
+            {
+                amount: 1,
+                item: "modern_industrialization:processing_unit"
+            }
+        ],
+        item_outputs: [
+            {
+                amount: 1,
+                item: "kubejs:ancient_powershard_alpha"
+            }
+        ]
+    }).id('144craft2:greg_type_recipes/elon_recipes/modern_industrialization/tesla/kubejs/ancient_powershard_alpha')
 })
