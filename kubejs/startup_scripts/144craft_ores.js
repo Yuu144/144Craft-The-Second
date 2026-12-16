@@ -14,6 +14,29 @@ StartupEvents.registry('item', event => {
   event.create('teflon_powder')
     .displayName('PTFE / Teflon Powder')
     .maxStackSize(64)
+
+  event.create('ancient_powershard_delta')
+    .displayName('Ancient Powershard Delta')
+    .maxStackSize(64)
+
+  event.create('ancient_powershard_alpha')
+    .displayName('Ancient Powershard Alpha')
+    .maxStackSize(64)
+
+  event.create('ancient_powershard_zeta')
+    .displayName('Ancient Powershard Zeta')
+    .maxStackSize(64)
+
+  event.create('ancient_powershard_theta')
+    .displayName('Ancient Powershard Theta')
+    .maxStackSize(64)
+})
+
+// Random Access Memory essbar, Sättigung 4 * 32 * 2 = 256
+ItemEvents.modification(event => {
+  event.modify('modern_industrialization:random_access_memory', item => {
+    item.setFood(4, 32)
+  })
 })
 
 StartupEvents.registry('block', event => {
