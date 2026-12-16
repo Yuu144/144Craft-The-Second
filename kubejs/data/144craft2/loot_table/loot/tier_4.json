@@ -1074,6 +1074,18 @@
         {
           "type": "minecraft:item",
           "name": "bountifulbaubles:wrath_pendant"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:magic_mirror"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:wormhole_mirror"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:endless_pearl"
         }
       ]
     },
