@@ -92,6 +92,17 @@
       "chance": 0.3,
       "pattern": {
         "domain": "minecraft",
+        "path_regex": "chests/village/village_(toolsmith|weaponsmith|temple)"
+      },
+      "rarities": [
+        "apotheosis:uncommon",
+        "apotheosis:rare"
+      ]
+    },
+    {
+      "chance": 0.3,
+      "pattern": {
+        "domain": "minecraft",
         "path_regex": "chests/village/village_(desert|plains|savanna|snowy|taiga)_house"
       },
       "rarities": [
