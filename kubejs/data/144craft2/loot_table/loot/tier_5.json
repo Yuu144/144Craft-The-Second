@@ -2231,6 +2231,25 @@
           "name": "ad_astra:tier_1_rocket"
         }
       ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.12
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:potion_recall"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:potion_wormhole"
+        }
+      ]
     }
   ]
 }

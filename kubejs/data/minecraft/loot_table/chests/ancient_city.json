@@ -540,7 +540,7 @@
       "conditions": [
         {
           "condition": "minecraft:random_chance",
-          "chance": 0.1
+          "chance": 0.16
         }
       ],
       "entries": [
@@ -2230,6 +2230,25 @@
         {
           "type": "minecraft:item",
           "name": "bountifulbaubles:endless_pearl"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.1
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:potion_recall"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "bountifulbaubles:potion_wormhole"
         }
       ]
     }
