@@ -5,8 +5,32 @@
       "rolls": 1,
       "entries": [
         {
+          "type": "minecraft:loot_table",
+          "value": "144craft2:loot/tier_2"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "144craft2:loot/tier_3"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.3
+        }
+      ],
+      "entries": [
+        {
           "type": "minecraft:item",
-          "name": "ad_astra:tier_1_rocket"
+          "name": "kubejs:ancient_powershard_delta"
         }
       ]
     }
