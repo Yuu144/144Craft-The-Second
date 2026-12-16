@@ -307,7 +307,8 @@ event.remove({ id: 'modern_industrialization:materials/centrifuge/manganese_crus
             { item: 'modern_industrialization:aluminum_cable', amount: 6 },
             { item: 'modern_industrialization:silicon_battery', amount: 1 },
             { item: 'modern_industrialization:electronic_circuit_board', amount: 1 },
-            { item: 'modern_industrialization:stainless_steel_plate', amount: 4 }
+            { item: 'modern_industrialization:stainless_steel_plate', amount: 4 },
+            { item: 'mekanism:elite_control_circuit', amount: 1 }
         ],
         fluid_inputs: [{ fluid: 'modern_industrialization:polyethylene', amount: 750 }],
         item_outputs: [{ item: 'modern_industrialization:digital_circuit_board', amount: 1 }]
@@ -344,4 +345,24 @@ event.remove({ id: 'modern_industrialization:materials/centrifuge/manganese_crus
         fluid_inputs: [{ fluid: 'modern_industrialization:helium_3', amount: 50 }],
         item_outputs: [{ item: 'modern_industrialization:quantum_circuit_board', amount: 1 }]
     }).id('144craft2:modern_industrialization/circuit_assembler/quantum_circuit_board')
+
+    // Nuclear Rod Irradiator
+    event.replaceInput({ id: 'yet_another_industrialization:craft/nuclear_rod_irradiator' }, 'modern_industrialization:plutonium_dust', '#c:dusts/plutonium')
+    event.remove({ id: 'yet_another_industrialization:assembler/nuclear_rod_irradiator' })
+    event.custom({
+        type: 'modern_industrialization:assembler',
+        eu: 8,
+        duration: 200,
+        item_inputs: [
+            { tag: 'c:dusts/plutonium', amount: 2 },
+            { item: 'modern_industrialization:processing_unit', amount: 2 },
+            { item: 'modern_industrialization:highly_advanced_machine_hull', amount: 1 },
+            { item: 'modern_industrialization:nuclear_alloy_large_plate', amount: 4 }
+        ],
+        item_outputs: [{ item: 'yet_another_industrialization:nuclear_rod_irradiator', amount: 1 }]
+    }).id('144craft2:modern_industrialization/assembler/nuclear_rod_irradiator')
+})
+
+ServerEvents.tags('item', event => {
+    event.add('c:dusts/plutonium', 'mekanism:pellet_plutonium')
 })

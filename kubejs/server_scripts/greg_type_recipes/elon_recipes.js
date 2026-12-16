@@ -116,4 +116,23 @@ ServerEvents.recipes(event => {
             }
         ]
     }).id('144craft2:greg_type_recipes/elon_recipes/modern_industrialization/tesla/kubejs/ancient_powershard_alpha')
+
+    // Tesla
+    event.custom({
+        type: 'modern_industrialization:assembler',
+        duration: 1200,
+        eu: 128,
+        item_inputs: [
+            { item: 'modern_industrialization:highly_advanced_machine_hull', amount: 1 },
+            { item: 'modern_industrialization:large_advanced_motor', amount: 4 },
+            { item: 'modern_industrialization:large_advanced_pump', amount: 2 },
+            { item: 'modern_industrialization:processing_unit', amount: 4 },
+            { item: 'extended_industrialization:electrum_tesla_winding', amount: 4 },
+            { item: 'kubejs:enderium_large_plate', amount: 4 },
+            { item: 'modern_industrialization:titanium_large_plate', amount: 8 },
+            { item: 'oritech:duratium_ingot', amount: 4 }
+        ],
+        fluid_inputs: [{ fluid: 'modern_industrialization:soldering_alloy', amount: 4000 }],
+        item_outputs: [{ item: 'modern_industrialization:tesla', amount: 1 }]
+    }).id('144craft2:greg_type_recipes/elon_recipes/modern_industrialization/assembler/modern_industrialization/tesla')
 })

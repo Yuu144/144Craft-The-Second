@@ -114,7 +114,7 @@ ServerEvents.recipes(event => {
                 item: "mekanism:advanced_control_circuit"
             },
             {
-                amount: 1,
+                amount: 2,
                 item: "kubejs:electrum_large_plate"
             },
             {
@@ -130,7 +130,7 @@ ServerEvents.recipes(event => {
                 item: "oritech:carbon_fibre_strands"
             },
             {
-                amount: 1,
+                amount: 2,
                 item: "mekanism:hdpe_sheet"
             }
         ],
@@ -164,7 +164,7 @@ ServerEvents.recipes(event => {
             },
             {
                 amount: 4,
-                item: "oritech:reinforced_carbon_sheet"
+                item: "modern_industrialization:le_mox_ingot"
             },
             {
                 amount: 1,
@@ -172,11 +172,17 @@ ServerEvents.recipes(event => {
             },
             {
                 amount: 4,
-                item: "bigreactors:cyanite_ingot"
+                item: "bigreactors:ludicrite_ingot"
             },
             {
                 amount: 2,
-                item: "modern_industrialization:advanced_upgrade"
+                item: "modern_industrialization:turbo_upgrade"
+            }
+        ],
+        fluid_inputs: [
+            {
+                fluid: "modern_industrialization:cryofluid",
+                amount: 1000
             }
         ],
         item_outputs: [
