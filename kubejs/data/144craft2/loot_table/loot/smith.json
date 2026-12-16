@@ -45,16 +45,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:golden_apple",
-          "weight": 5
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:name_tag",
-          "weight": 8
-        },
-        {
-          "type": "minecraft:item",
           "name": "minecraft:enchanted_book",
           "weight": 8,
           "functions": [
@@ -94,51 +84,6 @@
                 "type": "minecraft:uniform",
                 "min": 3,
                 "max": 8
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "ae2:certus_quartz_crystal",
-          "weight": 10,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 2,
-                "max": 5
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "ae2:certus_quartz_dust",
-          "weight": 10,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 2,
-                "max": 5
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "modern_industrialization:manganese_dust",
-          "weight": 8,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 2,
-                "max": 4
               }
             }
           ]
@@ -185,41 +130,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "ae2:silicon",
-          "weight": 8,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 2,
-                "max": 4
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "modern_industrialization:capacitor",
-          "weight": 5
-        },
-        {
-          "type": "minecraft:item",
-          "name": "modern_industrialization:transistor",
-          "weight": 5
-        },
-        {
-          "type": "minecraft:item",
-          "name": "modern_industrialization:resistor",
-          "weight": 5
-        },
-        {
-          "type": "minecraft:item",
-          "name": "modern_industrialization:inductor",
-          "weight": 5
-        },
-        {
-          "type": "minecraft:item",
           "name": "minecraft:redstone",
           "weight": 15,
           "functions": [
@@ -236,7 +146,7 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:obsidian",
-          "weight": 8,
+          "weight": 16,
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -633,92 +543,6 @@
       "conditions": [
         {
           "condition": "minecraft:random_chance",
-          "chance": 0.16
-        }
-      ],
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "simplyswords:gold_chakram",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "simplyswords:gold_claymore",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "simplyswords:gold_cutlass",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "simplyswords:gold_glaive",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "simplyswords:gold_greataxe",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "simplyswords:gold_greathammer",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "simplyswords:gold_halberd",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "simplyswords:gold_katana",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "simplyswords:gold_longsword",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "simplyswords:gold_rapier",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "simplyswords:gold_sai",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "simplyswords:gold_scythe",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "simplyswords:gold_spear",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "simplyswords:gold_twinblade",
-          "weight": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "simplyswords:gold_warglaive",
-          "weight": 1
-        }
-      ]
-    },
-    {
-      "rolls": 1,
-      "conditions": [
-        {
-          "condition": "minecraft:random_chance",
           "chance": 0.2
         }
       ],
@@ -726,22 +550,22 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:iron_helmet",
-          "weight": 1
+          "weight": 2
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:iron_chestplate",
-          "weight": 1
+          "weight": 2
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:iron_leggings",
-          "weight": 1
+          "weight": 2
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:iron_boots",
-          "weight": 1
+          "weight": 2
         }
       ]
     },
