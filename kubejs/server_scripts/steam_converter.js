@@ -1,6 +1,6 @@
 ServerEvents.recipes(event => {
     // Steam Converter
-    event.shaped('modern_industrialization:electric_steam_converter', ['SES', 'PCP', 'SES'], {
+    event.shaped('modern_industrialization:steam_converter', ['SES', 'PCP', 'SES'], {
         S: 'modern_industrialization:stainless_steel_plate',
         E: 'modern_industrialization:electronic_circuit',
         P: 'modern_industrialization:advanced_pump',
