@@ -23,8 +23,8 @@ StartupEvents.registry('item', event => {
     .displayName('Ancient Powershard Alpha')
     .maxStackSize(64)
 
-  event.create('ancient_powershard_zeta')
-    .displayName('Ancient Powershard Zeta')
+  event.create('ancient_powershard_epsilon')
+    .displayName('Ancient Powershard Epsilon')
     .maxStackSize(64)
 
   event.create('ancient_powershard_theta')
