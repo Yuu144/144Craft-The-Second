@@ -14,7 +14,7 @@ MIMachineEvents.registerMachines(event => {
         'steam_converter',
         STEAM_CONVERTER,
         ['electric'],
-        0,
+        -1,
         event.progressBar(77, 34, 'arrow'),
         event.efficiencyBar(38, 62),
         event.energyBar(14, 34),

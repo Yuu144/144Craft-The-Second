@@ -13,6 +13,6 @@ ServerEvents.recipes(event => {
         eu: 2,
         duration: 1,
         fluid_inputs: [{ fluid: 'mekanism:steam', amount: 16000 }],
-        fluid_outputs: [{ fluid: 'modern_industrialization:steam', amount: 16000 }]
+        fluid_outputs: [{ fluid: 'modern_industrialization:steam', amount: 32000 }]
     }).id('144craft2:steam_converter/steam')
 })
