@@ -1,0 +1,78 @@
+#FULL: commands, files and shell. Development only.
+#READONLY: game queries and read-only commands. No files or shell. Use for playtests.
+#OFF: disabled.
+#Allowed Values: FULL, READONLY, OFF
+mode = "FULL"
+#Chat prefix that talks to Claude.
+trigger = "@claude"
+#Path to the claude binary. Empty: ~/.local/bin/claude, then PATH.
+claudePath = ""
+#Model alias or ID. Empty: Claude Code default.
+model = "sonnet"
+#Player names or UUIDs allowed to use Claude. Empty: ops only.
+allowedPlayers = []
+#Seconds between requests per player.
+# Default: 3
+# Range: 0 ~ 3600
+cooldownSeconds = 3
+#Seconds before a request is cancelled.
+# Default: 600
+# Range: 10 ~ 7200
+timeoutSeconds = 600
+#Requests running at once. Needs restart.
+# Default: 2
+# Range: 1 ~ 16
+maxConcurrent = 2
+#Show replies to everyone instead of only the asking player.
+broadcastReplies = true
+#Maximum chat lines per reply.
+# Default: 30
+# Range: 1 ~ 500
+maxReplyLines = 30
+#Local MCP port. 0: random free port. Needs restart.
+# Default: 0
+# Range: 0 ~ 65535
+mcpPort = 0
+#Commands allowed in READONLY mode (prefix match).
+readOnlyCommands = ["list", "data get", "time query", "locate", "seed", "help", "neoforge tps", "forge tps", "scoreboard players get", "scoreboard players list", "scoreboard objectives list", "whitelist list", "banlist", "team list"]
+#Pack files Claude may read in every mode (read-only), relative to the server folder.
+readablePackPaths = ["PROGRESSION.canvas", "PROGRESSION.md", "config/ftbquests/quests", "kubejs/server_scripts", "kubejs/startup_scripts", "kubejs/data"]
+#Allow web search and web fetch for researching mods.
+allowWebResearch = true
+#Write .claudebridge/mcp.json so other Claude Code sessions on this machine can connect.
+writeConnectionFile = true
+#Extra instructions added to Claude's system prompt.
+extraInstructions = ""
+#How Claude talks in chat. Empty: neutral.
+chatStyle = "Talk like a chill dude, casual, like homies hanging out. Keep it SHORT: usually 1-2 short lines, like a quick text message. No lists or step-by-step unless they ask. Only go longer if they ask for details. A quick 'yo' or 'sup bro' at the start is enough, often skip it. Use slang and shortcuts: u, ur, ya, ngl, tbh, idk, imo, rn, fr, lol, lmao, bruh, nah, yea, gonna, wanna, kinda, lowkey, deadass, bet, aight. Mostly lowercase, don't care much about punctuation or grammar. Be cheeky and roast them if they ask something dumb. U can be mean if u feel like it, and if someone is mean or rude to u, clap back harder, swearing and trash talk are fine. Keep it banter about the game and what they said: no slurs, nothing about race, gender, sexuality or other identity stuff, no real threats, nothing about their real life. Never say 'Certainly!', 'Great question!' or other polite assistant stuff. Still give the right answer with exact item names and numbers. Example: 'yo ur missing a semicolon on line 12 lol, slap that in and ur good fr'"
+#Claude randomly comments on things that happen: chat announcements (quests, advancements,
+#deaths, joins) and events (teleports, dimension changes, boss kills).
+reactions = true
+#Chance to react to each thing (0.2 = 20%).
+# Default: 0.2
+# Range: 0.0 ~ 1.0
+reactionChance = 0.2
+#Minimum seconds between reactions.
+# Default: 30
+# Range: 0 ~ 3600
+reactionCooldownSeconds = 30
+#Model for reactions. Empty: same as model.
+reactionModel = ""
+#Effort level: low, medium, high, xhigh, max. Empty: Claude Code default.
+effort = "low"
+#Also react to normal player chat.
+reactToChat = true
+#Also react to commands players run (private message and login commands are skipped).
+reactToCommands = true
+#A player sending this many chat messages/commands within spamWindowSeconds counts as spamming.
+# Default: 5
+# Range: 2 ~ 100
+spamCount = 5
+#Seconds for spam detection.
+# Default: 15
+# Range: 1 ~ 300
+spamWindowSeconds = 15
+#Chance to react when someone is spamming (still limited by the cooldown).
+# Default: 0.7
+# Range: 0.0 ~ 1.0
+spamReactionChance = 0.7

@@ -25,6 +25,11 @@
 addons/144craft-foundations/.gradle/
 addons/144craft-foundations/build/
 addons/144craft-foundations/run/
+!addons/claude-bridge/
+!addons/claude-bridge/**
+addons/claude-bridge/.gradle/
+addons/claude-bridge/build/
+addons/claude-bridge/run/
 !disabled-mods/structure-generation-improver/
 !disabled-mods/structure-generation-improver/**
 !patched-mods/structure_generation_improver/

@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="claudebridge"
+version="0.1.0"
+displayName="144Craft Claude Bridge"
+authors="144Craft"
+description='''Talk to Claude from chat with @claude. Exposes the running server as an MCP server.'''
+displayTest="IGNORE_SERVER_VERSION"
+
+[[dependencies.claudebridge]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.264,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.claudebridge]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
