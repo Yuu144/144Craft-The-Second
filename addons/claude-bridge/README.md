@@ -1,13 +1,13 @@
 # 144Craft Claude Bridge
 
 Server-side NeoForge 1.21.1 mod (0.1.0, built against NeoForge 21.1.264, Java 21).
-Talk to Claude from chat; the running server is exposed to Claude as an MCP server.
+Talk to Zhu-Li (Claude) from chat; the running server is exposed to Claude as an MCP server.
 Clients do not need it.
 
 ## Use
 
-- Chat: `@claude <message>`, `@claude reset` (new conversation), `@claude stop`.
-- Command: `/claude <message>`, `/claude status|reset|stop`. Also works from the server console / RCON.
+- Chat: `@zhuli <message>`, `@zhuli reset` (new conversation), `@zhuli stop`.
+- Command: `/zhuli <message>` (or `/claude`), `/zhuli status|reset|stop`. Also works from the server console / RCON.
 - Each player has their own conversation. Replies go to chat (`broadcastReplies`).
 
 ## Reactions
@@ -16,7 +16,7 @@ Claude randomly comments (`reactionChance`, default 20%, `reactionCooldownSecond
 
 - Chat announcements that mention an online player: quests, advancements, deaths, joins.
 - Events: teleports (`/tp`, ender pearls, chorus fruit), dimension changes, boss kills.
-- Player chat (`reactToChat`, not `@claude` messages) and player commands (`reactToCommands`;
+- Player chat (`reactToChat`, not `@zhuli` messages) and player commands (`reactToCommands`;
   private message and login commands are skipped).
 
 Each reaction includes the last ~3 minutes of activity as context. A player sending `spamCount` (5)

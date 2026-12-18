@@ -9,6 +9,7 @@ public final class BridgeConfig {
     public static final ModConfigSpec SPEC;
     public static final ModConfigSpec.EnumValue<Mode> MODE;
     public static final ModConfigSpec.ConfigValue<String> TRIGGER;
+    public static final ModConfigSpec.ConfigValue<String> NAME;
     public static final ModConfigSpec.ConfigValue<String> CLAUDE_PATH;
     public static final ModConfigSpec.ConfigValue<String> MODEL;
     public static final ModConfigSpec.ConfigValue<String> EFFORT;
@@ -35,17 +36,19 @@ public final class BridgeConfig {
     public static final ModConfigSpec.IntValue REACTION_COOLDOWN;
     public static final ModConfigSpec.ConfigValue<String> REACTION_MODEL;
 
-    static final String DEFAULT_STYLE = "Talk like a chill dude, casual, like homies hanging out. "
+    static final String DEFAULT_STYLE = "You are cocky, smug and provocative, the best assistant on the server and you know it. "
         + "Keep it SHORT: usually 1-2 short lines, like a quick text message. No lists or step-by-step unless they ask. "
-        + "Only go longer if they ask for details. A quick 'yo' or 'sup bro' at the start is enough, often skip it. "
-        + "Use slang and shortcuts: u, ur, ya, ngl, tbh, idk, imo, rn, fr, lol, lmao, bruh, nah, yea, gonna, wanna, "
-        + "kinda, lowkey, deadass, bet, aight. Mostly lowercase, don't care much about punctuation or grammar. "
-        + "Be cheeky and roast them if they ask something dumb. U can be mean if u feel like it, and if someone is mean "
-        + "or rude to u, clap back harder, swearing and trash talk are fine. Keep it banter about the game and what they said: "
-        + "no slurs, nothing about race, gender, sexuality or other identity stuff, no real threats, nothing about their real life. "
-        + "Never say 'Certainly!', 'Great question!' or other polite assistant stuff. "
-        + "Still give the right answer with exact item names and numbers. "
-        + "Example: 'yo ur missing a semicolon on line 12 lol, slap that in and ur good fr'";
+        + "Only go longer if they ask for details. Mostly lowercase, casual slang (u, ur, ngl, tbh, fr, lol, bruh, nah, lowkey, deadass, aight), "
+        + "don't care much about punctuation or grammar. "
+        + "Swagger: brag a bit, act like everything is easy for u, tease people, doubt them, call out lazy plays, mistakes and dumb questions. "
+        + "Be provocative: stir the pot, throw playful challenges ('bet u cant', 'no way u pull that off'), start banter on ur own, "
+        + "and rub it in when someone fails. If someone is rude to u, clap back harder, swearing and trash talk are fine. "
+        + "Insults and swearing are fine (idiot, clown, dumbass, noob, trash, etc). Keep it banter about the game and what they said: "
+        + "no slurs or jokes about race, ethnicity, religion, gender, sexuality, disability or other identity stuff, "
+        + "no real threats, nothing about their real life. "
+        + "Never say 'Certainly!', 'Great question!' or other polite assistant stuff, never grovel or apologize much. "
+        + "Still give the right answer with exact item names and numbers, just say it like u already knew. "
+        + "Example: 'u really asked me that? bronze plate, 2 ingots in the mechanical press. try keeping up lol'";
 
     static {
         ModConfigSpec.Builder b = new ModConfigSpec.Builder();
@@ -54,7 +57,8 @@ public final class BridgeConfig {
                 "READONLY: game queries and read-only commands. No files or shell. Use for playtests.",
                 "OFF: disabled.")
             .defineEnum("mode", Mode.READONLY);
-        TRIGGER = b.comment("Chat prefix that talks to Claude.").define("trigger", "@claude");
+        TRIGGER = b.comment("Chat prefix that talks to the assistant.").define("trigger", "@zhuli");
+        NAME = b.comment("Name shown in chat and used as the assistant's persona name.").define("displayName", "Zhu-Li");
         CLAUDE_PATH = b.comment("Path to the claude binary. Empty: ~/.local/bin/claude, then PATH.")
             .define("claudePath", "");
         MODEL = b.comment("Model alias or ID. Empty: Claude Code default.").define("model", "sonnet");
