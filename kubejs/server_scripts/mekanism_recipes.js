@@ -386,4 +386,15 @@ ServerEvents.recipes(event => {
 
     // Thermal Evaporation Controller
     event.replaceInput({ id: 'mekanism:thermal_evaporation/controller' }, 'minecraft:bucket', 'oritech:processing_unit')
+
+    event.remove({ id: 'mekanism:thermal_evaporation/block' })
+    event.shaped('mekanism:thermal_evaporation_block', [
+        'ABA',
+        'BCB',
+        'ABA'
+    ], {
+        A: 'modern_industrialization:titanium_ingot',
+        B: 'alltheores:steel_ingot',
+        C: 'minecraft:copper_ingot'
+    }).id('144craft2:mekanism_recipes/minecraft/shaped/mekanism/thermal_evaporation_block')
 })
