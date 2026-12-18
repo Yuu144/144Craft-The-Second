@@ -103,10 +103,18 @@ final class Reactions {
 
     @SubscribeEvent(priority = EventPriority.LOWEST)
     public void onChat(net.neoforged.neoforge.event.ServerChatEvent e) {
-        if (e.isCanceled() || !BridgeConfig.REACT_CHAT.get()) return;
+        if (e.isCanceled()) return;
         String msg = e.getRawText();
         if (msg == null || msg.isBlank()) return;
-        if (msg.strip().toLowerCase(Locale.ROOT).startsWith(BridgeConfig.TRIGGER.get().toLowerCase(Locale.ROOT))) return;
+        if (msg.strip().toLowerCase(Locale.ROOT).startsWith(BridgeConfig.TRIGGER.get().toLowerCase(Locale.ROOT))) {
+            // direct message to the assistant: no reaction, but keep it in the shared log
+            Activity.add(name(e.getPlayer()) + " said to " + BridgeConfig.NAME.get() + ": " + msg.strip());
+            return;
+        }
+        if (!BridgeConfig.REACT_CHAT.get()) {
+            Activity.add(name(e.getPlayer()) + " said in chat: " + msg.strip());
+            return;
+        }
         offer(name(e.getPlayer()) + " said in chat: " + msg.strip(), name(e.getPlayer()));
     }
 
@@ -125,9 +133,6 @@ final class Reactions {
 
     // ---
 
-    private record Entry(long time, String text) {}
-
-    private final java.util.ArrayDeque<Entry> history = new java.util.ArrayDeque<>();
     private final java.util.Map<String, java.util.ArrayDeque<Long>> bursts = new java.util.HashMap<>();
 
     private void offer(String event) { offer(event, null); }
@@ -140,8 +145,8 @@ final class Reactions {
         boolean spam = count >= BridgeConfig.SPAM_COUNT.get();
         if (spam) event += "  [" + spammer + " sent " + count + " messages/commands in the last "
             + BridgeConfig.SPAM_WINDOW.get() + " seconds: that is spam]";
-        String context = recent(now);
-        record(now, event);
+        String context = Activity.recent();
+        Activity.add(event);
         if (server.getPlayerCount() == 0) return;
         long prev = last.get();
         if (now - prev < BridgeConfig.REACTION_COOLDOWN.get() * 1000L) return;
@@ -158,21 +163,6 @@ final class Reactions {
         while (!q.isEmpty() && q.peekFirst() < cutoff) q.removeFirst();
         if (bursts.size() > 200) bursts.values().removeIf(d -> d.isEmpty() || d.peekLast() < cutoff);
         return q.size();
-    }
-
-    private synchronized void record(long now, String text) {
-        history.addLast(new Entry(now, text.length() > 300 ? text.substring(0, 300) + "..." : text));
-        while (history.size() > 30) history.removeFirst();
-    }
-
-    private synchronized String recent(long now) {
-        StringBuilder sb = new StringBuilder();
-        for (Entry e : history) {
-            long age = (now - e.time()) / 1000;
-            if (age > 180) continue;
-            sb.append("- ").append(age).append("s ago: ").append(e.text()).append('\n');
-        }
-        return sb.toString();
     }
 
     private static String name(ServerPlayer p) { return p.getGameProfile().getName(); }
