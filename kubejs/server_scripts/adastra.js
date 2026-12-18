@@ -202,6 +202,14 @@ ServerEvents.recipes(event => {
         { name: 'leggings', piece: 'leggings' },
         { name: 'boots', piece: 'boots' }
     ]
+    const linerSheets = [
+        'tfmg:rubber_sheet',
+        'mekanism:hdpe_sheet',
+        'minecraft:dirt',
+        'minecraft:stone',
+        'minecraft:ender_pearl'
+    ]
+
     for (let tier = 1; tier <= 5; tier++) {
         liners.forEach(l => {
             const name = l.name, piece = l.piece
@@ -217,7 +225,7 @@ ServerEvents.recipes(event => {
                 'sequence': [
                     {
                         'type': 'create:deploying',
-                        'ingredients': [{ 'item': input }, { 'item': 'mekanism:hdpe_sheet' }],
+                        'ingredients': [{ 'item': input }, { 'item': linerSheets[tier - 1] }],
                         'results': [{ 'id': input }]
                     },
                     {
