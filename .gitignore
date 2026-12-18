@@ -43,5 +43,10 @@ addons/144craft-foundations/run/
 !addons/betterdarkness-sync/**
 addons/betterdarkness-sync/.gradle/
 addons/betterdarkness-sync/build/
+!addons/claude-bridge/
+!addons/claude-bridge/**
+addons/claude-bridge/.gradle/
+addons/claude-bridge/build/
+addons/claude-bridge/run/
 !disabled-mods/structure-generation-improver/
 !disabled-mods/structure-generation-improver/**
