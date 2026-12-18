@@ -88,13 +88,18 @@ public final class ClaudeBridge {
         String trigger = BridgeConfig.TRIGGER.get();
         String raw = e.getRawText();
         if (raw == null || !raw.toLowerCase(Locale.ROOT).startsWith(trigger.toLowerCase(Locale.ROOT))) return;
+        if (raw.length() > trigger.length() && Character.isLetterOrDigit(raw.charAt(trigger.length()))) return;
         String msg = raw.substring(trigger.length()).strip();
         handle(e.getPlayer(), msg);
     }
 
     @SubscribeEvent
     public void onCommands(RegisterCommandsEvent e) {
-        e.getDispatcher().register(Commands.literal("claude")
+        for (String name : new String[] {"zhuli", "claude"}) e.getDispatcher().register(command(name));
+    }
+
+    private static com.mojang.brigadier.builder.LiteralArgumentBuilder<CommandSourceStack> command(String name) {
+        return Commands.literal(name)
             .then(Commands.literal("status").executes(c -> {
                 c.getSource().sendSystemMessage(ClaudeRunner.prefix().append(
                     runner == null ? "not running (mode " + mode() + ")" : runner.status()));
@@ -109,7 +114,7 @@ public final class ClaudeBridge {
             .then(Commands.literal("reset").executes(c -> run(c.getSource(), "reset")))
             .then(Commands.literal("stop").executes(c -> run(c.getSource(), "stop")))
             .then(Commands.argument("message", StringArgumentType.greedyString())
-                .executes(c -> run(c.getSource(), StringArgumentType.getString(c, "message")))));
+                .executes(c -> run(c.getSource(), StringArgumentType.getString(c, "message"))));
     }
 
     private static int run(CommandSourceStack src, String msg) {

@@ -99,7 +99,7 @@ final class Reactions {
 
     private static final java.util.Set<String> PRIVATE_COMMANDS = java.util.Set.of(
         "msg", "tell", "w", "whisper", "teammsg", "tm", "r", "reply", "dm", "pm", "mail",
-        "login", "register", "l", "reg", "changepassword", "claude");
+        "login", "register", "l", "reg", "changepassword", "claude", "zhuli");
 
     @SubscribeEvent(priority = EventPriority.LOWEST)
     public void onChat(net.neoforged.neoforge.event.ServerChatEvent e) {

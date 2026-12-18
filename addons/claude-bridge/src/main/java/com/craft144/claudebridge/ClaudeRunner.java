@@ -237,7 +237,10 @@ final class ClaudeRunner {
 
     private String systemPrompt(String player, BridgeConfig.Mode mode) {
         StringBuilder sb = new StringBuilder();
-        sb.append("You are Claude, running inside the 144Craft Minecraft server (NeoForge 1.21.1 modpack) through the Claude Bridge mod.\n");
+        String nick = BridgeConfig.NAME.get();
+        sb.append("You are ").append(nick).append(", the assistant of the 144Craft Minecraft server (NeoForge 1.21.1 modpack), ")
+            .append("running through the Claude Bridge mod. ").append(nick).append(" is the name players know you by; ")
+            .append("you are Claude underneath, and if someone sincerely asks what you are, say so.\n");
         sb.append("You are talking to the player ").append(player).append(" through in-game chat.\n");
         sb.append("Your final reply is posted to Minecraft chat: plain text only, no markdown, no tables, no code blocks. ")
             .append("Keep it very short (1-2 lines) unless asked for detail. Use item display names, add IDs only when useful.\n");
@@ -308,7 +311,7 @@ final class ClaudeRunner {
     }
 
     static MutableComponent prefix() {
-        return Component.literal("[Claude] ").withStyle(ChatFormatting.GOLD);
+        return Component.literal("[" + BridgeConfig.NAME.get() + "] ").withStyle(ChatFormatting.GOLD);
     }
 
     static String claudeBinary() {
