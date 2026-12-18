@@ -388,7 +388,7 @@ ServerEvents.recipes(event => {
     event.replaceInput({ id: 'mekanism:thermal_evaporation/controller' }, 'minecraft:bucket', 'oritech:processing_unit')
 
     event.remove({ id: 'mekanism:thermal_evaporation/block' })
-    event.shaped('mekanism:thermal_evaporation_block', [
+    event.shaped('4x mekanism:thermal_evaporation_block', [
         'ABA',
         'BCB',
         'ABA'
