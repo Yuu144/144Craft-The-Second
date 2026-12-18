@@ -307,15 +307,16 @@ ServerEvents.recipes(event => {
     event.remove({ output: 'mekanism:pressurized_reaction_chamber' })
     event.shaped('mekanism:pressurized_reaction_chamber', [
         'ABA',
-        'CDC',
-        'EFE'
+        'CDE',
+        'FGF'
     ], {
         A: 'mekanism:steel_casing',
         B: 'mekanism:advanced_control_circuit',
         C: 'modern_industrialization:stainless_steel_large_plate',
         D: 'modern_industrialization:annealed_copper_double_ingot',
-        E: 'modern_industrialization:advanced_upgrade',
-        F: 'modern_industrialization:electronic_circuit_board'
+        E: 'modern_industrialization:titanium_large_plate',
+        F: 'modern_industrialization:advanced_upgrade',
+        G: 'modern_industrialization:electronic_circuit_board'
     }).id('144craft2:mekanism_recipes/minecraft/shaped/mekanism/pressurized_reaction_chamber')
 
     event.remove({ id: 'mekanism:upgrade/speed' })
