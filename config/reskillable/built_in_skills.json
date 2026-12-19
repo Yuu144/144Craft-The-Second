@@ -10,13 +10,13 @@
         {
           "attribute": "minecraft:player.block_break_speed",
           "operation": "ADDITION",
-          "amountPerStep": 0.15,
-          "perkStep": 5
+          "amountPerStep": 0.05,
+          "perkStep": 4
         }
       ],
       "perkOperation": null,
       "perkAmountPerStep": null,
-      "perkStep": 5
+      "perkStep": 4
     },
     {
       "skill": "gathering",
@@ -24,7 +24,14 @@
       "displayName": "",
       "enabled": true,
       "icon": "",
-      "perkAttributes": null,
+      "perkAttributes": [
+        {
+          "attribute": "minecraft:generic.luck",
+          "operation": "MULTIPLY_TOTAL",
+          "amountPerStep": 0.05,
+          "perkStep": 5
+        }
+      ],
       "perkOperation": null,
       "perkAmountPerStep": null,
       "perkStep": 5
@@ -90,7 +97,14 @@
       "displayName": "",
       "enabled": true,
       "icon": "",
-      "perkAttributes": null,
+      "perkAttributes": [
+        {
+          "attribute": "apothic_attributes:experience_gained",
+          "operation": "MULTIPLY_TOTAL",
+          "amountPerStep": 0.05,
+          "perkStep": 5
+        }
+      ],
       "perkOperation": null,
       "perkAmountPerStep": null,
       "perkStep": 5
