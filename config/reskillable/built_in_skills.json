@@ -8,6 +8,12 @@
       "icon": "",
       "perkAttributes": [
         {
+          "attribute": "minecraft:player.block_break_speed",
+          "operation": "MULTIPLY_TOTAL",
+          "amountPerStep": 0.05,
+          "perkStep": 5
+        },
+        {
           "attribute": "minecraft:player.block_interaction_range",
           "operation": "ADDITION",
           "amountPerStep": 1,
@@ -43,6 +49,12 @@
       "enabled": true,
       "icon": "",
       "perkAttributes": [
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "MULTIPLY_TOTAL",
+          "amountPerStep": 0.05,
+          "perkStep": 5
+        },
         {
           "attribute": "minecraft:player.entity_interaction_range",
           "operation": "ADDITION",
@@ -107,6 +119,12 @@
       "enabled": true,
       "icon": "",
       "perkAttributes": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "operation": "MULTIPLY_TOTAL",
+          "amountPerStep": 0.05,
+          "perkStep": 5
+        },
         {
           "attribute": "apothic_attributes:dodge_chance",
           "operation": "ADDITION",
