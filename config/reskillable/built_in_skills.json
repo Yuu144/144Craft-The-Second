@@ -53,7 +53,14 @@
       "displayName": "",
       "enabled": true,
       "icon": "",
-      "perkAttributes": null,
+      "perkAttributes": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "operation": "ADDITION",
+          "amountPerStep": 0.5,
+          "perkStep": 5
+        }
+      ],
       "perkOperation": null,
       "perkAmountPerStep": null,
       "perkStep": 5
@@ -102,12 +109,12 @@
           "attribute": "apothic_attributes:experience_gained",
           "operation": "MULTIPLY_TOTAL",
           "amountPerStep": 0.05,
-          "perkStep": 5
+          "perkStep": 4
         }
       ],
       "perkOperation": null,
       "perkAmountPerStep": null,
-      "perkStep": 5
+      "perkStep": 4
     }
   ]
 }
