@@ -8,10 +8,10 @@
       "icon": "",
       "perkAttributes": [
         {
-          "attribute": "minecraft:player.block_break_speed",
+          "attribute": "minecraft:player.block_interaction_range",
           "operation": "ADDITION",
-          "amountPerStep": 0.05,
-          "perkStep": 4
+          "amountPerStep": 1,
+          "perkStep": 32
         }
       ],
       "perkOperation": null,
@@ -42,7 +42,14 @@
       "displayName": "",
       "enabled": true,
       "icon": "",
-      "perkAttributes": null,
+      "perkAttributes": [
+        {
+          "attribute": "minecraft:player.entity_interaction_range",
+          "operation": "ADDITION",
+          "amountPerStep": 1,
+          "perkStep": 32
+        }
+      ],
       "perkOperation": null,
       "perkAmountPerStep": null,
       "perkStep": 5
@@ -57,8 +64,14 @@
         {
           "attribute": "minecraft:generic.armor",
           "operation": "ADDITION",
-          "amountPerStep": 0.5,
+          "amountPerStep": 1,
           "perkStep": 5
+        },
+        {
+          "attribute": "minecraft:generic.max_health",
+          "operation": "ADDITION",
+          "amountPerStep": 2,
+          "perkStep": 32
         }
       ],
       "perkOperation": null,
@@ -93,7 +106,14 @@
       "displayName": "",
       "enabled": true,
       "icon": "",
-      "perkAttributes": null,
+      "perkAttributes": [
+        {
+          "attribute": "apothic_attributes:dodge_chance",
+          "operation": "ADDITION",
+          "amountPerStep": 0.01,
+          "perkStep": 32
+        }
+      ],
       "perkOperation": null,
       "perkAmountPerStep": null,
       "perkStep": 5
@@ -110,6 +130,12 @@
           "operation": "MULTIPLY_TOTAL",
           "amountPerStep": 0.05,
           "perkStep": 4
+        },
+        {
+          "attribute": "apothic_attributes:experience_gained",
+          "operation": "MULTIPLY_TOTAL",
+          "amountPerStep": 0.05,
+          "perkStep": 32
         }
       ],
       "perkOperation": null,
