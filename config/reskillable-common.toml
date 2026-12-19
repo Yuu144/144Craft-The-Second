@@ -44,7 +44,7 @@ defenseAttribute = "minecraft:generic.armor"
 defenseOperation = "MULTIPLY_TOTAL"
 # Default: 0.15
 # Range: 0.0 ~ 10.0
-armorBonus = 0.15
+armorBonus = 0.0
 #The registry ID of the attribute to use for the Agility skill.
 agilityAttribute = "minecraft:generic.movement_speed"
 #Operation for the Agility skill perk. Valid: ADDITION, MULTIPLY_BASE, MULTIPLY_TOTAL
