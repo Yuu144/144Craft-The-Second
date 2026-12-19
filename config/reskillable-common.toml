@@ -37,7 +37,7 @@ attackAttribute = "minecraft:generic.attack_damage"
 attackOperation = "MULTIPLY_TOTAL"
 # Default: 0.15
 # Range: 0.0 ~ 10.0
-attackDamageBonus = 0.15
+attackDamageBonus = 0.0
 #The registry ID of the attribute to use for the Defense skill.
 defenseAttribute = "minecraft:generic.armor"
 #Operation for the Defense skill perk. Valid: ADDITION, MULTIPLY_BASE, MULTIPLY_TOTAL
@@ -51,7 +51,7 @@ agilityAttribute = "minecraft:generic.movement_speed"
 agilityOperation = "MULTIPLY_TOTAL"
 # Default: 0.05
 # Range: 0.0 ~ 1.0
-"Agility bonus" = 0.05
+"Agility bonus" = 0.0
 #The registry ID of the attribute to use for the Magic skill (e.g. 'modid:spell_power')
 magicAttribute = "minecraft:generic.luck"
 #Operation for the Magic skill perk. Valid: ADDITION, MULTIPLY_BASE, MULTIPLY_TOTAL
@@ -68,7 +68,7 @@ buildingOperation = "ADDITION"
 "Building Bonus" = 0.25
 # Default: 0.25
 # Range: 0.0 ~ 5.0
-miningSpeedMultiplier = 0.25
+miningSpeedMultiplier = 0.0
 # Default: 0.25
 # Range: 0.0 ~ 1.0
 "Farming Bonus" = 0.25
