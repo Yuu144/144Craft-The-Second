@@ -10,7 +10,7 @@
         {
           "attribute": "minecraft:player.block_break_speed",
           "operation": "ADDITION",
-          "amountPerStep": 0.05,
+          "amountPerStep": 0.15,
           "perkStep": 5
         }
       ],
