@@ -55,7 +55,7 @@ ServerEvents.recipes(event => {
         E: 'kubejs:teflon_powder',
         B: 'ad_astra:gas_tank',
         C: 'modern_industrialization:cadmium_rod',
-        D: 'oritech:reinforced_carbon_sheet',
+        D: 'modern_industrialization:stainless_steel_plate',
         A: 'modern_industrialization:steel_large_plate'
     }).id('144craft2:ad_astra/minecraft/shaped/ad_astra/steel_tank')
 
@@ -69,6 +69,17 @@ ServerEvents.recipes(event => {
         B: 'oritech:reinforced_carbon_sheet',
         C: 'modern_industrialization:steel_large_plate'
     }).id('144craft2:ad_astra/minecraft/shaped/ad_astra/rocket_nose_cone')
+
+    event.remove({ id: 'ad_astra:engine_frame' })
+    event.shaped('ad_astra:engine_frame', [
+        'AAA',
+        'CBC',
+        'AAA'
+    ], {
+        A: 'modern_industrialization:chromium_plate',
+        B: 'modern_industrialization:electronic_circuit',
+        C: 'modern_industrialization:stainless_steel_plate'
+    }).id('144craft2:ad_astra/minecraft/shaped/ad_astra/engine_frame')
 
     // Space suit
     event.remove({ id: 'ad_astra:space_helmet' })
