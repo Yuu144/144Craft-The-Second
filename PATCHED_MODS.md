@@ -111,14 +111,13 @@ Check this file before updating or reinstalling patched mods. Keep all retained 
 - Patched SHA-256: `490add9c1a55be2769fd114657802df621ac6364a39ba77b907b30106a335bda`.
 
 
-## Ad Astra tier-rockets-1 - DO NOT UPDATE
+## Ad Astra tier-rockets-1 - REVERTED 2026-12-20
 
-- Mod: Ad Astra 1.21.1-1.16.26 NeoForge. Installed: mods/adastra-1.21.1-1.16.26-neoforge.jar. Client and server.
+- Mod: Ad Astra 1.21.1-1.16.26 NeoForge. Patch reverted on client and server: the original JAR is installed again (SHA256 b8d1441e284db2e1e8ce5ffe739452633c90725312e476db8d8a0a4b64126856). Reason: too many small bugs. Archive kept for reference only. Not a patched mod anymore, may be updated normally.
 - Purpose: per-tier rocket tank and launch cost for Tier 1-4 (T1 5000/4000, T2 5000/5000, T3 6000/6000, T4 7000/7000 mB; cryo cost half). Tier 5+ (Adastraplanets) unchanged by the patch; their values are set by KubeJS datapack files. Item form tank (VehicleItem) patched too.
 - Archive: patched-mods/adastra/1.21.1-1.16.26-neoforge/. Original: original.jar; patched: tier-rockets-1/patched.jar.
 - Source, build and restore: tier-rockets-1/README.md, PatchAdAstra.java, build.ps1, install.ps1, lib/, SHA256SUMS.
 - Original SHA256: b8d1441e284db2e1e8ce5ffe739452633c90725312e476db8d8a0a4b64126856.
 - Patched SHA256: c25af8c4cf5b35c4d65226ecc453114a1b7e2a744b300670427192e3475fd69f.
-- Tested on client. Server restore: copy patched-mods/adastra/1.21.1-1.16.26-neoforge/original.jar over the installed JAR.
-- DO NOT UPDATE until checked or reapplied.
+- Server restore (done): copy patched-mods/adastra/1.21.1-1.16.26-neoforge/original.jar over the installed JAR.
 
