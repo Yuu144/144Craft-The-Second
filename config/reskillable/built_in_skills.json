@@ -6,10 +6,23 @@
       "displayName": "",
       "enabled": true,
       "icon": "",
-      "perkAttributes": null,
+      "perkAttributes": [
+        {
+          "attribute": "minecraft:player.block_break_speed",
+          "operation": "MULTIPLY_TOTAL",
+          "amountPerStep": 0.05,
+          "perkStep": 5
+        },
+        {
+          "attribute": "minecraft:player.block_interaction_range",
+          "operation": "ADDITION",
+          "amountPerStep": 1,
+          "perkStep": 32
+        }
+      ],
       "perkOperation": null,
       "perkAmountPerStep": null,
-      "perkStep": 5
+      "perkStep": 4
     },
     {
       "skill": "gathering",
@@ -17,7 +30,14 @@
       "displayName": "",
       "enabled": true,
       "icon": "",
-      "perkAttributes": null,
+      "perkAttributes": [
+        {
+          "attribute": "minecraft:generic.luck",
+          "operation": "MULTIPLY_TOTAL",
+          "amountPerStep": 0.05,
+          "perkStep": 5
+        }
+      ],
       "perkOperation": null,
       "perkAmountPerStep": null,
       "perkStep": 5
@@ -28,7 +48,20 @@
       "displayName": "",
       "enabled": true,
       "icon": "",
-      "perkAttributes": null,
+      "perkAttributes": [
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "operation": "MULTIPLY_TOTAL",
+          "amountPerStep": 0.05,
+          "perkStep": 5
+        },
+        {
+          "attribute": "minecraft:player.entity_interaction_range",
+          "operation": "ADDITION",
+          "amountPerStep": 1,
+          "perkStep": 32
+        }
+      ],
       "perkOperation": null,
       "perkAmountPerStep": null,
       "perkStep": 5
@@ -39,7 +72,20 @@
       "displayName": "",
       "enabled": true,
       "icon": "",
-      "perkAttributes": null,
+      "perkAttributes": [
+        {
+          "attribute": "minecraft:generic.armor",
+          "operation": "ADDITION",
+          "amountPerStep": 1,
+          "perkStep": 5
+        },
+        {
+          "attribute": "minecraft:generic.max_health",
+          "operation": "ADDITION",
+          "amountPerStep": 2,
+          "perkStep": 32
+        }
+      ],
       "perkOperation": null,
       "perkAmountPerStep": null,
       "perkStep": 5
@@ -72,7 +118,20 @@
       "displayName": "",
       "enabled": true,
       "icon": "",
-      "perkAttributes": null,
+      "perkAttributes": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "operation": "MULTIPLY_TOTAL",
+          "amountPerStep": 0.05,
+          "perkStep": 5
+        },
+        {
+          "attribute": "apothic_attributes:dodge_chance",
+          "operation": "ADDITION",
+          "amountPerStep": 0.01,
+          "perkStep": 32
+        }
+      ],
       "perkOperation": null,
       "perkAmountPerStep": null,
       "perkStep": 5
@@ -83,10 +142,23 @@
       "displayName": "",
       "enabled": true,
       "icon": "",
-      "perkAttributes": null,
+      "perkAttributes": [
+        {
+          "attribute": "apothic_attributes:experience_gained",
+          "operation": "MULTIPLY_TOTAL",
+          "amountPerStep": 0.05,
+          "perkStep": 4
+        },
+        {
+          "attribute": "apothic_attributes:experience_gained",
+          "operation": "MULTIPLY_TOTAL",
+          "amountPerStep": 0.05,
+          "perkStep": 32
+        }
+      ],
       "perkOperation": null,
       "perkAmountPerStep": null,
-      "perkStep": 5
+      "perkStep": 4
     }
   ]
 }
