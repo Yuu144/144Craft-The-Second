@@ -198,7 +198,7 @@ ServerEvents.recipes(event => {
         type: 'oritech:atomic_forge',
         ingredients: [
             { item: 'oritech:super_ai_chip' },
-            { item: 'oritech:adamant_ingot' },
+            { item: 'modern_industrialization:processing_unit' },
             { item: 'bigreactors:blutonium_ingot' }
         ],
         results: [{ id: 'oritech:heisenberg_compensator', count: 1 }]
@@ -208,7 +208,7 @@ ServerEvents.recipes(event => {
         type: 'oritech:atomic_forge',
         ingredients: [
             { item: 'oritech:unholy_intelligence' },
-            { item: 'oritech:adamant_ingot' },
+            { item: 'modern_industrialization:processing_unit' },
             { item: 'bigreactors:blutonium_ingot' }
         ],
         results: [{ id: 'oritech:heisenberg_compensator', count: 1 }]
