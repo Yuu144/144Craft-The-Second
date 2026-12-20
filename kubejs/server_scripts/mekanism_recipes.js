@@ -183,7 +183,7 @@ ServerEvents.recipes(event => {
         'GPG',
         'LCL'
     ], {
-        L: 'alltheores:lead_plate',
+        L: 'kubejs:enderium_large_plate',
         E: 'mekanism:elite_control_circuit',
         P: 'modern_industrialization:steel_large_plate',
         G: 'alltheores:steel_gear',
