@@ -1,0 +1,35 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "adastraplanets:rocket_enabled",
+      "rocket": "adastraplanets:tier_7_rocket"
+    }
+  ],
+  "tier": 7,
+  "fuel": "adastraplanets:tier_7_rocket_fuel",
+  "fuel_capacity": 12000,
+  "launch_cost": 12000,
+  "efficient_fuel": "ad_astra:efficient_fuel",
+  "efficient_launch_cost": 4800,
+  "acceleration": 0.006,
+  "max_speed": 1.2,
+  "riding_offset": 9.1125,
+  "launch_pads": "#adastraplanets:large_launch_pads",
+  "exhausts": [
+    {
+      "x": 0,
+      "z": 0,
+      "size": 1
+    },
+    {
+      "x": -2.0625,
+      "z": 0,
+      "size": 0.6
+    },
+    {
+      "x": 2.0625,
+      "z": 0,
+      "size": 0.6
+    }
+  ]
+}
