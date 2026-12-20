@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "kubejs:item/u_pf_bucket"
+    "layer0": "kubejs:item/uranium_plasma_bucket"
   }
 }

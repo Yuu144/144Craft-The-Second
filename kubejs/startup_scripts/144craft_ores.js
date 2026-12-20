@@ -81,8 +81,8 @@ StartupEvents.registry('fluid', event => {
     // liquid plutonium
     event.create('liquid_plutonium', 'thin').tint(0x1F8A70).displayName('Liquid Plutonium').noBlock()
 
-    // U-PF
-    event.create('u_pf', 'thin')
+    // Uranium Plasma
+    event.create('uranium_plasma', 'thin')
         .stillTexture('modern_industrialization:fluid/helium_plasma_still')
         .flowingTexture('modern_industrialization:fluid/helium_plasma_still')
         .tint(0xB6FF7A)
