@@ -160,7 +160,7 @@ ServerEvents.recipes(event => {
                 item: 'cataclysm:cursium_ingot'
             },
             {
-                item: 'cataclysm_spellbooks:abyssal_rune'
+                item: 'quark:diamond_heart'
             },
             {
                 item: 'cataclysm:cursium_ingot'
