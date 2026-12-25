@@ -23,8 +23,14 @@
   "Structure blacklist": [
     "minecraft.*",
     "dungeons_arise:wishing_well",
+    "dungeons_arise:kisegi_sanctuary",
+    "dungeons_arise:keep_kayra",
+    "dungeons_arise:bathhouse",
     "dungeons_arise:ceryneian_hind",
     "wythers:baobab_savanna",
+    "wythers:baobab_dry_tropical_forest",
+    "wythers:baobab_tropical_forest",
+    "wythers:banyan_sparse_jungle",
     "ec_ad:big_crater"
   ],
   "Foundation blacklist": [],
