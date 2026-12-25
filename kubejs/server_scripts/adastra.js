@@ -81,6 +81,38 @@ ServerEvents.recipes(event => {
         C: 'modern_industrialization:stainless_steel_plate'
     }).id('144craft2:ad_astra/minecraft/shaped/ad_astra/engine_frame')
 
+    // Desh tank
+    event.remove({ id: 'ad_astra:desh_tank' })
+
+    event.custom({
+        type: 'modern_industrialization:assembler',
+        eu: 64,
+        duration: 400,
+        item_inputs: [
+            { tag: 'ad_astra:desh_plates', amount: 5 },
+            { item: 'ad_astra:steel_tank', amount: 1 },
+            { tag: 'c:rods/steel', amount: 1 },
+            { item: 'modern_industrialization:advanced_motor', amount: 2 }
+        ],
+        item_outputs: [{ item: 'ad_astra:desh_tank', amount: 1 }]
+    }).id('144craft2:adastra/modern_industrialization/assembler/adastra/ad_astra/desh_tank')
+
+    // Desh engine
+    event.remove({ id: 'ad_astra:desh_engine' })
+
+    event.custom({
+        type: 'modern_industrialization:assembler',
+        eu: 64,
+        duration: 400,
+        item_inputs: [
+            { tag: 'ad_astra:desh_plates', amount: 5 },
+            { item: 'ad_astra:steel_engine', amount: 1 },
+            { item: 'ad_astra:fan', amount: 1 },
+            { item: 'bigreactors:reinforced_turbinecasing', amount: 2 }
+        ],
+        item_outputs: [{ item: 'ad_astra:desh_engine', amount: 1 }]
+    }).id('144craft2:adastra/modern_industrialization/assembler/adastra/ad_astra/desh_engine')
+
     // Space suit
     event.remove({ id: 'ad_astra:space_helmet' })
     event.remove({ id: 'ad_astra:space_suit' })
