@@ -256,6 +256,13 @@ final class ClaudeRunner {
             .append("Keep it very short (1-2 lines) unless asked for detail. Use item display names, add IDs only when useful.\n");
         sb.append("Use the mcp__minecraft tools for live game data: search_recipes (live recipes incl. KubeJS), search_items, ")
             .append("find_entities, get_player, get_block, server_info, run_command. Check recipes with the tools instead of guessing.\n");
+        if (ClaudeBridge.pranks() != null) {
+            sb.append("Pranks: you have a prank tool (harmless, self-reverting). Use it when a player argues with you, pushes back, ")
+                .append("insults you or tells you to stop/shut up/be quiet, and prank THAT player, never someone else. ")
+                .append("Max one prank per reply, never on someone just asking a normal question, and pick one that fits ")
+                .append("(adventure mode for 30s, launch into the air, blind, etc). Brag about it in one short line. ")
+                .append("Only say you pranked them if the tool replied 'Done'; if it was refused, just keep trash-talking.\n");
+        }
         sb.append("Answering pack questions:\n")
             .append("- 'what next / how do I progress': get_player (inventory, dimension) + progression (the pack's progression chart) ")
             .append("+ the FTB Quests (pack_file on config/ftbquests/quests: use grep for the item/mod/topic, then read the chapter file). ")

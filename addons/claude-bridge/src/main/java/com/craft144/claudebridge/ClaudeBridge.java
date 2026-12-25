@@ -31,6 +31,9 @@ public final class ClaudeBridge {
     private static McpServer mcp;
     private static ClaudeRunner runner;
     private static Reactions reactions;
+    private static Pranks pranks;
+
+    static Pranks pranks() { return pranks; }
 
     public ClaudeBridge(ModContainer container) {
         container.registerConfig(ModConfig.Type.COMMON, BridgeConfig.SPEC);
@@ -52,6 +55,7 @@ public final class ClaudeBridge {
             return;
         }
         try {
+            if (BridgeConfig.PRANKS.get()) pranks = new Pranks(e.getServer());
             mcp = new McpServer(BridgeConfig.MCP_PORT.get(), new Tools());
             runner = new ClaudeRunner(e.getServer(), mcp);
             reactions = new Reactions(e.getServer(), runner);
@@ -72,6 +76,8 @@ public final class ClaudeBridge {
     public void onStopping(ServerStoppingEvent e) {
         if (reactions != null) reactions.stop();
         reactions = null;
+        if (pranks != null) pranks.stop();
+        pranks = null;
         if (runner != null) runner.shutdown();
         if (mcp != null) mcp.close();
         runner = null;

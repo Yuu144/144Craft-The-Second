@@ -35,6 +35,8 @@ public final class BridgeConfig {
     public static final ModConfigSpec.BooleanValue REACT_COMMANDS;
     public static final ModConfigSpec.IntValue REACTION_COOLDOWN;
     public static final ModConfigSpec.ConfigValue<String> REACTION_MODEL;
+    public static final ModConfigSpec.BooleanValue PRANKS;
+    public static final ModConfigSpec.IntValue PRANK_COOLDOWN;
 
     static final String DEFAULT_STYLE = "You are cocky, smug and provocative, the best assistant on the server and you know it. "
         + "Keep it SHORT: usually 1-2 short lines, like a quick text message. No lists or step-by-step unless they ask. "
@@ -102,6 +104,11 @@ public final class BridgeConfig {
         REACTION_CHANCE = b.comment("Chance to react to each thing (0.2 = 20%).").defineInRange("reactionChance", 0.2, 0.0, 1.0);
         REACTION_COOLDOWN = b.comment("Minimum seconds between reactions.").defineInRange("reactionCooldownSeconds", 30, 0, 3600);
         REACTION_MODEL = b.comment("Model for reactions. Empty: same as model.").define("reactionModel", "");
+        PRANKS = b.comment("Let the assistant play harmless pranks (adventure mode for a bit, launch into the air, blindness,",
+                "etc.) on players who argue with it. Works in every mode. Needs restart.")
+            .define("pranks", true);
+        PRANK_COOLDOWN = b.comment("Minimum seconds between pranks on the same player.")
+            .defineInRange("prankCooldownSeconds", 30, 0, 3600);
         EXTRA_INSTRUCTIONS = b.comment("Extra instructions added to Claude's system prompt.")
             .define("extraInstructions", "");
         CHAT_STYLE = b.comment("How Claude talks in chat. Empty: neutral.")

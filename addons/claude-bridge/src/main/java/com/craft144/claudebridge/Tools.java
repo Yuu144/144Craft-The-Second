@@ -111,6 +111,18 @@ final class Tools {
                 prop("command", "string", "Command without the leading slash"),
                 prop("as_player", "string", "Run as this player (their position and dimension)")),
             "command"));
+        if (ClaudeBridge.pranks() != null) {
+            a.add(tool("prank",
+                "Play a harmless, self-reverting prank on a player who is arguing with you, insulting you or telling you "
+                    + "to shut up. One prank per message, never on someone who just asks a normal question. Returns 'Done: ...' "
+                    + "or 'Refused: ...'. Pranks:\n" + Pranks.HELP,
+                schema(
+                    prop("player", "string", "Exact name of the online player to prank"),
+                    prop("prank", "string", "adventure, launch, blind, dizzy, slow, glow, spin, scare, zap, hotbar or title"),
+                    prop("seconds", "integer", "adventure only: duration in seconds (default 30, max 60)"),
+                    prop("text", "string", "title only: the text to show (max 40 chars)")),
+                "player", "prank"));
+        }
         PackTools.addTo(a);
         return a;
     }
@@ -129,6 +141,11 @@ final class Tools {
             case "get_player" -> onServer(s, () -> getPlayer(s, args));
             case "get_block" -> onServer(s, () -> getBlock(s, args));
             case "run_command" -> runCommand(s, args);
+            case "prank" -> {
+                Pranks pr = ClaudeBridge.pranks();
+                if (pr == null) throw new IllegalStateException("Pranks are disabled");
+                yield onServer(s, () -> pr.run(args));
+            }
             default -> {
                 String r = PackTools.call(name, args);
                 if (r == null) throw new IllegalArgumentException("Unknown tool: " + name);
