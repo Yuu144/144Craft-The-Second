@@ -169,6 +169,40 @@ ServerEvents.recipes(event => {
         b: '#c:gems/diamond'
     }).id('144craft2:oritech/minecraft/shaped/oritech/adamant_ingot')
 
+    // Adamant Alloy
+    event.remove({ id: 'oritech:foundry/alloy/adamant' })
+    event.custom({
+        type: 'oritech:foundry',
+        time: 80,
+        ingredients: [
+            { tag: 'c:gems/diamond' },
+            { item: 'alltheores:enderium_ingot' }
+        ],
+        results: [{ id: 'oritech:adamant_ingot', count: 1 }]
+    }).id('144craft2:oritech/foundry/alloy/adamant')
+
+    // Adamant Mixing
+    event.remove({ id: 'oritech:mixing/compat/create/adamant' })
+    event.custom({
+        type: 'create:mixing',
+        ingredients: [
+            { tag: 'c:gems/diamond' },
+            { item: 'alltheores:enderium_ingot' }
+        ],
+        results: [{ id: 'oritech:adamant_ingot' }],
+        heat_requirement: 'heated'
+    }).id('144craft2:oritech/mixing/create/adamant')
+
+    // Adamant Dust Infusing
+    event.remove({ id: 'oritech:compat/mekanism/infusing/adamant_dust' })
+    event.custom({
+        type: 'mekanism:metallurgic_infusing',
+        item_input: { item: 'alltheores:enderium_ingot', count: 1 },
+        chemical_input: { chemical: 'mekanism:diamond', amount: 10 },
+        output: { id: 'oritech:adamant_dust', count: 1 },
+        per_tick_usage: false
+    }).id('144craft2:oritech/mekanism/infusing/adamant_dust')
+
     // Enderium
     event.custom({
         type: 'oritech:atomic_forge',
