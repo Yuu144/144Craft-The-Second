@@ -80,7 +80,7 @@ ServerEvents.recipes(event => {
     }).id("144craft2:ae2/controller")
 
     event.custom({
-        type: 'modern_industrialization:assembler',
+        type: 'modern_industrialization:circuit_assembler',
         eu: 48,
         duration: 400,
         item_inputs: [
