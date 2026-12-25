@@ -30,16 +30,19 @@ ServerEvents.recipes(event => {
         ]
     }).id('144craft2:extreme_reactors/dndesires/hydraulic_compacting/bigreactors/graphite_ingot')
 
-    event.shaped('bigreactors:reprocessorcontroller', [
-        'AEA',
-        'BDB',
-        'ACA'
-    ], {
-        A: 'bigreactors:reprocessorcasing',
-        B: 'bigreactors:cyanite_ingot',
-        C: 'create:precision_mechanism',
-        D: 'create:railway_casing',
-        E: 'minecraft:comparator'
-    }).id('144craft2:extreme_reactors/minecraft/shaped/bigreactors/reprocessorcontroller')
+    // Reprocessor controller
+    event.custom({
+        type: 'modern_industrialization:assembler',
+        eu: 64,
+        duration: 400,
+        item_inputs: [
+            { item: 'bigreactors:reprocessorcasing', amount: 4 },
+            { item: 'bigreactors:cyanite_ingot', amount: 2 },
+            { item: 'createmechanisms:advanced_precision_mechanism', amount: 1 },
+            { item: 'create:railway_casing', amount: 1 },
+            { item: 'adastraplanets:pallorite_plate', amount: 1 }
+        ],
+        item_outputs: [{ item: 'bigreactors:reprocessorcontroller', amount: 1 }]
+    }).id('144craft2:extreme_reactors/modern_industrialization/assembler/bigreactors/reprocessorcontroller')
 
 })
