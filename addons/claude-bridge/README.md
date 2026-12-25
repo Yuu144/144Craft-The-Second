@@ -25,6 +25,15 @@ chance becomes `spamReactionChance` (70%, still limited by the cooldown).
 
 Reactions get only the mod's game tools, no session. Test: `/claude react <text>` (ops/console).
 
+## Pranks
+
+When a player argues with Zhu-Li, insults him or tells him to shut up, he can use the `prank` tool
+(all modes, also in reactions). Fixed menu, harmless, self-reverting: `adventure` (30s, survival
+players only), `launch` (up to 10 blocks up, needs room and health), `blind`, `dizzy`, `slow`,
+`glow`, `spin`, `scare`, `zap` (visual lightning), `hotbar`, `title`. Config: `pranks`,
+`prankCooldownSeconds` (per player). Adventure mode is restored on timeout, login and server stop
+(pending reverts are kept in `.claudebridge/pranks.txt`).
+
 ## How it works
 
 - `claude -p` (Claude Code CLI) runs per request with the subscription login of the server user.
@@ -46,6 +55,7 @@ Reactions get only the mod's game tools, no session. Test: `/claude react <text>
 | `run_command` | Commands with output (READONLY: only `readOnlyCommands`) |
 | `progression` | `PROGRESSION.canvas` as sections, cards and arrows |
 | `list_mods`, `mod_jar` | Mod list; files inside mod jars, `.class` summaries |
+| `prank` | Harmless pranks on players who argue with him |
 | `pack_file` | Read-only pack files from `readablePackPaths` |
 
 ## Modes (`config/claudebridge-common.toml`)
