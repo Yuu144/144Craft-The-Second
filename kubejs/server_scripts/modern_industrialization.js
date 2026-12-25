@@ -267,7 +267,7 @@ event.remove({ id: 'modern_industrialization:materials/centrifuge/manganese_crus
     event.remove({ output: 'modern_industrialization:electronic_circuit', type: 'modern_industrialization:assembler' })
     event.custom({
         type: 'modern_industrialization:circuit_assembler',
-        eu: 8,
+        eu: 256,
         duration: 200,
         item_inputs: [
             { item: 'modern_industrialization:analog_circuit', amount: 4 },
@@ -285,7 +285,7 @@ event.remove({ id: 'modern_industrialization:materials/centrifuge/manganese_crus
     event.remove({ output: 'modern_industrialization:digital_circuit', type: 'modern_industrialization:assembler' })
     event.custom({
         type: 'modern_industrialization:circuit_assembler',
-        eu: 8,
+        eu: 512,
         duration: 200,
         item_inputs: [
             { item: 'modern_industrialization:electronic_circuit', amount: 4 },
@@ -319,7 +319,7 @@ event.remove({ id: 'modern_industrialization:materials/centrifuge/manganese_crus
     event.remove({ output: 'modern_industrialization:quantum_circuit', type: 'modern_industrialization:assembler' })
     event.custom({
         type: 'modern_industrialization:circuit_assembler',
-        eu: 8,
+        eu: 1024,
         duration: 200,
         item_inputs: [
             { item: 'modern_industrialization:processing_unit', amount: 4 },
@@ -334,7 +334,7 @@ event.remove({ id: 'modern_industrialization:materials/centrifuge/manganese_crus
     event.remove({ id: 'modern_industrialization:electric_age/circuit/assembler/quantum_circuit_board' })
     event.custom({
         type: 'modern_industrialization:circuit_assembler',
-        eu: 64,
+        eu: 1024,
         duration: 2000,
         item_inputs: [
             { item: 'modern_industrialization:superconductor_cable', amount: 12 },
