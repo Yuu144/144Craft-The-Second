@@ -81,7 +81,7 @@ ServerEvents.recipes(event => {
 
     event.custom({
         type: 'modern_industrialization:assembler',
-        eu: 64,
+        eu: 48,
         duration: 400,
         item_inputs: [
             { item: 'tfmg:unfinished_insulator', amount: 2 },
