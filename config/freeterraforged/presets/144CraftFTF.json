@@ -137,7 +137,7 @@
     "mountains": {
       "weight": 6.5,
       "baseScale": 1.0,
-      "verticalScale": 2.5,
+      "verticalScale": 1.75,
       "horizontalScale": 1.75
     },
     "volcano": {
