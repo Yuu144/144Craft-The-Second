@@ -79,16 +79,19 @@ ServerEvents.recipes(event => {
         "show_notification": false
     }).id("144craft2:ae2/controller")
 
-    event.shaped('ae2:inscriber', [
-        'IPI',
-        'COC',
-        'SPS'
-    ],{
-        I:'tfmg:unfinished_insulator',
-        P:'create:mechanical_press',
-        C:'#c:ingots/copper',
-        O:'mekanism:steel_casing',
-        S:'#c:ingots/steel'
+    event.custom({
+        type: 'modern_industrialization:assembler',
+        eu: 64,
+        duration: 400,
+        item_inputs: [
+            { item: 'tfmg:unfinished_insulator', amount: 2 },
+            { item: 'create:mechanical_press', amount: 2 },
+            { tag: 'c:ingots/cupronickel', amount: 2 },
+            { item: 'mekanism:steel_casing', amount: 1 },
+            { tag: 'c:ingots/steel', amount: 2 },
+            { tag: 'c:ingots/osmium', amount: 2 }
+        ],
+        item_outputs: [{ item: 'ae2:inscriber', amount: 1 }]
     }).id('144craft2:ae2/inscriber')
 
     event.custom({
