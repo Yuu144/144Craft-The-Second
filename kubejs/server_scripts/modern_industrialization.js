@@ -362,8 +362,44 @@ event.remove({ id: 'modern_industrialization:materials/centrifuge/manganese_crus
         ],
         item_outputs: [{ item: 'yet_another_industrialization:nuclear_rod_irradiator', amount: 1 }]
     }).id('144craft2:modern_industrialization/assembler/nuclear_rod_irradiator')
+
+    // Plutonium Pellet
+    event.replaceInput({ id: 'modern_industrialization:materials/plutonium/craft/nugget_from_ingot' }, 'modern_industrialization:plutonium_ingot', '#c:ingots/plutonium')
+    event.replaceInput({ id: 'modern_industrialization:materials/plutonium/craft/block_from_ingot' }, 'modern_industrialization:plutonium_ingot', '#c:ingots/plutonium')
+
+    // Nuke
+    event.remove({ id: 'modern_industrialization:materials/assembler/nuke' })
+    event.custom({
+        type: 'modern_industrialization:assembler',
+        eu: 32,
+        duration: 600,
+        item_inputs: [
+            { item: 'modern_industrialization:industrial_tnt', amount: 6 },
+            { tag: 'c:ingots/plutonium', amount: 4 },
+            { item: 'modern_industrialization:processing_unit', amount: 2 },
+            { item: 'modern_industrialization:nuclear_alloy_plate', amount: 4 }
+        ],
+        fluid_inputs: [
+            { fluid: 'modern_industrialization:tritium', amount: 50 },
+            { fluid: 'modern_industrialization:deuterium', amount: 100 }
+        ],
+        item_outputs: [{ item: 'modern_industrialization:nuke', amount: 2 }]
+    }).id('144craft2:modern_industrialization/assembler/nuke')
+
+    // Demon Core
+    event.custom({
+        type: 'modern_industrialization:assembler',
+        eu: 8,
+        duration: 200,
+        item_inputs: [
+            { item: 'mekanism:pellet_plutonium', amount: 9 },
+            { item: 'yet_another_industrialization:beryllium_large_plate', amount: 8 }
+        ],
+        item_outputs: [{ item: 'yet_another_industrialization:demon_core', amount: 1 }]
+    }).id('144craft2:modern_industrialization/assembler/demon_core')
 })
 
 ServerEvents.tags('item', event => {
     event.add('c:dusts/plutonium', 'mekanism:pellet_plutonium')
+    event.add('c:ingots/plutonium', 'mekanism:pellet_plutonium')
 })
