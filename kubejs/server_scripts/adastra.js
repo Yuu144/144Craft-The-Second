@@ -113,6 +113,67 @@ ServerEvents.recipes(event => {
         item_outputs: [{ item: 'ad_astra:desh_engine', amount: 1 }]
     }).id('144craft2:adastra/modern_industrialization/assembler/adastra/ad_astra/desh_engine')
 
+    // Ostrum tank
+    event.remove({ id: 'ad_astra:ostrum_tank' })
+
+    event.custom({
+        type: 'modern_industrialization:assembler',
+        eu: 64,
+        duration: 400,
+        item_inputs: [
+            { tag: 'ad_astra:ostrum_plates', amount: 5 },
+            { item: 'ad_astra:desh_tank', amount: 1 },
+            { tag: 'c:rods/steel', amount: 1 }
+        ],
+        item_outputs: [{ item: 'ad_astra:ostrum_tank', amount: 1 }]
+    }).id('144craft2:adastra/modern_industrialization/assembler/adastra/ad_astra/ostrum_tank')
+
+    // Ostrum engine
+    event.remove({ id: 'ad_astra:ostrum_engine' })
+
+    event.custom({
+        type: 'modern_industrialization:assembler',
+        eu: 64,
+        duration: 400,
+        item_inputs: [
+            { tag: 'ad_astra:ostrum_plates', amount: 5 },
+            { item: 'ad_astra:desh_engine', amount: 1 },
+            { item: 'ad_astra:fan', amount: 1 }
+        ],
+        item_outputs: [{ item: 'ad_astra:ostrum_engine', amount: 1 }]
+    }).id('144craft2:adastra/modern_industrialization/assembler/adastra/ad_astra/ostrum_engine')
+
+    // Calorite tank
+    event.remove({ id: 'ad_astra:calorite_tank' })
+
+    event.custom({
+        type: 'modern_industrialization:assembler',
+        eu: 70,
+        duration: 400,
+        item_inputs: [
+            { tag: 'ad_astra:calorite_plates', amount: 5 },
+            { item: 'ad_astra:ostrum_tank', amount: 1 },
+            { item: 'mekanism:hdpe_rod', amount: 1 }
+        ],
+        item_outputs: [{ item: 'ad_astra:calorite_tank', amount: 1 }]
+    }).id('144craft2:adastra/modern_industrialization/assembler/adastra/ad_astra/calorite_tank')
+
+    // Calorite engine
+    event.remove({ id: 'ad_astra:calorite_engine' })
+
+    event.custom({
+        type: 'modern_industrialization:assembler',
+        eu: 70,
+        duration: 400,
+        item_inputs: [
+            { tag: 'ad_astra:calorite_plates', amount: 5 },
+            { item: 'ad_astra:ostrum_engine', amount: 1 },
+            { item: 'ad_astra:fan', amount: 1 },
+            { item: 'modern_industrialization:processing_unit', amount: 1 }
+        ],
+        item_outputs: [{ item: 'ad_astra:calorite_engine', amount: 1 }]
+    }).id('144craft2:adastra/modern_industrialization/assembler/adastra/ad_astra/calorite_engine')
+
     // Space suit
     event.remove({ id: 'ad_astra:space_helmet' })
     event.remove({ id: 'ad_astra:space_suit' })

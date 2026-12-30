@@ -8,6 +8,12 @@
       "fluid": "kubejs:uranium_plasma"
     }
   ],
+  "fluid_outputs": [
+    {
+      "amount": 2500,
+      "fluid": "mekanism:uranium_oxide"
+    }
+  ],
   "item_inputs": [
     {
       "amount": 1,
@@ -17,7 +23,7 @@
   "process_conditions": [
     {
       "type": "yet_another_industrialization:energy_generation",
-      "amount": 2073600000000
+      "amount": 1996800000000
     }
   ]
 }
