@@ -1,0 +1,23 @@
+{
+  "type": "yet_another_industrialization:pulse_detonation_generator",
+  "duration": 2880,
+  "eu": 1,
+  "fluid_inputs": [
+    {
+      "amount": 16000,
+      "fluid": "kubejs:uranium_plasma"
+    }
+  ],
+  "item_inputs": [
+    {
+      "amount": 1,
+      "item": "modern_industrialization:singularity"
+    }
+  ],
+  "process_conditions": [
+    {
+      "type": "yet_another_industrialization:energy_generation",
+      "amount": 2073600000000
+    }
+  ]
+}
