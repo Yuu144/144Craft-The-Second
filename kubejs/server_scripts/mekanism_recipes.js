@@ -185,7 +185,7 @@ ServerEvents.recipes(event => {
     ], {
         L: 'kubejs:enderium_large_plate',
         E: 'mekanism:elite_control_circuit',
-        P: 'modern_industrialization:steel_large_plate',
+        P: 'modern_industrialization:highly_advanced_upgrade',
         G: 'alltheores:steel_gear',
         C: 'modern_industrialization:steel_machine_casing_pipe'
     }).id('144craft2:mekanism_recipes/minecraft/shaped/mekanismgenerators/fission_fuel_assembly')
