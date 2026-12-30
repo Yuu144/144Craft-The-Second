@@ -124,4 +124,34 @@ ServerEvents.recipes(event => {
         item_outputs: [{ item: 'bigreactors:reprocessorcollector', amount: 1 }]
     }).id('144craft2:extreme_reactors/modern_industrialization/assembler/bigreactors/reprocessorcollector')
 
+    // Reprocessor power port
+    event.remove({ id: 'bigreactors:reprocessor/powerport' })
+
+    event.custom({
+        type: 'modern_industrialization:assembler',
+        eu: 64,
+        duration: 400,
+        item_inputs: [
+            { item: 'bigreactors:reprocessorcasing', amount: 4 },
+            { item: 'modern_industrialization:neodymium_block', amount: 2 },
+            { item: 'mekanism:advanced_energy_cube', amount: 2 },
+            { item: 'ae2:logic_processor', amount: 1 }
+        ],
+        item_outputs: [{ item: 'bigreactors:reprocessorpowerport', amount: 1 }]
+    }).id('144craft2:extreme_reactors/modern_industrialization/assembler/bigreactors/reprocessorpowerport')
+
+    // Reprocessor glass
+    event.remove({ id: 'bigreactors:reprocessor/glass' })
+
+    event.custom({
+        type: 'modern_industrialization:assembler',
+        eu: 64,
+        duration: 400,
+        item_inputs: [
+            { item: 'bigreactors:reprocessorcasing', amount: 1 },
+            { tag: 'c:glass_blocks', amount: 2 }
+        ],
+        item_outputs: [{ item: 'bigreactors:reprocessorglass', amount: 1 }]
+    }).id('144craft2:extreme_reactors/modern_industrialization/assembler/bigreactors/reprocessorglass')
+
 })
