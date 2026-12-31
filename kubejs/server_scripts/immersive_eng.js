@@ -117,13 +117,13 @@ ServerEvents.recipes(event => {
                 item: 'irons_spellbooks:ender_rune'
             },
             {
-                item: 'modern_industrialization:advanced_upgrade'
+                item: 'modern_industrialization:turbo_upgrade'
             },
             {
                 item: 'oritech:machine_core_4'
             },
             {
-                item: 'modern_industrialization:advanced_upgrade'
+                item: 'modern_industrialization:turbo_upgrade'
             }
         ],
         inputFluid: {

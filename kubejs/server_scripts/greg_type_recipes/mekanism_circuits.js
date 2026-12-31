@@ -164,7 +164,7 @@ ServerEvents.recipes(event => {
             },
             {
                 amount: 4,
-                item: "modern_industrialization:le_mox_ingot"
+                item: "modern_industrialization:he_uranium_ingot"
             },
             {
                 amount: 1,

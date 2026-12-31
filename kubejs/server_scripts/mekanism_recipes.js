@@ -319,6 +319,16 @@ ServerEvents.recipes(event => {
         G: 'modern_industrialization:electronic_circuit_board'
     }).id('144craft2:mekanism_recipes/minecraft/shaped/mekanism/pressurized_reaction_chamber')
 
+    // Isotopic Centrifuge
+    event.remove({ id: 'mekanism:isotopic_centrifuge' })
+    event.shaped('mekanism:isotopic_centrifuge', ['PMP', 'CHC', 'PUP'], {
+        P: 'modern_industrialization:nuclear_alloy_large_plate',
+        M: 'modern_industrialization:large_advanced_motor',
+        C: '#c:circuits/ultimate',
+        H: 'modern_industrialization:highly_advanced_machine_hull',
+        U: 'modern_industrialization:large_advanced_pump'
+    }).id('144craft2:mekanism_recipes/minecraft/shaped/mekanism/isotopic_centrifuge')
+
     event.remove({ id: 'mekanism:upgrade/speed' })
     event.remove({ id: 'mekanism:upgrade/energy' })
     event.remove({ id: 'mekanism:upgrade/filter' })

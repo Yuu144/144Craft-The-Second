@@ -292,7 +292,8 @@ event.remove({ id: 'modern_industrialization:materials/centrifuge/manganese_crus
             { item: 'modern_industrialization:or_gate', amount: 1 },
             { item: 'modern_industrialization:not_gate', amount: 2 },
             { item: 'modern_industrialization:and_gate', amount: 1 },
-            { item: 'modern_industrialization:digital_circuit_board', amount: 1 }
+            { item: 'modern_industrialization:digital_circuit_board', amount: 1 },
+            { item: 'oritech:super_ai_chip', amount: 1 }
         ],
         item_outputs: [{ item: 'modern_industrialization:digital_circuit', amount: 1 }]
     }).id('144craft2:modern_industrialization/circuit_assembler/digital_circuit')
@@ -366,6 +367,72 @@ event.remove({ id: 'modern_industrialization:materials/centrifuge/manganese_crus
     event.replaceInput({ id: 'modern_industrialization:materials/plutonium/craft/nugget_from_ingot' }, 'modern_industrialization:plutonium_ingot', '#c:ingots/plutonium')
     event.replaceInput({ id: 'modern_industrialization:materials/plutonium/craft/block_from_ingot' }, 'modern_industrialization:plutonium_ingot', '#c:ingots/plutonium')
 
+    // Advanced Motor
+    event.remove({ id: 'modern_industrialization:electric_age/component/craft/advanced_motor_asbl' })
+    event.shaped('modern_industrialization:advanced_motor', ['CWA', 'WMW', 'AWC'], {
+        A: 'mekanism:alloy_reinforced',
+        C: 'modern_industrialization:aluminum_cable',
+        W: 'modern_industrialization:annealed_copper_wire',
+        M: 'modern_industrialization:stainless_steel_rod_magnetic'
+    }).id('144craft2:modern_industrialization/shaped/component/advanced_motor')
+    event.remove({ id: 'modern_industrialization:assembler_generated/electric_age/component/craft/advanced_motor' })
+    event.custom({
+        type: 'modern_industrialization:assembler',
+        eu: 8,
+        duration: 200,
+        item_inputs: [
+            { item: 'modern_industrialization:stainless_steel_rod_magnetic', amount: 1 },
+            { item: 'mekanism:alloy_reinforced', amount: 2 },
+            { item: 'modern_industrialization:aluminum_cable', amount: 2 },
+            { item: 'modern_industrialization:annealed_copper_wire', amount: 4 }
+        ],
+        item_outputs: [{ item: 'modern_industrialization:advanced_motor', amount: 1 }]
+    }).id('144craft2:modern_industrialization/assembler/advanced_motor')
+
+    // Advanced Pump
+    event.remove({ id: 'modern_industrialization:electric_age/component/craft/advanced_pump' })
+    event.shaped('modern_industrialization:advanced_pump', ['APA', 'RMR', 'BRB'], {
+        A: 'oritech:adamant_ingot',
+        P: '#modern_industrialization:fluid_pipes',
+        R: 'modern_industrialization:stainless_steel_rotor',
+        M: 'modern_industrialization:advanced_motor',
+        B: 'modern_industrialization:stainless_steel_bolt'
+    }).id('144craft2:modern_industrialization/shaped/component/advanced_pump')
+    event.remove({ id: 'modern_industrialization:electric_age/component/assembler/advanced_pump' })
+    event.custom({
+        type: 'modern_industrialization:assembler',
+        eu: 8,
+        duration: 200,
+        item_inputs: [
+            { item: 'oritech:adamant_ingot', amount: 2 },
+            { tag: 'modern_industrialization:fluid_pipes', amount: 1 },
+            { item: 'modern_industrialization:stainless_steel_rotor', amount: 3 },
+            { item: 'modern_industrialization:advanced_motor', amount: 1 }
+        ],
+        fluid_inputs: [{ fluid: 'modern_industrialization:soldering_alloy', amount: 200 }],
+        item_outputs: [{ item: 'modern_industrialization:advanced_pump', amount: 1 }]
+    }).id('144craft2:modern_industrialization/assembler/advanced_pump')
+
+    // Processing Unit Board
+    event.remove({ id: 'modern_industrialization:electric_age/circuit/assembler/processing_unit_board' })
+    event.custom({
+        type: 'modern_industrialization:assembler',
+        eu: 32,
+        duration: 1200,
+        item_inputs: [
+            { item: 'modern_industrialization:annealed_copper_cable', amount: 8 },
+            { item: 'modern_industrialization:cadmium_battery', amount: 2 },
+            { item: 'modern_industrialization:digital_circuit_board', amount: 1 },
+            { tag: 'c:plates/platinum', amount: 4 },
+            { item: 'oritech:flux_gate', amount: 2 }
+        ],
+        fluid_inputs: [{ fluid: 'modern_industrialization:polyvinyl_chloride', amount: 1500 }],
+        item_outputs: [{ item: 'modern_industrialization:processing_unit_board', amount: 1 }]
+    }).id('144craft2:modern_industrialization/assembler/processing_unit_board')
+
+    // Oritech Small Plutonium Dust
+    event.replaceInput({ id: 'oritech:plutonium_dustblockinv' }, '#c:dusts/plutonium', 'oritech:plutonium_dust')
+
     // Nuke
     event.remove({ id: 'modern_industrialization:materials/assembler/nuke' })
     event.custom({
@@ -399,6 +466,9 @@ event.remove({ id: 'modern_industrialization:materials/centrifuge/manganese_crus
 })
 
 ServerEvents.tags('item', event => {
+    // Plutonium: MI and Mekanism only
+    event.remove('c:ingots/plutonium', 'bigreactors:blutonium_ingot')
+    event.remove('c:dusts/plutonium', 'oritech:plutonium_dust')
     event.add('c:dusts/plutonium', 'mekanism:pellet_plutonium')
     event.add('c:ingots/plutonium', 'mekanism:pellet_plutonium')
 })
