@@ -1,0 +1,28 @@
+{
+  "values": [
+    {
+      "id": "minecraft:snowy_beach",
+      "required": false
+    },
+    {
+      "id": "wythers:glacial_cliffs",
+      "required": false
+    },
+    {
+      "id": "wythers:icy_river",
+      "required": false
+    },
+    {
+      "id": "wythers:icy_shore",
+      "required": false
+    },
+    {
+      "id": "wythers:thermal_taiga",
+      "required": false
+    },
+    {
+      "id": "wythers:thermal_taiga_crags",
+      "required": false
+    }
+  ]
+}

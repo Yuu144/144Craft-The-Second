@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "minecraft:snowy_taiga",
+      "required": false
+    },
+    {
+      "id": "minecraft:wooded_badlands",
+      "required": false
+    },
+    {
+      "id": "wythers:aspen_crags",
+      "required": false
+    },
+    {
+      "id": "wythers:badlands_river",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "wythers:cool_forest_edge",
+      "required": false
+    },
+    {
+      "id": "wythers:cool_plains",
+      "required": false
+    }
+  ]
+}

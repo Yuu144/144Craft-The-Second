@@ -1,0 +1,40 @@
+{
+  "values": [
+    {
+      "id": "minecraft:stony_peaks",
+      "required": false
+    },
+    {
+      "id": "wythers:calcite_caverns",
+      "required": false
+    },
+    {
+      "id": "wythers:deep_underground",
+      "required": false
+    },
+    {
+      "id": "wythers:mushroom_caves",
+      "required": false
+    },
+    {
+      "id": "wythers:sakura_forest",
+      "required": false
+    },
+    {
+      "id": "wythers:subtropical_forest",
+      "required": false
+    },
+    {
+      "id": "wythers:underground",
+      "required": false
+    },
+    {
+      "id": "wythers:volcanic_chamber",
+      "required": false
+    },
+    {
+      "id": "wythers:warm_birch_forest",
+      "required": false
+    }
+  ]
+}

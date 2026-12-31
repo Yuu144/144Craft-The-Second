@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "minecraft:windswept_savanna",
+      "required": false
+    },
+    {
+      "id": "wythers:tropical_forest",
+      "required": false
+    },
+    {
+      "id": "wythers:tropical_forest_canyon",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "minecraft:warm_ocean",
+      "required": false
+    },
+    {
+      "id": "wythers:tropical_island",
+      "required": false
+    }
+  ]
+}

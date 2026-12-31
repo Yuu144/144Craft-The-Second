@@ -1,0 +1,32 @@
+{
+  "values": [
+    {
+      "id": "minecraft:taiga",
+      "required": false
+    },
+    {
+      "id": "wythers:cold_island",
+      "required": false
+    },
+    {
+      "id": "wythers:cold_stony_shore",
+      "required": false
+    },
+    {
+      "id": "wythers:forested_highlands",
+      "required": false
+    },
+    {
+      "id": "wythers:larch_taiga",
+      "required": false
+    },
+    {
+      "id": "wythers:taiga_crags",
+      "required": false
+    },
+    {
+      "id": "wythers:tundra",
+      "required": false
+    }
+  ]
+}

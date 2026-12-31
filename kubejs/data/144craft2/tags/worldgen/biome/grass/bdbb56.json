@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "wythers:autumnal_birch_forest",
+      "required": false
+    },
+    {
+      "id": "wythers:autumnal_flower_forest",
+      "required": false
+    },
+    {
+      "id": "wythers:autumnal_forest",
+      "required": false
+    },
+    {
+      "id": "wythers:snowy_fen",
+      "required": false
+    }
+  ]
+}

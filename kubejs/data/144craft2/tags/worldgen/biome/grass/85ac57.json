@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "wythers:fen",
+      "required": false
+    },
+    {
+      "id": "wythers:wistman_woods",
+      "required": false
+    }
+  ]
+}

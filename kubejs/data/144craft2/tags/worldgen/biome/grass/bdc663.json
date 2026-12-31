@@ -1,0 +1,116 @@
+{
+  "values": [
+    {
+      "id": "minecraft:badlands",
+      "required": false
+    },
+    {
+      "id": "minecraft:desert",
+      "required": false
+    },
+    {
+      "id": "minecraft:eroded_badlands",
+      "required": false
+    },
+    {
+      "id": "wythers:autumnal_crags",
+      "required": false
+    },
+    {
+      "id": "wythers:autumnal_forest_edge",
+      "required": false
+    },
+    {
+      "id": "wythers:autumnal_plains",
+      "required": false
+    },
+    {
+      "id": "wythers:badlands_canyon",
+      "required": false
+    },
+    {
+      "id": "wythers:badlands_desert",
+      "required": false
+    },
+    {
+      "id": "wythers:cactus_desert",
+      "required": false
+    },
+    {
+      "id": "wythers:chaparral",
+      "required": false
+    },
+    {
+      "id": "wythers:crimson_tundra",
+      "required": false
+    },
+    {
+      "id": "wythers:desert_island",
+      "required": false
+    },
+    {
+      "id": "wythers:desert_pinnacles",
+      "required": false
+    },
+    {
+      "id": "wythers:dry_savanna",
+      "required": false
+    },
+    {
+      "id": "wythers:dry_tropical_grassland",
+      "required": false
+    },
+    {
+      "id": "wythers:eucalyptus_salubris_woodland",
+      "required": false
+    },
+    {
+      "id": "wythers:kwongan_heath",
+      "required": false
+    },
+    {
+      "id": "wythers:mud_pools",
+      "required": false
+    },
+    {
+      "id": "wythers:outback",
+      "required": false
+    },
+    {
+      "id": "wythers:outback_desert",
+      "required": false
+    },
+    {
+      "id": "wythers:red_desert",
+      "required": false
+    },
+    {
+      "id": "wythers:sand_dunes",
+      "required": false
+    },
+    {
+      "id": "wythers:savanna_basaltic_incursions",
+      "required": false
+    },
+    {
+      "id": "wythers:scrub_forest",
+      "required": false
+    },
+    {
+      "id": "wythers:scrubland",
+      "required": false
+    },
+    {
+      "id": "wythers:sparse_eucalyptus_woodland",
+      "required": false
+    },
+    {
+      "id": "wythers:tibesti_mountains",
+      "required": false
+    },
+    {
+      "id": "wythers:wooded_desert",
+      "required": false
+    }
+  ]
+}
