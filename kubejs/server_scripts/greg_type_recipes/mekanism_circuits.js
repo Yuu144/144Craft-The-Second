@@ -123,7 +123,7 @@ ServerEvents.recipes(event => {
             },
             {
                 amount: 1,
-                item: "modern_industrialization:op_amp"
+                item: "oritech:advanced_computing_engine"
             },
             {
                 amount: 2,

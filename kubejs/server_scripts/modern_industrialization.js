@@ -272,7 +272,7 @@ event.remove({ id: 'modern_industrialization:materials/centrifuge/manganese_crus
         duration: 200,
         item_inputs: [
             { item: 'modern_industrialization:analog_circuit', amount: 4 },
-            { item: 'oritech:advanced_computing_engine', amount: 1 },
+            { item: 'alltheores:enderium_ingot', amount: 4 },
             { item: 'modern_industrialization:transistor', amount: 1 },
             { item: 'modern_industrialization:electronic_circuit_board', amount: 1 },
             { item: 'modern_industrialization:diode', amount: 1 },
