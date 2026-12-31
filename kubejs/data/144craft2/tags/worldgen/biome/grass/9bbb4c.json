@@ -1,0 +1,24 @@
+{
+  "values": [
+    {
+      "id": "wythers:dripleaf_swamp",
+      "required": false
+    },
+    {
+      "id": "wythers:flowering_pantanal",
+      "required": false
+    },
+    {
+      "id": "wythers:humid_tropical_grassland",
+      "required": false
+    },
+    {
+      "id": "wythers:pantanal",
+      "required": false
+    },
+    {
+      "id": "wythers:sparse_bamboo_jungle",
+      "required": false
+    }
+  ]
+}

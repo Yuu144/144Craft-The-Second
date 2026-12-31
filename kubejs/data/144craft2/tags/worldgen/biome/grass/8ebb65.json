@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "wythers:boreal_forest_red",
+      "required": false
+    },
+    {
+      "id": "wythers:boreal_forest_yellow",
+      "required": false
+    }
+  ]
+}

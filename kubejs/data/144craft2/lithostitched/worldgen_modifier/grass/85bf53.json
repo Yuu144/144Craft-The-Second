@@ -1,0 +1,8 @@
+{
+  "type": "lithostitched:replace_effects",
+  "biomes": "#144craft2:grass/85bf53",
+  "effects": {
+    "grass_color": 8765267,
+    "grass_color_modifier": "none"
+  }
+}

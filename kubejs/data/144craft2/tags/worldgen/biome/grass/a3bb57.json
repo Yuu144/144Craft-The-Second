@@ -1,0 +1,112 @@
+{
+  "values": [
+    {
+      "id": "biomeswevegone:atacama_outback",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:dead_sea",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:mojave_desert",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:windswept_desert",
+      "required": false
+    },
+    {
+      "id": "minecraft:deep_lukewarm_ocean",
+      "required": false
+    },
+    {
+      "id": "wythers:ancient_copper_beech_forest",
+      "required": false
+    },
+    {
+      "id": "wythers:ancient_golden_beech_forest",
+      "required": false
+    },
+    {
+      "id": "wythers:billabong",
+      "required": false
+    },
+    {
+      "id": "wythers:danakil_desert",
+      "required": false
+    },
+    {
+      "id": "wythers:deep_desert",
+      "required": false
+    },
+    {
+      "id": "wythers:deep_desert_river",
+      "required": false
+    },
+    {
+      "id": "wythers:dry_tropical_forest",
+      "required": false
+    },
+    {
+      "id": "wythers:eucalyptus_woodland",
+      "required": false
+    },
+    {
+      "id": "wythers:flooded_savanna",
+      "required": false
+    },
+    {
+      "id": "wythers:giant_sequoia_forest",
+      "required": false
+    },
+    {
+      "id": "wythers:granite_canyon",
+      "required": false
+    },
+    {
+      "id": "wythers:guelta",
+      "required": false
+    },
+    {
+      "id": "wythers:mediterranean_island",
+      "required": false
+    },
+    {
+      "id": "wythers:mediterranean_island_thermal_springs",
+      "required": false
+    },
+    {
+      "id": "wythers:salt_lakes_pink",
+      "required": false
+    },
+    {
+      "id": "wythers:salt_lakes_turquoise",
+      "required": false
+    },
+    {
+      "id": "wythers:salt_lakes_white",
+      "required": false
+    },
+    {
+      "id": "wythers:savanna_river",
+      "required": false
+    },
+    {
+      "id": "wythers:tropical_grassland",
+      "required": false
+    },
+    {
+      "id": "wythers:volcanic_crater",
+      "required": false
+    },
+    {
+      "id": "wythers:volcano",
+      "required": false
+    },
+    {
+      "id": "wythers:wooded_savanna",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "wythers:autumnal_swamp",
+      "required": false
+    },
+    {
+      "id": "wythers:forbidden_forest",
+      "required": false
+    },
+    {
+      "id": "wythers:frigid_island",
+      "required": false
+    }
+  ]
+}

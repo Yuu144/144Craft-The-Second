@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "wythers:ayers_rock",
+      "required": false
+    },
+    {
+      "id": "wythers:red_rock_canyon",
+      "required": false
+    }
+  ]
+}
